@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T20:57:09.065389+00:00",
+  "updated_at": "2026-11-29T02:04:39.501214+00:00",
   "distribution_target": {
     "local": 40,
     "region": 30,
@@ -28,7 +28,7 @@
       "area": "ukraine",
       "title": "Офіційні документи",
       "url": "https://www.ukrinform.ua/block-docs",
-      "date": "2026-11-28T20:55:59+00:00",
+      "date": "2026-11-29T02:03:28+00:00",
       "excerpt": "",
       "image": "https://www.ukrinform.ua/img/img_none.jpg",
       "source": "Укрінформ"
@@ -53,11 +53,11 @@
     },
     {
       "area": "ukraine",
-      "title": "Росія продовжує використовувати голод як зброю проти українців - Сибіга",
-      "url": "https://www.ukrinform.ua/rubric-polytics/4189656-rosia-prodovzue-vikoristovuvati-golod-ak-zbrou-proti-ukrainciv-sibiga.html",
-      "date": "2026-11-28T20:45:00+00:00",
-      "excerpt": "Міністр закордонних справ Андрій Сибіга у суботу наголосив, що Росія продовжує використовувати голод як зброю проти українців, а прагнення Кремля знищити український народ залишається незмінним. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1795803296-753.jpg",
+      "title": "Жительці Київщини повідомили про підозру в умисному вбивстві колишнього прикордонника",
+      "url": "https://www.ukrinform.ua/rubric-regions/4189679-zitelci-kiivsini-povidomili-pro-pidozru-v-umisnomu-vbivstvi-kolisnogo-prikordonnika.html",
+      "date": "2026-11-29T01:48:00+00:00",
+      "excerpt": "21-річній працівниці кіоску швидкої їжі в Обухові Київської області повідомили про підозру в умисному вбивстві колишнього контрактника Державної прикордонної служби. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2025_07/thumb_files/630_360_1753803249-787.jpg",
       "source": "Укрінформ"
     },
     {
@@ -80,12 +80,12 @@
     },
     {
       "area": "ukraine",
-      "title": "На фронті 115 боєзіткнень, Костянтинівський та Покровський напрямки найактивніші – Генштаб",
-      "url": "https://www.pravda.com.ua/news/2026/11/28/8065160",
-      "date": "2026-11-28T20:44:00+00:00",
-      "excerpt": "Найбільше бойових зіткнень сталося на Костянтинівському та Покровському напрямках. Деталі атак за зведенням Генштабу ЗСУ",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/8/966987/48f70a6509f4b607f6ed04b7f550d19b.jpeg?w=1200&q=85&stamp=1795898705",
-      "source": "Українська правда"
+      "title": "Ворог атакував Одесу, пошкоджений житловий будинок, є постраждалі",
+      "url": "https://www.ukrinform.ua/rubric-regions/4189676-vorog-atakuvav-odesu-poskodzenij-zitlovij-budinok.html",
+      "date": "2026-11-29T01:20:00+00:00",
+      "excerpt": "В результаті повітряної атаки на Одесу пошкоджений житловий будинок, є постраждалі. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_04/thumb_files/630_360_1775214581-817.jpg",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -116,11 +116,11 @@
     },
     {
       "area": "ukraine",
-      "title": "Атака РФ на Київ: загинула жінка, 5 постраждалих, серед них двоє дітей",
-      "url": "https://www.pravda.com.ua/news/2026/11/28/8065135",
-      "date": "2026-11-28T20:33:00+00:00",
-      "excerpt": "Унаслідок атаки російських дронів у Солом'янському районі Києва пошкоджено адміністративну будівлю, є інформація про постраждалих.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/2/966984/42ce682f88152554ef2d824805495d2c.jpeg?w=1200&q=85&stamp=1795897914",
+      "title": "Через атаку росіян на Одесу пошкоджена багатоповерхівка, є потерпілі",
+      "url": "https://www.pravda.com.ua/news/2026/11/29/8065169",
+      "date": "2026-11-29T01:16:00+00:00",
+      "excerpt": "Через російську атаку на Одесу в ніч на 29 листопада є потерпілі.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/c/967031/dcf8104c8590d6ffdf0f5ff7f682e409.jpeg?w=1200&q=85&stamp=1795915176",
       "source": "Українська правда"
     },
     {
@@ -129,7 +129,7 @@
       "url": "https://zhmerynka-rda.gov.ua/2026/11/26/%D0%B4%D0%BE-%D1%83%D0%B2%D0%B0%D0%B3%D0%B8-%D0%B3%D1%80%D0%BE%D0%BC%D0%B0%D0%B4%D1%8F%D0%BD-2",
       "date": "2026-11-26T12:52:31+00:00",
       "excerpt": "Жмеринська районна організація УТМР інформує: на виконання Рішення ради оборони Вінницької області від 03.11.2026 року на території мисливських угідь Жмеринського району, Жмеринською районною організацією Українського товариства мисливців та рибалок буде проводитися відстріл хижих м’ясоїдних тварин та дикого кабана, в ",
-      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2025/09/003-11-300x185.jpg",
+      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2025/08/006-12-300x200.jpg",
       "source": "Жмеринська РВА"
     },
     {
@@ -143,11 +143,11 @@
     },
     {
       "area": "ukraine",
-      "title": "На фронті 115 зіткнень, найгарячіше на Костянтинівському напрямку",
-      "url": "https://www.ukrinform.ua/rubric-ato/4189657-na-fronti-115-zitknen-najgaracise-na-kostantinivskomu-napramku.html",
-      "date": "2026-11-28T20:24:49+00:00",
-      "excerpt": "На фронті 115 бойових зіткнень, на Костянтинівському напрямку Сили оборони відбили десять атак окупантів. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_01/thumb_files/630_360_1769429480-287.jpg",
+      "title": "Наземні роботизовані комплекси можуть перебирати на себе дедалі більше функцій піхоти - військові",
+      "url": "https://www.ukrinform.ua/rubric-ato/4189668-nazemni-robotizovani-kompleksi-mozut-perebirati-na-sebe-dedali-bilse-funkcij-pihoti-vijskovi.html",
+      "date": "2026-11-29T01:07:00+00:00",
+      "excerpt": "Наземні роботизовані комплекси можуть виконувати широкий спектр завдань, зокрема оборонних, наступальних, інженерних, розмінування та мінування, що дозволяє зменшувати втрати серед українських військових. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_05/thumb_files/630_360_1778251461-511.jpg",
       "source": "Укрінформ"
     },
     {
@@ -170,12 +170,12 @@
     },
     {
       "area": "ukraine",
-      "title": "У Росії помер кримський політв'язень, якого засудили до 17 років позбавлення волі",
-      "url": "https://www.pravda.com.ua/news/2026/11/28/8065158",
-      "date": "2026-11-28T20:22:00+00:00",
-      "excerpt": "Джеббар Бекіров, засуджений у справі \"Хізб ут-Тахрір\", став четвертим померлим кримським політв'язнем у російському ув'язненні.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/e/966975/de90b639af2f5403c6f8f547b24c491f.jpeg?w=1200&q=85&stamp=1795897364",
-      "source": "Українська правда"
+      "title": "Українські удари по Росії сягнули більш як 2400 км від кордону й охопили п’ять морів - NYT",
+      "url": "https://www.ukrinform.ua/rubric-ato/4189674-ukrainski-udari-po-rosii-sagnuli-bils-ak-2400-km-vid-kordonu-j-ohopili-pat-moriv-nyt.html",
+      "date": "2026-11-29T00:44:00+00:00",
+      "excerpt": "Українська кампанія далекобійних ударів охоплює територію на відстані понад 2400 км від України та щонайменше п’ять морів, відзначає The New York Times. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_06/thumb_files/630_360_1782560145-441.png",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -206,12 +206,12 @@
     },
     {
       "area": "ukraine",
-      "title": "Поблизу Лос-Анджелеса стався землетрус магнітудою 5,0",
-      "url": "https://www.ukrinform.ua/rubric-world/4189648-poblizu-losandzelesa-stavsa-zemletrus-magnitudou-50.html",
-      "date": "2026-11-28T20:10:00+00:00",
-      "excerpt": "У суботу біля узбережжя Південної Каліфорнії стався землетрус попередньою магнітудою 5,0, унаслідок чого у терміналі Міжнародного аеропорту Лос-Анджелеса обвалилися стельові плити. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2023_02/thumb_files/630_360_1675857416-430.jpg",
-      "source": "Укрінформ"
+      "title": "Нічна російська атака на Одесу 29 листопада: пошкоджений житловий будинок",
+      "url": "https://suspilne.media/odesa/1458857-v-odesi-vnaslidok-nicnoi-ataki-rf-poskodzenij-zitlovij-budinok",
+      "date": "2026-11-29T00:43:20+00:00",
+      "excerpt": "В Одесі внаслідок російської атаки пошкоджений житловий будинок. Про наслідки удару повідомив керівник Одеської міської військової адміністрації Сергій Лисак. Деталі уточнюють. — Суспільне Одеса",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/24/24e3e56753d6cacab533d156f96f0071dfac0a5ed86426611569c70d7d359d47.jpg",
+      "source": "Суспільне"
     },
     {
       "area": "local",
@@ -233,11 +233,11 @@
     },
     {
       "area": "ukraine",
-      "title": "Міністерство праці та пенсій Британії підтвердило, що стало жертвою кібератаки",
-      "url": "https://suspilne.media/1458838-ministerstvo-praci-ta-pensij-britanii-pidtverdilo-so-stalo-zertvou-kiberataki",
-      "date": "2026-11-28T20:09:18+00:00",
-      "excerpt": "Міністерство праці та пенсій Великої Британії підтвердило, що раніше цього тижня стало об'єктом «кібератаки». Зараз урядові структури працюють над з'ясуванням причини атаки — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/83/83e2c484f13702beedb614de347893aad3c43f505c430bfffb8b8f92e0f96e84.jpg",
+      "title": "В Афганістані через вибух біля школи загинуло 10 людей, понад 100 поранені",
+      "url": "https://suspilne.media/1458856-v-afganistani-cerez-vibuh-bila-skoli-zaginulo-10-ludej-ponad-100-poraneni",
+      "date": "2026-11-29T00:38:27+00:00",
+      "excerpt": "Щонайменше 10 людей загинули, ще понад 110 дістали поранення внаслідок вибуху поблизу школи в північно-східній афганській провінції Кунар — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/b7/b7bb8594b74e1f4bc78edca6e8de08ec46b04b6b9a0fc15f4eda2b3480290a59.jpg",
       "source": "Суспільне"
     },
     {
@@ -260,11 +260,11 @@
     },
     {
       "area": "ukraine",
-      "title": "На Дніпропетровщині через удар БпЛА важко поранено двох підлітків",
-      "url": "https://www.pravda.com.ua/news/2026/11/28/8065157",
-      "date": "2026-11-28T20:04:00+00:00",
-      "excerpt": "БпЛА атакували Синельникове та інші райони Дніпропетровщини. Серед поранених – двоє 17-річних підлітків, ще четверо людей травмовані.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/5/966956/d5bdd6ffb87aecf0e987d613a0d64c14.jpeg?w=1200&q=85&stamp=1795896329",
+      "title": "Розподіл влади в Ізраїлі: Нетаньягу пропонує угоду своєму супернику – CNN",
+      "url": "https://www.pravda.com.ua/news/2026/11/29/8065168",
+      "date": "2026-11-29T00:36:00+00:00",
+      "excerpt": "Втративши більшість у парламенті Ізраїлю, Нетаньягу пропонує угоду своєму супернику щодо розподілу влади.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/3/967030/d3c5e58ca1b0a0ab6951f194d880204f.jpeg?w=1200&q=85&stamp=1795912256",
       "source": "Українська правда"
     },
     {
@@ -296,12 +296,12 @@
     },
     {
       "area": "ukraine",
-      "title": "Зеленський підписав закон про приєднання України до керівного комітету Спецтрибуналу щодо агресії РФ",
-      "url": "https://www.ukrinform.ua/rubric-polytics/4189652-zelenskij-pidpisav-zakon-pro-priednanna-ukraini-do-kerivnogo-komitetu-spectribunalu-sodo-agresii-rf.html",
-      "date": "2026-11-28T19:59:00+00:00",
-      "excerpt": "Президент Володимир Зеленський підписав закон про приєднання України до Розширеної часткової угоди про Керівний комітет Спеціального трибуналу щодо злочину агресії РФ. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2024_09/thumb_files/630_360_1725379558-696.jpg",
-      "source": "Укрінформ"
+      "title": "Тбілісі охопили тисячні демонстрації за європейський курс розвитку Грузії",
+      "url": "https://www.pravda.com.ua/news/2026/11/29/8065166",
+      "date": "2026-11-28T23:28:00+00:00",
+      "excerpt": "У Грузії, зокрема у Тбілісі, 28 листопада відбулися масштабні демонстрації проти проросійського курсу нинішнього уряду та за повернення до європейського шляху розвитку.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/d/967026/4d2f2d4a69b7f9eba999e163df4a0ff7.jpeg?w=1200&q=85&stamp=1795908113",
+      "source": "Українська правда"
     },
     {
       "area": "local",
@@ -323,11 +323,11 @@
     },
     {
       "area": "ukraine",
-      "title": "У російській колонії помер кримський політв'язень Джеббар Бекіров",
-      "url": "https://www.ukrinform.ua/rubric-society/4189651-u-rosijskij-kolonii-pomer-krimskij-politvazen-dzebbar-bekirov.html",
-      "date": "2026-11-28T19:53:00+00:00",
-      "excerpt": "У російській колонії в Мурманську помер кримський політв'язень Джеббар Бекіров. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2021_04/thumb_files/630_360_1617451171-445.jpg",
+      "title": "Командира взводу ЗСУ засудили через втрату партії FPV-дронів вартістю ₴1,46 мільйона",
+      "url": "https://www.ukrinform.ua/rubric-society/4189665-komandira-vzvodu-zsu-zasudili-cerez-vtratu-partii-fpvdroniv-vartistu-146-miljona.html",
+      "date": "2026-11-28T23:26:00+00:00",
+      "excerpt": "Командира взводу ЗСУ засудили через втрату 84 FPV-дронів вартістю 1,46 млн грн унаслідок неналежного зберігання у Слов’янську на Донеччині. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1795904224-769.jpg",
       "source": "Укрінформ"
     },
     {
@@ -350,12 +350,12 @@
     },
     {
       "area": "ukraine",
-      "title": "У Синельниковому внаслідок атаки російських дронів важко поранені двоє підлітків",
-      "url": "https://www.ukrinform.ua/rubric-regions/4189653-u-sinelnikovomu-vnaslidok-ataki-rosijskih-droniv-vazko-poraneni-dvoe-pidlitkiv.html",
-      "date": "2026-11-28T19:51:00+00:00",
-      "excerpt": "У місті Синельникове Дніпропетровської області внаслідок удару російських безпілотників зазнали важких поранень двоє 17-річних хлопців, їх госпіталізували. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1795896015-446.jpg",
-      "source": "Укрінформ"
+      "title": "Медіа заборонили висвітлювати руйнування, РФ вдарила по складу із зерном",
+      "url": "https://suspilne.media/1458853-media-zaboronili-visvitluvati-rujnuvanna-infrastrukturi-rf-vdarila-po-skladu-iz-zernom-1740-den-vijni",
+      "date": "2026-11-28T23:17:24+00:00",
+      "excerpt": "Медіа заборонили висвітлювати руйнування критичної інфраструктури, а також хід будівництва захисних споруд. РФ вдарила по зерновому сховищу на Одещині — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/00/00d01745f8052534f406bae8dce420e89e1da8af3acd1555d49df9c3e101681e.jpg",
+      "source": "Суспільне"
     },
     {
       "area": "local",
