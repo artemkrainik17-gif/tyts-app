@@ -1,11 +1,65 @@
 {
-  "updated_at": "2026-12-04T09:42:42.563090+00:00",
+  "updated_at": "2026-12-04T19:03:50.163633+00:00",
   "distribution_target": {
     "local": 40,
     "region": 30,
     "ukraine": 30
   },
   "items": [
+    {
+      "area": "local",
+      "title": "Люди з великими серцями: у Жмеринці відзначили волонтерів громади – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/488225/lyudi-z-velikimi-sercyami-u-zhmerinci-vidznachili-volonteriv-gromadi",
+      "date": "2026-12-04T14:37:00+00:00",
+      "excerpt": "Люди з великими серцями: у Жмеринці відзначили волонтерів громади",
+      "image": "https://im2.abo.media/media/64/article/56e0b89533be4678bd6fc63773e0b767.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "У центрі Вінниці засвітилася ханукія. Що символізує єврейський підсвічник - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/u-tsentri-vinnitsi-zasvitilasya-hanukiya-scho-simvolizue-evreyskiy-pid-12014562.html",
+      "date": "2026-12-04T19:00:00+00:00",
+      "excerpt": "На Європейській площі встановили ханукію — традиційний символ одного з головних єврейських свят. Увечері підсвічник особливо помітний на тлі водонапірної вежі. Хануку відзначають упродовж восьми…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193707-u-tsentri-vinnitsi-zasvitilasya-hanukiya-scho-simvolizue-evreyskiy-pidsvichnik.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Офіційні документи",
+      "url": "https://www.ukrinform.ua/block-docs",
+      "date": "2026-12-04T19:02:27+00:00",
+      "excerpt": "",
+      "image": "https://www.ukrinform.ua/img/img_none.jpg",
+      "source": "Укрінформ"
+    },
+    {
+      "area": "local",
+      "title": "З нагоди Дня Збройних Сил України з глибокою шаною дякуємо Захисникам та Захисницям, які не втратили сили духу попри найважчі випробування війною.",
+      "url": "https://zhmerynka-rda.gov.ua/2026/12/04/%D0%B7-%D0%BD%D0%B0%D0%B3%D0%BE%D0%B4%D0%B8-%D0%B4%D0%BD%D1%8F-%D0%B7%D0%B1%D1%80%D0%BE%D0%B9%D0%BD%D0%B8%D1%85-%D1%81%D0%B8%D0%BB-%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8-%D0%B7-%D0%B3%D0%BB%D0%B8",
+      "date": "2026-12-04T12:54:24+00:00",
+      "excerpt": "Вручили військовослужбовцям-землякам державні нагороди та військові відзнаки – велика честь. – Відзнакою Міністра оборони України – медаллю «За поранення» (наказ МОУ від 27.05.2026 № 592) нагороджено солдата БРИКА Сергія Васильовича, м. Жмеринка. Сергій отримав важке поранення в боях за місто Лиман. Попри пережите, сьо",
+      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2026/12/03-2.jpg",
+      "source": "Жмеринська РВА"
+    },
+    {
+      "area": "region",
+      "title": "Зимова казка поруч і в горах: на які екскурсії поїхати на Миколая та перед Новим роком з Вінниці - 20 хвилин",
+      "url": "https://vn.20minut.ua/Kult-podii/zimova-kazka-poruch-i-v-gorah-kudi-poyihati-na-mikolaya-ta-noviy-rik-i-12014565.html",
+      "date": "2026-12-04T18:33:00+00:00",
+      "excerpt": "Зустріч зимових свят у мандрівці дозволяє змінити обстановку та наповнитися новими враженнями. Пропонуємо добірку перевірених напрямків — від локальних екскурсій рідним краєм до масштабних зимових…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193749-zimova-kazka-poruch-i-v-gorah-na-yaki-ekskursiyi-poyihati-na-mikolaya-ta-pered-novim-rokom-z-vinnitsi.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Росіяни цілеспрямовано вбили дроном велосипедиста на Сумщині",
+      "url": "https://www.ukrinform.ua/rubric-regions/4191860-rosiani-cilespramovano-vbili-dronom-velosipedista-na-sumsini.html",
+      "date": "2026-12-04T18:55:13+00:00",
+      "excerpt": "У Шалигинській громаді Шосткинського району Сумської області внаслідок атаки російського дрона загинув місцевий житель, який пересувався на велосипеді. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796410308-412.jpg",
+      "source": "Укрінформ"
+    },
     {
       "area": "local",
       "title": "Жмеринська Публічна бібліотека запрошує на солодкі майстер-класи – Жмеринка.City",
@@ -17,21 +71,21 @@
     },
     {
       "area": "region",
-      "title": "Обрали кращі компанії серед кращих. Хто переміг у конкурсі «Народний бренд 2026» у Вінниці - 20 хвилин",
-      "url": "https://vn.20minut.ua/rubric_brand_vn/obrali-kraschi-kompaniyi-sered-kraschih-hto-peremig-u-konkursi-narodni-12014496.html",
-      "date": "2026-12-04T09:30:00+00:00",
-      "excerpt": "У Вінниці завершилося голосування за переможців конкурсу «Народний бренд 2026». Цього року містяни обирали найкращі локальні компанії у 59 номінаціях – від салонів краси, готелів та університетів до…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193285-obrali-kraschi-kompaniyi-sered-kraschih-hto-peremig-u-konkursi-narodniy-brend-2026-u-vinnitsi.webp",
+      "title": "Гранти для бізнесу на Вінниччині: допомога підприємцям - 20 хвилин",
+      "url": "https://vn.20minut.ua/novini-kompanij/ne-prosto-znayti-grant-yak-na-vinnichchini-dopomagayut-pidpriemtsyam-r-12014563.html",
+      "date": "2026-12-04T17:20:00+00:00",
+      "excerpt": "Де знайти кошти на розвиток бізнесу? Чи підходить мені грант? Як написати бізнес-план? Яку програму обрати? І чи можна використовувати штучний інтелект, щоб заощадити час і залучити більше клієнтів?",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193711-ne-prosto-znayti-grant-yak-na-vinnichchini-dopomagayut-pidpriemtsyam-rozvivati-vlasnu-spravu-pressluzhba-spilki-pidpriemtsiv-stina.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Офіційні документи",
-      "url": "https://www.ukrinform.ua/block-docs",
-      "date": "2026-12-04T09:41:28+00:00",
-      "excerpt": "",
-      "image": "https://www.ukrinform.ua/img/img_none.jpg",
-      "source": "Укрінформ"
+      "title": "На 103 році життя померла зв'язкова УПА Марія Родзінська",
+      "url": "https://suspilne.media/ivano-frankivsk/1461431-zavzdi-bula-za-ukrainu-na-103-roci-zitta-pomerla-zvazkova-upa-maria-rodzinska",
+      "date": "2026-12-04T18:50:29+00:00",
+      "excerpt": "На Івано-Франківщині померла 102-річна зв'язкова УПА Марія Родзінська. Жінка пережила Другу світову війну, повоєнні репресії, допомагала українським повстанцям, виховала сімох дітей та дочекалася онуків й правнуків — Суспільне Івано-Франківськ",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/0f/0fd4e2de5be03aa06e2a4620d8f32e244fbda767dac46625451466566cb47d52.jpg",
+      "source": "Суспільне"
     },
     {
       "area": "local",
@@ -41,24 +95,6 @@
       "excerpt": "25 грудня молодь Жмеринки запрошує на Різдвяну ходу із зірками",
       "image": "https://im2.abo.media/media/64/article/a441ad91bb654550b55c04831b6b3bee.webp",
       "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "Після російських атак вінничанам виплатять ще 1,5 мільйона гривень. На що підуть гроші - 20 хвилин",
-      "url": "https://vn.20minut.ua/Groshi/pislya-rosiyskih-atak-vinnichanam-viplatyat-sche-15-milyona-griven-na--12014455.html",
-      "date": "2026-12-04T08:08:00+00:00",
-      "excerpt": "Родини, чиї будинки постраждали після російського обстрілу, отримають кошти на ремонт вибитих вікон і дверей, а двоє травмованих — на лікування. Виконком погодив нові виплати після нещодавніх…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/93/4192870-pislya-rosiyskih-atak-vinnichanam-viplatyat-sche-15-milyona-griven-na-scho-pidut-groshi.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Зірвали плани наступу на Запоріжжя і звільнили 37 населених пунктів - командувач ДШВ розповів про операцію «Кит»",
-      "url": "https://www.ukrinform.ua/rubric-ato/4191650-zirvali-plani-nastupu-na-zaporizza-i-zvilnili-37-naselenih-punktiv-komanduvac-dsv-rozpoviv-pro-operaciu-kit.html",
-      "date": "2026-12-04T09:37:00+00:00",
-      "excerpt": "Українські військовослужбовці на Олександрівському напрямку в межах операції «Кит» звільнили 875 квадратних кілометрів території, знищили понад 16 тисяч особового складу ворога і більш як 25 тисяч повітряних цілей. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1794556812-460.jpg",
-      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -71,21 +107,21 @@
     },
     {
       "area": "region",
-      "title": "Які вулиці Вінниці сьогодні залишаться без світла, а які — без води - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/yaki-vulitsi-vinnitsi-sogodni-zalishatsya-bez-svitla-a-yaki--bez-vodi-12014477.html",
-      "date": "2026-12-04T07:36:00+00:00",
-      "excerpt": "У п'ятницю, 4 грудня, у Вінниці комунальні служби працюватимуть на кількох ділянках міста. Через ремонти частина мешканців тимчасово залишиться без води, опалення або електроенергії..",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193130-yaki-vulitsi-vinnitsi-sogodni-zalishatsya-bez-svitla-a-yaki--bez-vodi.jpeg",
+      "title": "Малєц, Глушко, Тимофєєв: за що засуджували найвідоміших вінницьких злочинців - 20 хвилин",
+      "url": "https://vn.20minut.ua/Reviews/malets-glushko-timofeev-za-scho-zasudzhuvali-nayvidomishih-vinnitskih--12014551.html",
+      "date": "2026-12-04T16:18:00+00:00",
+      "excerpt": "У різні роки Вінницю та область сколихнули вбивства цілих родин, дітей і монахині, а також серійні та замовні злочини. Зібрали кілька найрезонансніших історій, пов’язаних із регіоном, і…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193624-malets-glushko-timofeev-za-scho-zasudzhuvali-nayvidomishih-vinnitskih-zlochintsiv.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Росія стрімко розбудовує військові об’єкти поблизу кордону з Фінляндією – ЗМІ",
-      "url": "https://www.pravda.com.ua/news/2026/12/04/8066033",
-      "date": "2026-12-04T09:35:00+00:00",
-      "excerpt": "Росія розширила кілька військових об'єктів уздовж північно-східного флангу НАТО після вступу Фінляндії та Швеції до Альянсу. Будівельні роботи велися у п'яти локаціях – від Ленінградської області до Арктики.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/0/8/970444/08182070c4220e94139e549940254f7d.jpeg?w=1200&q=85&stamp=1796377017",
-      "source": "Українська правда"
+      "title": "Подарує ще радість. Військова розказала, як встановила ялинку в Краматорську",
+      "url": "https://suspilne.media/donbas/1461446-vona-podarue-se-komus-radist-alinku-v-kramatorsku-prikrasila-vijskova-medikina-z-bahmuta-z-druzami-ak-ce-bulo",
+      "date": "2026-12-04T18:48:28+00:00",
+      "excerpt": "26-річна військова медикиня родом із Бахмута Аліна Мироненко разом із друзями встановила та прикрасила новорічну ялинку на площі у Краматорську. Дерево та прикраси шукали через знайомих, а вогники на ньому запалили 3 грудня — Суспільне Донбас",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/a4/a4e4f7ed2f92801a0a71bcbe295f05c396f79b35a37c44178dc074acd5a9208c.jpg",
+      "source": "Суспільне"
     },
     {
       "area": "local",
@@ -95,6 +131,24 @@
       "excerpt": "Жмеринські ветеренари б'ють на сполох",
       "image": "https://im2.abo.media/media/64/article/bdca793898b2491784b11d131e5cd450.webp",
       "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "На Миколая знову приморозить. Чого чекати від погоди на вихідних - 20 хвилин",
+      "url": "https://vn.20minut.ua/Pogoda/na-mikolaya-znovu-primorozit-chogo-chekati-vid-pogodi-na-vihidnih-12014525.html",
+      "date": "2026-12-04T16:08:00+00:00",
+      "excerpt": "Після кількох днів із нестійкою погодою на Вінниччину повертається зимовий холод. Субота, 5 грудня, мине під хмарами з невеликим снігом, а вже в ніч на неділю температура помітно знизиться. Та…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193477-na-mikolaya-znovu-primorozit-chogo-chekati-vid-pogodi-na-vihidnih.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Від 0,5 до 3 черг: як діятимуть графіки відключення світла у суботу",
+      "url": "https://www.ukrinform.ua/rubric-economy/4191859-vid-05-do-3-cerg-ak-diatimut-grafiki-vidklucenna-svitla-u-subotu.html",
+      "date": "2026-12-04T18:46:50+00:00",
+      "excerpt": "У більшості областей України у суботу, 5 грудня, цілодобово діятимуть планові відключення електроенергії. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_10/thumb_files/630_360_1791309013-582.png",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -107,20 +161,20 @@
     },
     {
       "area": "region",
-      "title": "У Вінниці прощаються з двома Захисниками — Павлом Берьозовим та Олегом Вишнівським - 20 хвилин",
-      "url": "https://vn.20minut.ua/lyudi/u-vinnitsi-proschayutsya-z-dvoma-zahisnikami--pavlom-berozovim-ta-oleg-12014476.html",
-      "date": "2026-12-04T07:03:00+00:00",
-      "excerpt": "Павло Берьозов повернувся на фронт після поранення, а Олег Вишнівський із перших днів повномасштабного вторгнення став на захист рідного краю. Один мріяв дочекатися завершення війни й повернутися до…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193126-u-vinnitsi-proschayutsya-z-dvoma-zahisnikami--pavlom-berozovim-ta-olegom-vishnivskim.jpeg",
-      "source": "20 хвилин. Вінниця"
+      "title": "Гвардійця з Вінниччини нагородили іменним ножем за мужність на фронті",
+      "url": "https://suspilne.media/vinnytsia/1461313-vinnickogo-nacgvardijca-nagorodili-za-vzatta-rosijskogo-vijskovogo-v-polon-ta-poratunok-pobratimiv",
+      "date": "2026-12-04T15:45:00+00:00",
+      "excerpt": "Військовослужбовця 40 полку Нацгвардії з Вінниччини з позивним Хімік нагородили іменним штурмовим ножем. На Донецькому напрямку він допоміг взяти російського військового в полон та евакуювати двох поранених побратимів — Суспільне Вінниця",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/fe/fe825cff2ef67f1ee006ecf14e21d4ee1c609a7dd7d86efaeb92f8a157b3de41.jpg",
+      "source": "Суспільне Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "У Британії трьох чоловіків обвинувачують у спробі проникнути на завод, де виготовляють зброю для України",
-      "url": "https://www.ukrinform.ua/rubric-world/4191637-u-britanii-troh-colovikiv-obvinuvacuut-u-sprobi-proniknuti-na-zavod-de-vigotovlaut-zbrou-dla-ukraini.html",
-      "date": "2026-12-04T09:15:00+00:00",
-      "excerpt": "У Великій Британії трьом чоловікам висунули обвинувачення за Законом про національну безпеку у спробі проникнути на підприємство Міністерства оборони, де виготовляють артилерійські стволи для України. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_07/thumb_files/630_360_1752756123-801.jpg",
+      "title": "Всесвітній економічний форум запропонував Крістін Лагард стати його керівницею",
+      "url": "https://www.ukrinform.ua/rubric-economy/4191858-vsesvitnij-ekonomicnij-forum-zaproponuvav-kristin-lagard-stati-jogo-kerivniceu.html",
+      "date": "2026-12-04T18:43:00+00:00",
+      "excerpt": "Рада піклувальників Всесвітнього економічного форуму (WEF) запропонувала посаду голови Крістін Лагард, яка наразі обіймає посаду президентки Європейського центрального банку. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2025_12/thumb_files/630_360_1765384813-299.jpg",
       "source": "Укрінформ"
     },
     {
@@ -133,24 +187,6 @@
       "source": "Жмеринка.City"
     },
     {
-      "area": "region",
-      "title": "Графік відключення світла: де у Вінниці та області не буде електрики - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/na-vinnichchini-vvodyat-obmezhennya-elektriki-kogo-torknutsya-vidklyuc-11976644.html",
-      "date": "2026-12-04T06:00:00+00:00",
-      "excerpt": "Почали застосовувати обмеження електропостачання через напружену ситуацію в енергосистемі в Україні ще наприкінці вересня. «Вінницяобленерго» має сформований графік і застосовуватиме його у разі…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/60/4159312-grafik-vidklyuchennya-svitla-de-u-vinnitsi-ta-oblasti-ne-bude-elektriki.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Влада Литви призупинила розгортання військ біля кордону з Калінінградом",
-      "url": "https://suspilne.media/1461073-vlada-litvi-prizupinila-rozgortanna-vijsk-bila-kordonu-z-rosijskim-kaliningradom",
-      "date": "2026-12-04T09:06:04+00:00",
-      "excerpt": "Міністр оборони Литви Робертас Каунас наголосив, що за потреби військових можуть повернути на кордон у будь-який момент, а поки йде аналіз даних розвідок Литви й НАТО щодо ймовірних загроз з боку Росії — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/59/59a9fe49a774404ab85944490ecbdec479a7b7a3ab812d373a88c7373be70066.jpg",
-      "source": "Суспільне"
-    },
-    {
       "area": "local",
       "title": "У Жмеринці відзначили ветеранів спортивного руху, які виховали покоління чемпіонів – Жмеринка.City",
       "url": "https://zhmerynka.city/articles/487481/u-zhmerinci-vidznachili-veteraniv-sportivnogo-ruhu-yaki-vihovali-pokolinnya-chempioniv",
@@ -161,20 +197,20 @@
     },
     {
       "area": "region",
-      "title": "У Міжнародний день людей з інвалідністю незрячі вінничани поспілкувалися зі школярами - 20 хвилин",
-      "url": "https://vn.20minut.ua/Zdorovya/u-mizhnarodniy-den-lyudey-z-invalidnistyu-nezryachi-vinnichani-pospilk-12014469.html",
-      "date": "2026-12-03T20:30:00+00:00",
-      "excerpt": "Третього грудня відзначається Міжнародний день людей з інвалідністю. Він покликаний нагадати про важливість поваги до гідності кожної людини, забезпечення рівних можливостей, захисту прав та…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/93/4192978-u-mizhnarodniy-den-lyudey-z-invalidnistyu-nezryachi-vinnichani-pospilkuvalisya-zi-shkolyarami.jpeg",
+      "title": "З Цюриха до Вінниці доправили нові Tram 2000. Чим особливі ці вагони - 20 хвилин",
+      "url": "https://vn.20minut.ua/DTP/z-tsyuriha-do-vinnitsi-dopravili-novi-tram-2000-chim-osoblivi-tsi-vago-12014523.html",
+      "date": "2026-12-04T15:05:00+00:00",
+      "excerpt": "У трамваях є спеціальна секція, де підлога розташована лише за 36 сантиметрів від рівня рейок. Вона полегшує посадку людям на кріслах колісних, пасажирам із милицями та батькам із дитячими…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193460-z-tsyuriha-do-vinnitsi-dopravili-novi-tram-2000-chim-osoblivi-tsi-vagoni.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Росія вночі масовано атакувала українську енергетику, є руйнування у трьох областях",
-      "url": "https://www.ukrinform.ua/rubric-economy/4191629-rosia-vnoci-masovano-atakuvala-ukrainsku-energetiku-e-rujnuvanna-u-troh-oblastah.html",
-      "date": "2026-12-04T09:01:38+00:00",
-      "excerpt": "Росія вночі масовано атакувала українську енергетику, є руйнування у трьох областях — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796374786-192.jpg",
+      "title": "Оголошені імена переможців Радіодиктанту - без помилок написали двоє людей",
+      "url": "https://www.ukrinform.ua/rubric-society/4191856-ogoloseni-imena-peremozciv-radiodiktantu-bez-pomilok-napisali-dvoe-ludej.html",
+      "date": "2026-12-04T18:27:00+00:00",
+      "excerpt": "Суспільне Мовлення оголосило переможців Радіодиктанту національної єдності - 2026. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2024_10/thumb_files/630_360_1729870960-918.jpg",
       "source": "Укрінформ"
     },
     {
@@ -187,6 +223,24 @@
       "source": "Жмеринка.City"
     },
     {
+      "area": "region",
+      "title": "Понад сотню старовинних речей зібрали у музеї українського побуту на Вінниччині",
+      "url": "https://suspilne.media/vinnytsia/1461201-ponad-sotnu-starovinnih-recej-zibrali-u-muzei-ukrainskogo-pobutu-na-vinniccini",
+      "date": "2026-12-04T15:04:53+00:00",
+      "excerpt": "На Вінниччині діє музей українського побуту «Світлиця поколінь». Тут зібрали понад сотню старовинних речей, які принесли місцеві жителі — Суспільне Вінниця",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/a6/a69df93718111a35510eb0875bbae72851d43e4380576703b43c6fcd18c4df60.jpg",
+      "source": "Суспільне Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "РФ може звинуватити Україну у причетності до вибуху в ядерному центрі, щоб виправдати ескалацію – ОП",
+      "url": "https://www.pravda.com.ua/news/2026/12/04/8066125",
+      "date": "2026-12-04T18:21:00+00:00",
+      "excerpt": "В Офісі президента наголосили, що Україна не причетна до інциденту у федеральному ядерному центрі в Сарові, де стався вибух боєприпасу 3 грудня.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/2/970813/327bdfc43adf826044ef73f74c192263.jpeg?w=1200&q=85&stamp=1796408185",
+      "source": "Українська правда"
+    },
+    {
       "area": "local",
       "title": "Ще один заклад освіти у Жмеринці стає безбар’єрним: вище професійне училище реалізує 3 проєкти – Жмеринка.City",
       "url": "https://zhmerynka.city/articles/487467/sche-odin-zaklad-osviti-u-zhmerinci-staye-bezbaryernim-vische-profesijne-uchilische-realizuye-3-proyekti",
@@ -197,20 +251,20 @@
     },
     {
       "area": "region",
-      "title": "Чоловікові стало зле в дорозі: у Вінниці патрульні допомогли швидко дістатися лікарні - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/cholovikovi-stalo-zle-v-dorozi-u-vinnitsi-patrulni-dopomogli-shvidko-d-12014460.html",
-      "date": "2026-12-03T19:00:00+00:00",
-      "excerpt": "Водій звернувся до патрульних із проханням допомогти швидше доправити пасажира до медичного закладу. Чоловікові раптово стало зле, тож інспектори організували супровід автомобіля та передали його…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/93/4192888-cholovikovi-stalo-zle-v-dorozi-u-vinnitsi-patrulni-dopomogli-shvidko-distatisya-likarni.jpeg",
+      "title": "116 років на сцені: Вінницький театр імені Садовського святкує день народження - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/116-rokiv-na-stseni-vinnitskiy-teatr-imeni-sadovskogo-svyatkue-den-nar-12014540.html",
+      "date": "2026-12-04T14:03:00+00:00",
+      "excerpt": "Понад століття тут оживають драматичні історії, звучить музика та народжуються вистави, які збирають глядачів у залі. Вінницький театр імені Миколи Садовського відзначає 116-річчя. За цей час він…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193566-116-rokiv-na-stseni-vinnitskiy-teatr-imeni-sadovskogo-svyatkue-den-narodzhennya.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Віктор Вітовецький, директор Департаменту цивільного захисту та превентивної діяльності ДСНС",
-      "url": "https://www.ukrinform.ua/rubric-economy/4191433-viktor-vitoveckij-direktor-departamentu-civilnogo-zahistu-ta-preventivnoi-dialnosti-dsns.html",
-      "date": "2026-12-04T09:00:00+00:00",
-      "excerpt": "Бізнес має кілька варіантів забезпечення людей укриттями, не обов’язково будувати сховище — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796314372-811.jpeg",
+      "title": "У Шевченківському районі Києва уламки дрона впали на відкритій території, є постраждалий",
+      "url": "https://www.ukrinform.ua/rubric-regions/4191853-u-sevcenkivskomu-rajoni-kieva-ulamki-drona-vpali-na-vidkritij-teritorii-e-postrazdali.html",
+      "date": "2026-12-04T18:18:00+00:00",
+      "excerpt": "У Шевченківському районі Києва уламки дрона впали на відкритій території, є постраждалий. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2024_11/thumb_files/630_360_1732800411-699.png",
       "source": "Укрінформ"
     },
     {
@@ -223,24 +277,6 @@
       "source": "Жмеринка.City"
     },
     {
-      "area": "region",
-      "title": "Єноти, кози й шестеро лисиць: яке незвичайне господарство має вінничанка Діана Тарабан - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/enoti-kozi-y-shestero-lisits-yake-nezvichayne-gospodarstvo-mae-vinnich-12014457.html",
-      "date": "2026-12-03T18:07:00+00:00",
-      "excerpt": "Чорний, білий, рудий і кольору какао — у кожної з лисиць своя зовнішність і вдача. Вінничанка Діана Тарабан опікується шістьма такими тваринами, а ще має двох єнотів і цілу зграю кіз. Господиня…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/93/4192877-enoti-kozi-y-shestero-lisits-yake-nezvichayne-gospodarstvo-mae-vinnichanka-diana-taraban.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "У російському ядерному центрі в Сарові сталася нештатна ситуація, повідомляють про тяжкі наслідки і загиблих",
-      "url": "https://www.ukrinform.ua/rubric-world/4191602-u-rosijskomu-adernomu-centri-v-sarovi-stalasa-nestatna-situacia-povidomlaut-pro-tazki-naslidki.html",
-      "date": "2026-12-04T08:59:00+00:00",
-      "excerpt": "У російському ядерному центрі в місті Саров Нижньогородської області 4 грудня сталася «нештатна ситуація», що призвела до «тяжких наслідків» і загибелі персоналу. Центр займається, зокрема, розробкою ядерної та термоядерної зброї. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796370366-189.jpg",
-      "source": "Укрінформ"
-    },
-    {
       "area": "local",
       "title": "У Жмеринці ліцей №4 стане профільним для старшокласників: за що голосували депутати на 82 сесії – Жмеринка.City",
       "url": "https://zhmerynka.city/articles/487419/u-zhmerinci-licej-4-stane-profilnim-dlya-starshoklasnikiv-za-scho-golosuvali-deputati-na-82-sesii",
@@ -251,20 +287,20 @@
     },
     {
       "area": "region",
-      "title": "Брехня в деклараціях, хабарі, «відкати»: які корупційні справи викрили на Вінниччині у 2026 році? - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/brehnya-v-deklaratsiyah-habari-vidkati-yaki-koruptsiyni-spravi-vikrili-12014464.html",
-      "date": "2026-12-03T17:35:00+00:00",
-      "excerpt": "Упродовж 2026 року на Вінниччині правоохоронці повідомляли про корупційні схеми у різних сферах — від земельних питань і роботи територіальних центрів комплектування до оборонних закупівель та…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/93/4192901-brehnya-v-deklaratsiyah-habari-vidkati-yaki-koruptsiyni-spravi-vikrili-na-vinnichchini-u-2026-rotsi.jpeg",
-      "source": "20 хвилин. Вінниця"
+      "title": "У Вінницькій громаді з 6 до 24 грудня працюватимуть Вітальні Святого Миколая",
+      "url": "https://suspilne.media/vinnytsia/1461284-u-vinnickij-gromadi-z-6-do-24-grudna-pracuvatimut-vitalni-svatogo-mikolaa-dla-ditej",
+      "date": "2026-12-04T13:36:44+00:00",
+      "excerpt": "У Вінниці до Дня Святого Миколая відкриють святкові Вітальні для дітей. Вони працюватимуть із 6 по 24 грудня на базі міських закладів культури — Суспільне Вінниця",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/4e/4e224a933f91b82b8353ee2a1b4f893aabf196ec96734c977072bcb0b9c97c83.jpg",
+      "source": "Суспільне Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "В окупованому Луганську діти складають нормативи під наглядом силовиків — ОВА",
-      "url": "https://suspilne.media/donbas/1461100-v-okupovanomu-lugansku-pidlitkiv-zmusuut-skladati-normi-fizpidgotovki-pid-nagladom-silovikiv-iz-rf-ova",
-      "date": "2026-12-04T08:58:50+00:00",
-      "excerpt": "Луганська ОВА повідомила, що в окупованому Луганську юнаки та дівчата складають нормативи під наглядом силовиків із РФ. «Влада» РФ проводить конкурсу «Готовий до праці та оборони» — Суспільне Донбас",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/e4/e4fd3d0ef6ff6cdba37fcac9c209a7c598de28c0d37b165d6dfec9a808f19a88.jpg",
+      "title": "НАБУ заявило, що влаштувало обшуки у власниці УНН в рамках справи «Карфаген»",
+      "url": "https://suspilne.media/1461445-nabu-zaavilo-so-vlastuvalo-obsuki-u-vlasnici-agentstva-unn-v-ramkah-spravi-karfagen",
+      "date": "2026-12-04T18:16:00+00:00",
+      "excerpt": "В НАБУ пояснили, що обшуки за місцем проживання власниці інформаційного агентства УНН Лозан проводили в межах розслідування «Карфаген» — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/de/de5dd424f038ab067fffea6e65e5988e0565029d7d80efbb707bbf3e0d914592.jpg",
       "source": "Суспільне"
     },
     {
@@ -277,6 +313,24 @@
       "source": "Жмеринка.City"
     },
     {
+      "area": "region",
+      "title": "На Вінниччині вантажівка злетіла з дороги через ожеледицю — водія затисло в кабіні - 20 хвилин",
+      "url": "https://vn.20minut.ua/DTP/na-vinnichchini-vantazhivka-zletila-z-dorogi-cherez-ozheleditsyu--vodi-12014516.html",
+      "date": "2026-12-04T13:06:00+00:00",
+      "excerpt": "Ожеледиця на дорогах Вінниччини вже призводить до аварій. В одній із них водія вантажівки затисло в кабіні — рятувальникам довелося деблокувати його через лобове скло.",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193437-na-vinnichchini-vantazhivka-zletila-z-dorogi-cherez-ozheleditsyu--vodiya-zatislo-v-kabini.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Увечері РФ завдала удару по центру Києва: є постраждалі, пошкоджений офіс \"Суспільного\"",
+      "url": "https://www.pravda.com.ua/news/2026/12/04/8066124",
+      "date": "2026-12-04T18:14:00+00:00",
+      "excerpt": "Російські війська увечері 4 грудня атакували середмістя Києва: уламки БпЛА впали на відкритій території, є постраждалі.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/4/970818/44644b313f21ffa4306aecefabea8d64.jpeg?w=1200&q=85&stamp=1796408882",
+      "source": "Українська правда"
+    },
+    {
       "area": "local",
       "title": "У Жмеринці запрацював кабінет відновного лікування: логопед, лікувальний масаж та ABA-терапія – Жмеринка.City",
       "url": "https://zhmerynka.city/articles/487210/u-zhmerinci-zapracyuvav-kabinet-vidnovnogo-likuvannya-logoped-likuvalnij-masazh-ta-aba-terapiya",
@@ -287,20 +341,20 @@
     },
     {
       "area": "region",
-      "title": "Rolls-Royce, Bentley і мільйони доларів: прокуратура розслідує статки нардепа Вацака - 20 хвилин",
-      "url": "https://vn.20minut.ua/lyudi/rolls-royce-bentley-i-milyoni-dolariv-prokuratura-rozslidue-statki-nar-12014461.html",
-      "date": "2026-12-03T17:02:00+00:00",
-      "excerpt": "Народний депутат від Вінниччини Геннадій Вацак, якого знають і як власника кондитерського бізнесу з Могилів-Подільського, опинився в центрі уваги правоохоронців. Прокуратура зареєструвала два…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/93/4192891-rolls-royce-bentley-i-milyoni-dolariv-prokuratura-rozslidue-statki-nardepa-vatsaka.webp",
-      "source": "20 хвилин. Вінниця"
+      "title": "Переломи рук і ніг: у Вінниці зросла кількість травмованих через ожеледицю",
+      "url": "https://suspilne.media/vinnytsia/1461269-cerez-ozeledicu-u-vinnici-do-travmpunktu-zvernulisa-279-ludej",
+      "date": "2026-12-04T13:02:25+00:00",
+      "excerpt": "Через ожеледицю у Вінниці за три дні до травмпункту звернулися 279 людей. Найчастіше пацієнти отримували переломи рук і ніг. Комунальники використали понад 100 тонн протиожеледної суміші для обробки вулиць і тротуарів — Суспільне Вінниця",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/23/23b8c27743f413f857ae7165a0c63858f6315e8a99e67ec18747e460c09a0e14.jpg",
+      "source": "Суспільне Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Зеленський звільнив із посади голови Дарницької РДА Ковтунова, який отримав підозру в корупції",
-      "url": "https://www.ukrinform.ua/rubric-polytics/4191631-zelenskij-zvilniv-iz-posadi-golovi-darnickoi-rda-kovtunova-akij-otrimav-pidozru-v-korupcii.html",
-      "date": "2026-12-04T08:58:00+00:00",
-      "excerpt": "Президент Володимир Зеленський звільнив Олександра Ковтунова з посади голови Дарницької районної в місті Києві державної адміністрації. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796375316-622.jpg",
+      "title": "Наступальний потенціал військових РФ поступово знижується - Трегубов",
+      "url": "https://www.ukrinform.ua/rubric-ato/4191851-nastupalnij-potencial-vijskovih-rf-postupovo-znizuetsa-tregubov.html",
+      "date": "2026-12-04T18:11:00+00:00",
+      "excerpt": "На Харківщині окупаційні війська РФ досі намагаються тиснути на позиції Сил оборони, зокрема, в районі річки Оскіл і в напрямку Куп'янська. Однак їх загальна активність нині значно нижча, ніж у попередні місяці, а \"всі спроби ворога десь насправді рвонути особливого успіху не мають\". — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_01/thumb_files/630_360_1767811141-375.png",
       "source": "Укрінформ"
     },
     {
@@ -310,60 +364,6 @@
       "date": "2026-11-25T10:11:00+00:00",
       "excerpt": "У Жмеринці об’єднують зусилля різних служб заради захисту дітей та підтримки сімей",
       "image": "https://im2.abo.media/media/64/article/d3ac96a3075141259336348cc03b5b46.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "Тут зупинялися Петлюра та Сікорський: шість історій готелів старої Вінниці - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/tut-zupinyalisya-petlyura-ta-sikorskiy-shist-istoriy-goteliv-staroyi-v-12014450.html",
-      "date": "2026-12-03T16:18:00+00:00",
-      "excerpt": "Колись у центрі міста працювали готелі, які дивували гостей технічними проривами, приймали політиків, військових і митців та ставали свідками історичних подій. Одні будівлі пережили кілька епох…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/93/4192820-tut-zupinyalisya-petlyura-ta-sikorskiy-shist-istoriy-goteliv-staroyi-vinnitsi.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Викрили агентурну мережу російських спецслужб, яка готувала теракти і вбивства військових в Україні та ЄС",
-      "url": "https://www.ukrinform.ua/rubric-society/4191633-vikrili-agenturnu-merezu-rosijskih-specsluzb-aka-gotuvala-terakti-i-vbivstva-vijskovih-v-ukraini-ta-es.html",
-      "date": "2026-12-04T08:55:00+00:00",
-      "excerpt": "Національна поліція у взаємодії зі СБУ викрили агентурну мережу спецслужб РФ, через яку вербували людей для терактів, підпалів і диверсій в Україні та Європі. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796374816-9658.jpeg",
-      "source": "Укрінформ"
-    },
-    {
-      "area": "local",
-      "title": "Допомога військовим, підтримка жмеринчан і компенсація тарифів на воду: акценти виконкому у Жмеринці – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/487061/dopomoga-vijskovim-pidtrimka-zhmerinchan-i-kompensaciya-tarifiv-na-vodu-akcenti-vikonkomu-u-zhmerinci",
-      "date": "2026-11-24T11:00:00+00:00",
-      "excerpt": "Допомога військовим, підтримка жмеринчан і компенсація тарифів на воду",
-      "image": "https://im2.abo.media/media/64/article/6fddbbe5d9654e2f8b8e43358b814b0c.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "Для дітей-сиріт у Вінниці влаштували майстер-клас до Дня Святого Миколая - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/dlya-ditey-sirit-u-vinnitsi-vlashtuvali-mayster-klas-do-dnya-svyatogo--12014442.html",
-      "date": "2026-12-03T16:04:00+00:00",
-      "excerpt": "Напередодні свята діти прикрашали різдвяне печиво, розмальовували тематичні фігурки та отримали солодкі подарунки. Їхнім опікунам, піклувальникам і прийомним батькам також передали матеріальну…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/93/4192784-dlya-ditey-sirit-u-vinnitsi-vlashtuvali-mayster-klas-do-dnya-svyatogo-mikolaya.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "У чотирьох областях є знеструмлення: Міненерго про наслідки нічних обстрілів",
-      "url": "https://suspilne.media/1461086-u-cotiroh-oblastah-e-znestrumlenna-u-minenergo-rozpovili-pro-situaciu-zi-svitlom-pisla-nicnih-obstriliv",
-      "date": "2026-12-04T08:55:00+00:00",
-      "excerpt": "Через російські обстріли енергооб'єктів знеструмлена частина споживачів у Дніпропетровській, Запорізькій, Сумській та Харківській областях. Складною залишається ситуація у Дніпрі, Дніпровському та Запорізькому регіонах — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/18/1834646074124c08b20ef7e856c63eacb80e23dcaf5126891a6e56cd830921b1.jpg",
-      "source": "Суспільне"
-    },
-    {
-      "area": "local",
-      "title": "Приїхав з Польщі, аби захищати Україну: додому «на щиті» повертається 20-річний Владислав Тішин – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/486904/priihav-z-polschi-abi-zahischati-ukrainu-dodomu-na-schiti-povertayetsya-20-richnij-vladislav-tishin",
-      "date": "2026-11-23T12:34:00+00:00",
-      "excerpt": "Жмеринська громада у скорботі за 20-річним Воїном із с. Мартинівка",
-      "image": "https://im2.abo.media/media/64/article/b69bd0a7d6df4447b318b976deaf2071.webp",
       "source": "Жмеринка.City"
     }
   ]
