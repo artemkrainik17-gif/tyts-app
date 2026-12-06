@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:16:38.612774+00:00",
+  "updated_at": "2026-12-06T01:42:07.950226+00:00",
   "distribution_target": {
     "local": 40,
     "region": 30,
@@ -28,7 +28,7 @@
       "area": "ukraine",
       "title": "Офіційні документи",
       "url": "https://www.ukrinform.ua/block-docs",
-      "date": "2026-12-05T19:15:30+00:00",
+      "date": "2026-12-06T01:41:10+00:00",
       "excerpt": "",
       "image": "https://www.ukrinform.ua/img/img_none.jpg",
       "source": "Укрінформ"
@@ -53,11 +53,11 @@
     },
     {
       "area": "ukraine",
-      "title": "На Херсонщині через артилерійський обстріл постраждали двоє людей",
-      "url": "https://www.ukrinform.ua/rubric-regions/4192112-na-hersonsini-cerez-artilerijskij-obstril-postrazdali-dvoe-ludej.html",
-      "date": "2026-12-05T19:08:49+00:00",
-      "excerpt": "Сьогодні, 5 грудня, близько 05:15 російські окупанти з артилерії обстріляли Нововоронцовку на Херсонщині. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2024_10/thumb_files/630_360_1730304558-605.jpg",
+      "title": "«Карпатська зміна»: на відпочинок до Львівщини й Закарпаття вирушили 340 дітей із Сумської області",
+      "url": "https://www.ukrinform.ua/rubric-regions/4192138-karpatska-zmina-na-vidpocinok-do-lvivsini-j-zakarpatta-virusili-340-ditej-iz-sumskoi-oblasti.html",
+      "date": "2026-12-06T01:11:00+00:00",
+      "excerpt": "Ще 340 дітей із Сумської та Шосткинської громад вирушили на відпочинок до Львівської та Закарпатської областей у межах ініціативи «Карпатська зміна». — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796519691-398.jpg",
       "source": "Укрінформ"
     },
     {
@@ -80,12 +80,12 @@
     },
     {
       "area": "ukraine",
-      "title": "У Харкові призупинили роботу ліфтів",
-      "url": "https://www.ukrinform.ua/rubric-regions/4192111-u-harkovi-prizupinili-robotu-liftiv.html",
-      "date": "2026-12-05T19:00:23+00:00",
-      "excerpt": "У Харкові через брак електроенергії призупинили роботу ліфтів. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796497122-436.png",
-      "source": "Укрінформ"
+      "title": "Ракети та безпілотники атакували хімічний завод у Тверській області РФ: спалахнула пожежа",
+      "url": "https://www.pravda.com.ua/news/2026/12/06/8066252",
+      "date": "2026-12-06T00:55:00+00:00",
+      "excerpt": "Хімічний завод у Редкіно, де виробляють компоненти для крилатих ракет, атакували безпілотники й ракети. Офіційного підтвердження наразі немає.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/c/971418/bc0daff2b5ad129403e5f047f607b898.jpeg?w=1200&q=85&stamp=1796518955",
+      "source": "Українська правда"
     },
     {
       "area": "local",
@@ -116,12 +116,12 @@
     },
     {
       "area": "ukraine",
-      "title": "Протягом тижня ППО знешкодила 82% російських ударних БпЛА – Генштаб",
-      "url": "https://www.pravda.com.ua/news/2026/12/05/8066241",
-      "date": "2026-12-05T18:55:00+00:00",
-      "excerpt": "Росія застосувала понад 1750 ударних БпЛА і імітаторів, українська ППО знищила більше 1440 дронів, зокрема понад 900 реактивних «Шахедів».",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/0/e/971329/0e82834bc0fdd143c530f34e855a9f90.jpeg?w=1200&q=85&stamp=1796496989",
-      "source": "Українська правда"
+      "title": "Пік зорепаду Гемініди очікується у ніч на 14 грудня",
+      "url": "https://www.ukrinform.ua/rubric-world/4191027-pik-zorepadu-geminidi-ocikuetsa-u-nic-na-14-grudna.html",
+      "date": "2026-12-06T00:47:00+00:00",
+      "excerpt": "У ніч на понеділок, 14 грудня, метеорний потік Гемініди досягне свого піка. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796229950-678.png",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -130,33 +130,6 @@
       "date": "2026-12-01T08:16:00+00:00",
       "excerpt": "Жмеринські ветеренари б'ють на сполох",
       "image": "https://im2.abo.media/media/64/article/bdca793898b2491784b11d131e5cd450.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "62 трансплантацій: як розвивають трансплантологію на Вінниччині",
-      "url": "https://suspilne.media/vinnytsia/1460317-62-peresadki-organiv-za-pat-rokiv-vinnickij-centr-transplantacii-uvijsov-do-visimki-providnih-v-ukraini",
-      "date": "2026-12-05T14:26:17+00:00",
-      "excerpt": "Вінницька лікарня імені Пирогова увійшла до вісімки медзакладів України за кількістю трансплантацій. Скільки органів пересадили, як потрапити до листа очікування та які плани на 2027 рік — Суспільне Вінниця",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/93/9369afc6c27852039401e4741e36ba2d79cff67971038fa9f9a846fc93c3e829.jpg",
-      "source": "Суспільне Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Графіки відключення світла у неділю цілодобово діятимуть у більшості областей",
-      "url": "https://www.ukrinform.ua/rubric-economy/4192107-grafiki-vidklucenna-svitla-u-nedilu-cilodobovo-diatimut-u-bilsosti-oblastej.html",
-      "date": "2026-12-05T18:52:00+00:00",
-      "excerpt": "У більшості областей України у неділю, 6 грудня, цілодобово діятимуть планові відключення електроенергії. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_07/thumb_files/630_360_1783432253-636.jpg",
-      "source": "Укрінформ"
-    },
-    {
-      "area": "local",
-      "title": "Заборона зупинки та зміна напрямку руху: у Жмеринці в центрі встановлять нові дорожні знаки – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/487719/zaborona-zupinki-ta-zmina-napryamku-ruhu-u-zhmerinci-v-centri-vstanovlyat-novi-dorozhni-znaki-",
-      "date": "2026-11-30T14:09:00+00:00",
-      "excerpt": "У Жмеринці в центрі встановлять нові дорожні знаки",
-      "image": "https://im2.abo.media/media/64/article/3e1c2a1e12434443ae25a387139d0a7f.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -170,12 +143,39 @@
     },
     {
       "area": "ukraine",
-      "title": "В ОБСЄ занепокоєні ударом РФ, внаслідок якого пошкоджено офіс Суспільного",
-      "url": "https://suspilne.media/1461769-v-obse-vislovili-zanepokoenna-cerez-poskodzenna-ofisu-suspilnogo-vnaslidok-ataki-rf",
-      "date": "2026-12-05T18:44:08+00:00",
-      "excerpt": "Представник ОБСЄ з питань свободи ЗМІ Яна Браату також закликав російську владу «дотримуватися норм міжнародного гуманітарного права та забезпечити захист цивільних об'єктів» — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/c3/c31968cc9cb6cf83df86e3e883e49d7f6ff46b6e037deabd5118d067b2e7e915.jpg",
-      "source": "Суспільне"
+      "title": "Гурт «ДахаБраха» зібрав повний зал у Стамбулі",
+      "url": "https://www.ukrinform.ua/rubric-culture/4192135-gurt-dahabraha-zibrav-povnij-zal-u-stambuli.html",
+      "date": "2026-12-06T00:26:00+00:00",
+      "excerpt": "У Стамбулі 4 грудня відбувся концерт українського гурту «ДахаБраха». Усі квитки на виступ у залі Fiba Salon İKSV було розкуплено. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796519131-690.jpg",
+      "source": "Укрінформ"
+    },
+    {
+      "area": "local",
+      "title": "Заборона зупинки та зміна напрямку руху: у Жмеринці в центрі встановлять нові дорожні знаки – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/487719/zaborona-zupinki-ta-zmina-napryamku-ruhu-u-zhmerinci-v-centri-vstanovlyat-novi-dorozhni-znaki-",
+      "date": "2026-11-30T14:09:00+00:00",
+      "excerpt": "У Жмеринці в центрі встановлять нові дорожні знаки",
+      "image": "https://im2.abo.media/media/64/article/3e1c2a1e12434443ae25a387139d0a7f.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "Міська рада оплатить 70% ремонту підвалів у вінницьких багатоповерхівках. Що потрібно зробити мешканцям - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/miska-rada-oplatit-70-remontu-pidvaliv-u-vinnitskih-bagatopoverhivkah--12014574.html",
+      "date": "2026-12-05T13:12:00+00:00",
+      "excerpt": "Після масованої атаки 29 листопада підвали багатоповерхівок знову стали прихистком для багатьох вінничан. Тепер мешканці будинків, які мають придатні для цього приміщення, можуть отримати з бюджету…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193902-miska-rada-oplatit-70-remontu-pidvaliv-u-vinnitskih-bagatopoverhivkah-scho-potribno-zrobiti-meshkantsyam.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Україські військові вперше перевезли гаубицю на позицію за допомогою НРК",
+      "url": "https://www.ukrinform.ua/rubric-ato/4192014-ukraiski-vijskovi-vperse-perevezli-gaubicu-na-poziciu-za-dopomogou-nrk.html",
+      "date": "2026-12-05T23:59:00+00:00",
+      "excerpt": "Бійці Третьої окремої штурмової бригади вперше доправили гаубицю на вогневу позицію за допомогою наземного роботизованого комплексу. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_05/thumb_files/630_360_1778251458-228.jpg",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -197,20 +197,20 @@
     },
     {
       "area": "region",
-      "title": "Учитель з Вінниччини здійснив понад 200 волонтерських поїздок на фронт",
-      "url": "https://suspilne.media/vinnytsia/1461658-motivacia-zakincenna-ciei-vijni-ucitel-z-vinniccini-zdijsniv-ponad-200-volonterskih-poizdok-na-front",
-      "date": "2026-12-05T13:32:25+00:00",
-      "excerpt": "Учитель фізкультури та землевпорядник Олександр Чайнюк із Вінниччини здійснив понад 200 поїздок на фронт. Як чоловік поєднує роботу з волонтерством та допомагає військовим — Суспільне Вінниця",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/03/03b31913e1df9854be5f3e0107823c24a9def6095493e54508c1f49174643d66.jpg",
-      "source": "Суспільне Вінниця"
+      "title": "Батьки просять зробити укриття біля садочка №31. Що відповіла Вінницька міська рада на петицію? - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/batki-prosili-ukrittya-bilya-sadochka-31-scho-vidpovila-vinnitska-misk-12014609.html",
+      "date": "2026-12-05T12:31:00+00:00",
+      "excerpt": "Батьки вихованців вінницького дитсадка №31 просять облаштувати укриття поблизу закладу, адже під час повітряних тривог дітям доводиться долати майже пів кілометра до захисної споруди ліцею №16…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/95/4194076-batki-prosyat-zrobiti-ukrittya-bilya-sadochka-31-scho-vidpovila-vinnitska-miska-rada-na-petitsiyu.jpeg",
+      "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Екскомбат \"Вовків Да Вінчі\" Філімонов став командиром 59-ї штурмової бригади",
-      "url": "https://www.pravda.com.ua/news/2026/12/05/8066237",
-      "date": "2026-12-05T18:35:00+00:00",
-      "excerpt": "Олександр Сак очолив штаб 9 армійського корпусу, бригаду безпілотних систем прийняв Сергій Філімонов.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/e/b/971313/eb90a0023d688dbfe35ceb8c6dd53af4.jpeg?w=1200&q=85&stamp=1796495752",
+      "title": "Росіяни знову вдарили по Запоріжжю: 23 постраждалих, серед них четверо дітей",
+      "url": "https://www.pravda.com.ua/news/2026/12/06/8066247",
+      "date": "2026-12-05T23:36:00+00:00",
+      "excerpt": "Росія завдала масованого удару по Запоріжжю: пошкоджено житло, поранено 23 особи, зокрема четверо дітей. Є руйнування багатоповерхівки та інфраструктури.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/1/971352/41f683a9db22bbf995d4302359b72bf5.jpeg?w=1200&q=85&stamp=1796504025",
       "source": "Українська правда"
     },
     {
@@ -224,21 +224,21 @@
     },
     {
       "area": "region",
-      "title": "Міська рада оплатить 70% ремонту підвалів у вінницьких багатоповерхівках. Що потрібно зробити мешканцям - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/miska-rada-oplatit-70-remontu-pidvaliv-u-vinnitskih-bagatopoverhivkah--12014574.html",
-      "date": "2026-12-05T13:12:00+00:00",
-      "excerpt": "Після масованої атаки 29 листопада підвали багатоповерхівок знову стали прихистком для багатьох вінничан. Тепер мешканці будинків, які мають придатні для цього приміщення, можуть отримати з бюджету…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193902-miska-rada-oplatit-70-remontu-pidvaliv-u-vinnitskih-bagatopoverhivkah-scho-potribno-zrobiti-meshkantsyam.jpeg",
+      "title": "Що варто покращити в організації збору одягу через контейнери? Ми запитали вінничан - 20 хвилин",
+      "url": "https://vn.20minut.ua/lyudi/scho-varto-pokraschiti-v-organizatsiyi-zboru-odyagu-cherez-konteyneri--12014598.html",
+      "date": "2026-12-05T11:34:00+00:00",
+      "excerpt": "Біля боксів «Кошик добра» у Вінниці залишають пакети з одягом просто на землі. Фото та відео переповнених контейнерів і речей поруч із ними з’являються у соцмережах. Виникають питання до…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/95/4194048-scho-varto-pokraschiti-v-organizatsiyi-zboru-odyagu-cherez-konteyneri-mi-zapitali-vinnichan.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Родини захисників «Азовсталі» просять поки не виходити на акції за полонених",
-      "url": "https://suspilne.media/zaporizhzhia/1461759-asociacia-rodin-zahisnikiv-azovstali-zaklikala-timcasovo-utrimatisa-vid-ucasti-v-akciah-na-pidtrimku-polonenih",
-      "date": "2026-12-05T18:25:13+00:00",
-      "excerpt": "Асоціація родин захисників «Азовсталі» закликала тимчасово утриматися від вуличних акцій і скасувала анонси на вихідні через удар російського безпілотника по людях у Запоріжжі 5 грудня — Суспільне Запоріжжя",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/b3/b31c6c23b6578c673806aead924f0695382ab7256ffb002a1857036b2849cccb.jpg",
-      "source": "Суспільне"
+      "title": "Удар РФ по Запоріжжю: кількість постраждалих зросла до 22, серед них четверо дітей",
+      "url": "https://www.ukrinform.ua/rubric-regions/4192130-udar-rf-po-zaporizzu-kilkist-poranenih-zrosla-do-15-sered-nih-dvoe-ditej.html",
+      "date": "2026-12-05T23:34:00+00:00",
+      "excerpt": "Унаслідок російської атаки на Запоріжжя поранень зазнали 22 особи, у тому числі четверо дітей. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796506273-726.jpg",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -251,20 +251,20 @@
     },
     {
       "area": "region",
-      "title": "Виготовляли прикраси на ялинки: у Вінниці влаштували свято дітям рятувальників",
-      "url": "https://suspilne.media/vinnytsia/1461649-vigotovlali-alinkovi-prikrasi-u-vinnici-vlastuvali-svato-dla-ditej-ratuvalnikiv",
-      "date": "2026-12-05T12:51:53+00:00",
-      "excerpt": "У Вінниці 5 грудня для 16 дітей рятувальників організували благодійні майстер-класи з гончарства. Діти виготовляли керамічні ялинкові прикраси та відвідали резиденцію Святого Миколая — Суспільне Вінниця",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/6d/6d43cd813d110bf93f1b6268182db62014d0d99da4340a528a7cb466200d45df.jpg",
-      "source": "Суспільне Вінниця"
+      "title": "Фура врізалася в напівпричіп біля Десни: ще три ДТП з постраждалими сталися на Вінниччині - 20 хвилин",
+      "url": "https://vn.20minut.ua/DTP/fura-vrizalasya-v-napivprichip-bilya-desni-sche-tri-dtp-z-postrazhdali-12014587.html",
+      "date": "2026-12-05T10:02:00+00:00",
+      "excerpt": "За один день у Вінниці, поблизу Десни та в Гайсині сталися чотири дорожньо-транспортні пригоди. У трьох із них під колеса автомобілів потрапили пішоходи, ще в одній зіткнулися дві вантажівки. Усіх…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193980-fura-vrizalasya-v-napivprichip-bilya-desni-sche-tri-dtp-z-postrazhdalimi-stalisya-na-vinnichchini.jpeg",
+      "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Унаслідок удару по Ізюмській громаді постраждали двоє людей",
-      "url": "https://www.ukrinform.ua/rubric-regions/4192103-unaslidok-udaru-po-izumskij-gromadi-postrazdali-dvoe-ludej.html",
-      "date": "2026-12-05T18:22:56+00:00",
-      "excerpt": "Російська армія завдала удару безпілотником по Ізюмській громаді на Харківщині; за попередніми даними, постраждали двоє людей. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_11/thumb_files/630_360_1762590638-279.jpeg",
+      "title": "«Слідство.Інфо» заявило, що на його журналісток напали в Австрії",
+      "url": "https://www.ukrinform.ua/rubric-society/4192133-slidstvoinfo-zaavilo-so-na-jogo-zurnalistok-napali-v-avstrii.html",
+      "date": "2026-12-05T23:20:00+00:00",
+      "excerpt": "В агенції «Слідство.Інфо» заявили, що на двох її журналісток напали у передмісті Відня, коли вони виконували редакційне завдання. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796512774-450.jpg",
       "source": "Укрінформ"
     },
     {
@@ -287,21 +287,21 @@
     },
     {
       "area": "region",
-      "title": "Батьки просять зробити укриття біля садочка №31. Що відповіла Вінницька міська рада на петицію? - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/batki-prosili-ukrittya-bilya-sadochka-31-scho-vidpovila-vinnitska-misk-12014609.html",
-      "date": "2026-12-05T12:31:00+00:00",
-      "excerpt": "Батьки вихованців вінницького дитсадка №31 просять облаштувати укриття поблизу закладу, адже під час повітряних тривог дітям доводиться долати майже пів кілометра до захисної споруди ліцею №16…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/95/4194076-batki-prosyat-zrobiti-ukrittya-bilya-sadochka-31-scho-vidpovila-vinnitska-miska-rada-na-petitsiyu.jpeg",
+      "title": "Погрожував злити інтимні відео й примушував до сексу: на Вінниччині засудили 24-річного чоловіка - 20 хвилин",
+      "url": "https://vn.20minut.ua/Kryminal/pogrozhuvav-zliti-intimni-video-y-primushuvav-do-seksu-na-vinnichchini-12014520.html",
+      "date": "2026-12-05T09:13:00+00:00",
+      "excerpt": "Після розриву стосунків чоловік не відпускав колишню дівчину: вимагав зустрічей, а відмову супроводжував погрозами оприлюднити її інтимні записи. Дівчині було 17 років. За злочини, які тривали майже…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193453-pogrozhuvav-zliti-intimni-video-y-primushuvav-do-seksu-na-vinnichchini-zasudili-24-richnogo-cholovika.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "МЗС - у річницю Будапештського меморандуму: Вирок у Гаазі найкраще засвідчить, що гіркий урок засвоєно",
-      "url": "https://www.ukrinform.ua/rubric-polytics/4192098-mzs-u-ricnicu-budapestskogo-memorandumu-virok-u-gaazi-najkrase-zasvidcit-so-girkij-urok-zasvoeno.html",
-      "date": "2026-12-05T18:15:00+00:00",
-      "excerpt": "Будапештський меморандум став одним із найболючіших уроків міжнародної безпекової політики. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_02/thumb_files/630_360_1740674179-301.jpg",
-      "source": "Укрінформ"
+      "title": "РФ завдала масованого удару по Запоріжжю — 1747 день війни",
+      "url": "https://suspilne.media/1461805-masovanij-udar-po-zaporizzu-asociacia-rodin-zahisnikiv-azovstali-zaklikala-utrimatis-vid-akcij-1747-den-vijni",
+      "date": "2026-12-05T23:04:55+00:00",
+      "excerpt": "Понад 20 поранених через удар по Запоріжжю, людей закликають не виходити на акції підтримки полонених через загрозу обстрілів — 6 грудня, 1747 день війни — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/af/af645b0326c3a3239383fc298268d775acec892f6ab6f77fa86f8c315b47bde3.jpg",
+      "source": "Суспільне"
     },
     {
       "area": "local",
@@ -314,21 +314,21 @@
     },
     {
       "area": "region",
-      "title": "У Вінниці вшанували пам'ять військового Віктора Квасюка",
-      "url": "https://suspilne.media/vinnytsia/1461615-hocetsa-sob-pro-nih-culi-znali-j-pamatali-u-vinnici-vidbuvsa-avtoprobig-u-pamat-pro-poleglogo-zahisnika",
-      "date": "2026-12-05T12:06:54+00:00",
-      "excerpt": "У Вінниці 5 грудня хвилиною мовчання та автопробігом вшанували пам'ять полеглого нацгвардійця Віктора Квасюка на позивний «Бригадир». Акцію організувала дружина захисника у четверті роковини його загибелі — Суспільне Вінниця",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/9e/9e81ecfdaca1f437e50c305b63d3583d2edeec27cb03eaaf2116ffbb46bfd6db.jpg",
-      "source": "Суспільне Вінниця"
+      "title": "«Стійкість через EQ»: 148 молодих людей створили 25 картин - 20 хвилин",
+      "url": "https://vn.20minut.ua/novini-kompanij/stiykist-cherez-eq-148-molodih-lyudey-25-kartin-i-plani-prodovzhiti-pr-12014564.html",
+      "date": "2026-12-05T08:00:00+00:00",
+      "excerpt": "26 листопада у Вінницькій обласній універсальній науковій бібліотеці імені Валентина Отамановського відбулася фінальна подія проєкту «Стійкість через EQ: програма розвитку емоційного інтелекту…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193724-stiykist-cherez-eq-148-molodih-lyudey-25-kartin-i-plani-prodovzhiti-programu-sotsialna-reklama.jpeg",
+      "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "6 грудня у більшості областей України вимикатимуть світло за графіками",
-      "url": "https://suspilne.media/1461763-6-grudna-u-bilsosti-oblastej-ukraini-vimikatimut-svitlo-za-grafikami-ukrenergo",
-      "date": "2026-12-05T18:10:29+00:00",
-      "excerpt": "У компанії порадили українцям перевіряти актуальні графіки відключень на офіційних сторінках операторів систем розподілу (обленерго) кожного конкретного регіону — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/fd/fd72bb6fc55ef4516db951720d28978e5d13ef9e8e271c0ac9b683b4d3e7ceb2.jpg",
-      "source": "Суспільне"
+      "title": "У США вперше за багато років стратили колишнього військового",
+      "url": "https://www.pravda.com.ua/news/2026/12/06/8066251",
+      "date": "2026-12-05T22:55:00+00:00",
+      "excerpt": "На військовій базі у Техасі стратили Нідаля Хасана за вбивство 13 людей у 2009 році. Виконання вироку відбулося у присутності рідних загиблих.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/6/971386/169188d6d35ee2c777530542216506de.jpeg?w=1200&q=85&stamp=1796511596",
+      "source": "Українська правда"
     },
     {
       "area": "local",
@@ -341,20 +341,20 @@
     },
     {
       "area": "region",
-      "title": "Що варто покращити в організації збору одягу через контейнери? Ми запитали вінничан - 20 хвилин",
-      "url": "https://vn.20minut.ua/lyudi/scho-varto-pokraschiti-v-organizatsiyi-zboru-odyagu-cherez-konteyneri--12014598.html",
-      "date": "2026-12-05T11:34:00+00:00",
-      "excerpt": "Біля боксів «Кошик добра» у Вінниці залишають пакети з одягом просто на землі. Фото та відео переповнених контейнерів і речей поруч із ними з’являються у соцмережах. Виникають питання до…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/95/4194048-scho-varto-pokraschiti-v-organizatsiyi-zboru-odyagu-cherez-konteyneri-mi-zapitali-vinnichan.jpeg",
+      "title": "Повернувся з-за кордону, щоб знову воювати: Вінниця прощається із 40-річним захисником Дмитром Мудренком - 20 хвилин",
+      "url": "https://vn.20minut.ua/lyudi/povernuvsya-z-za-kordonu-schob-znovu-voyuvati-vinnitsya-proschaetsya-i-12014572.html",
+      "date": "2026-12-05T07:47:00+00:00",
+      "excerpt": "Він пройшов АТО/ООС, найгарячіші напрямки повномасштабної війни та повернувся на передову після поранення. Старший солдат із позивним «Святий» загинув у бою на Донеччині ще у травні 2024 року…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/94/4193894-povernuvsya-z-za-kordonu-schob-znovu-voyuvati-vinnitsya-proschaetsya-iz-40-richnim-zahisnikom-dmitrom-mudrenkom.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Росіяни атакували об’єкт інфраструктури у Франківську, є постраждалі",
-      "url": "https://www.ukrinform.ua/rubric-regions/4192067-rosiani-atakuvali-obekt-infrastrukturi-u-frankivsku-e-postrazdala.html",
-      "date": "2026-12-05T18:10:00+00:00",
-      "excerpt": "У Івано-Франківську внаслідок атаки РФ пошкоджений об’єкт інфраструктури, двоє людей постраждали. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796494297-407.jpg",
+      "title": "Від початку повномасштабної війни на Донеччині загинули щонайменше 266 дітей - ОВА",
+      "url": "https://www.ukrinform.ua/rubric-regions/4192129-vid-pocatku-povnomasstabnoi-vijni-na-doneccini-zaginuli-sonajmense-266-ditej-ova.html",
+      "date": "2026-12-05T22:49:00+00:00",
+      "excerpt": "У Донецькій області від початку повномасштабного вторгнення Росії загинули 266 дітей, проте ці дані не враховують жертв у захоплених Маріуполі та Волновасі. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2024_03/thumb_files/630_360_1709368669-308.jpg",
       "source": "Укрінформ"
     },
     {
