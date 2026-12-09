@@ -1,11 +1,38 @@
 {
-  "updated_at": "2026-12-08T13:09:38.625335+00:00",
+  "updated_at": "2026-12-09T11:14:03.122779+00:00",
   "distribution_target": {
     "local": 40,
     "region": 30,
     "ukraine": 30
   },
   "items": [
+    {
+      "area": "local",
+      "title": "Жмеринчанин Вадим Демчуков – майстер спорту України з кікбоксингу – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/488569/zhmerinchanin-vadim-demchukov-majster-sportu-ukraini-z-kikboksingu",
+      "date": "2026-12-08T13:14:00+00:00",
+      "excerpt": "Жмеринчанин Вадим Демчуков – майстер спорту України з кікбоксингу",
+      "image": "https://im2.abo.media/media/64/article/3aa23df9cfb44d2dacd6f159c1716b15.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "На Вінниччині відновлюють лікарню після російської атаки - 20 хвилин",
+      "url": "https://vn.20minut.ua/novini-kompanij/na-vinnichchini-vidnovlyuyut-likarnyu-yaka-postrazhdala-vid-rosiyskoyi-12014915.html",
+      "date": "2026-12-09T10:50:00+00:00",
+      "excerpt": "На Вінниччині відновлюють корпуси лікарні, яка постраждала внаслідок російської повітряної атаки. Голова обласної Ради Вячеслав Соколовий та начальниця обласної військової адміністрації Наталя…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/97/4196128-na-vinnichchini-vidnovlyuyut-likarnyu-yaka-postrazhdala-vid-rosiyskoyi-povitryanoyi-ataki-pressluzhba-vinnitskoyi-oblasnoyi-radi.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Офіційні документи",
+      "url": "https://www.ukrinform.ua/block-docs",
+      "date": "2026-12-09T11:12:58+00:00",
+      "excerpt": "",
+      "image": "https://www.ukrinform.ua/img/img_none.jpg",
+      "source": "Укрінформ"
+    },
     {
       "area": "local",
       "title": "Депутати не з’явилися на позачергову сесію у Жмеринці: які питання мали розглянути – Жмеринка.City",
@@ -17,21 +44,21 @@
     },
     {
       "area": "region",
-      "title": "Понад пів року приховувала від батьків: друга родини обвинувачують у насильстві над 13-річною - 20 хвилин",
-      "url": "https://vn.20minut.ua/Kryminal/ponad-piv-roku-prihovuvala-vid-batkiv-druga-rodini-obvinuvachuyut-u-na-12014798.html",
-      "date": "2026-12-08T13:05:00+00:00",
-      "excerpt": "35-річного жителя Тульчинського району обвинувачують у зґвалтуванні 13-річної дівчинки, родину якої він добре знав. За даними слідства, чоловік понад пів року запрошував дитину до себе додому та…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195357-ponad-piv-roku-prihovuvala-vid-batkiv-druga-rodini-obvinuvachuyut-u-nasilstvi-nad-13-richnoyu.jpeg",
+      "title": "Де у Вінниці 9 грудня не буде опалення, гарячої води та світла. Адреси - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/de-u-vinnitsi-9-grudnya-ne-bude-opalennya-garyachoyi-vodi-ta-svitla-ad-12014876.html",
+      "date": "2026-12-09T09:02:00+00:00",
+      "excerpt": "У середу, 9 грудня, у Вінниці тимчасово обмежать подачу опалення, гарячої води та електроенергії за окремими адресами. Також комунальники ремонтуватимуть водогони. Публікуємо перелік адрес.",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195953-de-u-vinnitsi-9-grudnya-ne-bude-opalennya-garyachoyi-vodi-ta-svitla-adresi.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Офіційні документи",
-      "url": "https://www.ukrinform.ua/block-docs",
-      "date": "2026-12-08T13:08:33+00:00",
-      "excerpt": "",
-      "image": "https://www.ukrinform.ua/img/img_none.jpg",
-      "source": "Укрінформ"
+      "title": "ДШВ розповіли, як у межах операції \"Кит\" відкрили Великоновосілківський напрямок",
+      "url": "https://www.pravda.com.ua/news/2026/12/09/8066859",
+      "date": "2026-12-09T11:07:00+00:00",
+      "excerpt": "Під час операції \"Кит\" на Олександрівському напрямку десантникам вдалося відтягнути сили ворога не лише від Запоріжжя, а й від Покровського напрямку – завдяки звільненню одного з ключових сіл – Комара на Донеччині.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/2/974124/92f75d07990d25527e44cc2fbe71d788.jpeg?w=1200&q=85&stamp=1796814369",
+      "source": "Українська правда"
     },
     {
       "area": "local",
@@ -44,47 +71,20 @@
     },
     {
       "area": "region",
-      "title": "Хочете укриття у своєму будинку? Вінниця готова оплатити до 70% вартості ремонту - 20 хвилин",
-      "url": "https://vn.20minut.ua/Groshi/hochete-ukrittya-u-svoemu-budinku-vinnitsya-gotova-oplatiti-do-70-vart-12014791.html",
-      "date": "2026-12-08T12:05:00+00:00",
-      "excerpt": "Під час повітряної тривоги мешканцям не доведеться шукати укриття далеко від дому — у Вінниці почали ремонтувати підвали житлових будинків. Перший такий простір уже облаштували в мікрорайоні…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195302-hochete-ukrittya-u-svoemu-budinku-vinnitsya-gotova-oplatiti-do-70-vartosti-remontu.jpeg",
+      "title": "Вінниця прощається з 42-річним воїном-добровольцем Олександром Шевченком - 20 хвилин",
+      "url": "https://vn.20minut.ua/lyudi/vinnitsya-proschaetsya-z-42-richnim-voyinom-dobrovoltsem-oleksandrom-s-12014864.html",
+      "date": "2026-12-09T08:01:00+00:00",
+      "excerpt": "Сьогодні, 9 грудня, Вінниця прощається з 42-річним Олександром Шевченком. Він добровольцем долучився до війська на початку повномасштабного вторгнення, воював на Миколаївському та Донецькому…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195908-vinnitsya-proschaetsya-z-42-richnim-voyinom-dobrovoltsem-oleksandrom-shevchenkom.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Житло для переселенців: Банк розвитку Ради Європи надає Україні позику на €80 мільйонів",
-      "url": "https://www.ukrinform.ua/rubric-economy/4193033-zitlo-dla-pereselenciv-bank-rozvitku-radi-evropi-nadae-ukraini-poziku-na-80-miljoniv.html",
-      "date": "2026-12-08T13:05:37+00:00",
-      "excerpt": "Україна та Банк розвитку Ради Європи (БРРЄ) 8 грудня 2026 року підписали Рамкову угоду про позику обсягом 80 млн євро для фінансування житлової підтримки внутрішньо переміщених осіб (ВПО) з тимчасово окупованих територій (ТОТ). — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796734192-963.jpg",
-      "source": "Укрінформ"
-    },
-    {
-      "area": "local",
-      "title": "Що можна знайти в архіві?",
-      "url": "https://zhmerynka-rda.gov.ua/2026/12/07/%D1%89%D0%BE-%D0%BC%D0%BE%D0%B6%D0%BD%D0%B0-%D0%B7%D0%BD%D0%B0%D0%B9%D1%82%D0%B8-%D0%B2-%D0%B0%D1%80%D1%85%D1%96%D0%B2%D1%96",
-      "date": "2026-12-07T09:19:14+00:00",
-      "excerpt": "Відповіді на найпоширеніші запитання громадян Під керівництвом начальника Жмеринської районної військової адміністрації Інни ЦИМБАЛ значна увага приділяється забезпеченню доступу громадян до інформації та сприянню реалізації їхніх законних прав та інтересів. У межах інформаційно-роз’яснювальної роботи архівний відділ Ж",
-      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2026/12/1d31fe64-d6db-4d58-8bb0-66f4e684239b.png",
-      "source": "Жмеринська РВА"
-    },
-    {
-      "area": "region",
-      "title": "Троє загиблих і семеро поранених. Друга російська атака за день біля Вінниці - 20 хвилин",
-      "url": "https://vn.20minut.ua/Kryminal/troe-zagiblih-i-semero-poranenih-druga-rosiyska-ataka-za-den-bilya-vin-12014814.html",
-      "date": "2026-12-08T11:05:00+00:00",
-      "excerpt": "Троє людей загинули, ще семеро отримали поранення внаслідок повторної ворожої атаки на околицях Вінниці. Під удар потрапив об’єкт цивільної інфраструктури.",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195457-troe-zagiblih-i-semero-poranenih-druga-rosiyska-ataka-za-den-bilya-vinnitsi.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Дефіцит суддів та брак фінансування: Рада Європи оцінила стан правосуддя в Україні",
-      "url": "https://www.ukrinform.ua/rubric-society/4193026-deficit-suddiv-ta-brak-finansuvanna-rada-evropi-ocinila-stan-pravosudda-v-ukraini.html",
-      "date": "2026-12-08T13:03:00+00:00",
-      "excerpt": "Українська система правосуддя в умовах війни стикається з дефіцитом суддів, скороченням реального фінансування та руйнуванням судової інфраструктури, водночас демонструє кращі за типові для Європи показники розгляду цивільних і адміністративних справ та цифровізації. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_06/thumb_files/630_360_1750867470-586.jpg",
+      "title": "Понад 4 мільйони людей в Україні не працюють попри значний дефіцит кадрів - Мінекономіки",
+      "url": "https://www.ukrinform.ua/rubric-economy/4193343-ponad-4-miljoni-ludej-v-ukraini-ne-pracuut-popri-znacnij-deficit-kadriv-minekonomiki.html",
+      "date": "2026-12-09T10:59:00+00:00",
+      "excerpt": "У 2026 році 94% компаній стикаються зі значним кадровим дефіцитом, понад 4 млн людей в Україні не працюють, а до 2036 року потреба у працівниках може зрости до 14,6 млн людей. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796813363-776.jpg",
       "source": "Укрінформ"
     },
     {
@@ -107,21 +107,21 @@
     },
     {
       "area": "region",
-      "title": "Позичила 5 тисяч — суд стягнув 57: три вінницькі історії про мікрокредити - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/pozichila-5-tisyach--sud-styagnuv-57-tri-vinnitski-istoriyi-pro-mikrok-12014803.html",
-      "date": "2026-12-08T10:21:00+00:00",
-      "excerpt": "Вінничанка не внесла жодного платежу по мікрокредиту, і за рік лише відсотки виросли до 45 тисяч гривень. Суд стягнув їх до копійки. Таких справ стає дедалі більше: українці вже винні МФО понад 36…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195390-pozichila-5-tisyach--sud-styagnuv-57-tri-vinnitski-istoriyi-pro-mikrokrediti.jpeg",
+      "title": "Вулиці Вінниці посипають від ожеледиці. На дороги виїхали 11 спецмашин - 20 хвилин",
+      "url": "https://vn.20minut.ua/DTP/vulitsi-vinnitsi-posipayut-vid-ozheleditsi-na-dorogi-viyihali-11-spets-12014874.html",
+      "date": "2026-12-09T07:30:00+00:00",
+      "excerpt": "Сніг у Вінниці йде з вечора, а комунальники працюють на вулицях міста протягом ночі та ранку. До прибирання доріг, тротуарів і дворів залучили десятки машин та близько 180 працівників.",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195939-vulitsi-vinnitsi-posipayut-vid-ozheleditsi-na-dorogi-viyihali-11-spetsmashin.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Україна хоче ділитися з Фінляндією досвідом і технологіями у сфері дронів - Зеленський",
-      "url": "https://www.ukrinform.ua/rubric-polytics/4193031-ukraina-hoce-dilitisa-z-finlandieu-dosvidom-i-tehnologiami-u-sferi-droniv-zelenskij.html",
-      "date": "2026-12-08T13:01:00+00:00",
-      "excerpt": "Україна прагне розширювати оборонну співпрацю з Фінляндією, зокрема ділитися досвідом застосування безпілотників і технологіями захисту від сучасних повітряних атак, щоб посилити безпеку фінських територій і людей. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796734988-195.png",
-      "source": "Укрінформ"
+      "title": "Найближчими днями в Україні сніжитиме",
+      "url": "https://www.pravda.com.ua/news/2026/12/09/8066858",
+      "date": "2026-12-09T10:57:00+00:00",
+      "excerpt": "Найближчі два дні метеорологи обіцяють в західних областях України сніг і мокрий сніг, що згодом пошириться на всю територію.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/8/974123/388df73bf8102b13a3092ce77ca19896.jpeg?w=1200&q=85&stamp=1796813945",
+      "source": "Українська правда"
     },
     {
       "area": "local",
@@ -134,21 +134,21 @@
     },
     {
       "area": "region",
-      "title": "Можна послизнутися або отримати гілкою по голові. Вінниччину накриє негода - 20 хвилин",
-      "url": "https://vn.20minut.ua/Pogoda/mozhna-posliznutisya-abo-otrimati-gilkoyu-po-golovi-vinnichchinu-nakri-12014786.html",
-      "date": "2026-12-08T10:01:00+00:00",
-      "excerpt": "Сніг, ожеледиця та сильний вітер очікуються сьогодні, 8 грудня, на Вінниччині. Пориви сягатимуть 15–20 метрів за секунду, тому синоптики оголосили жовтий рівень небезпечності.",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195274-mozhna-posliznutisya-abo-otrimati-gilkoyu-po-golovi-vinnichchinu-nakrie-negoda.jpeg",
+      "title": "У Вінниці та двох районах лунатимуть вибухи. Коли їх почують мешканці? - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/u-vinnitsi-ta-dvoh-rayonah-poperedili-pro-vibuhi-koli-yih-pochuyut-mes-12014866.html",
+      "date": "2026-12-09T07:02:00+00:00",
+      "excerpt": "Сьогодні мешканці Вінниці, Вінницького та Хмільницького районів можуть почути звуки вибухів. У Писарівці дробитимуть граніт, а про початок і завершення робіт сповіщатимуть спеціальними звуковими…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195915-u-vinnitsi-ta-dvoh-rayonah-lunatimut-vibuhi-koli-yih-pochuyut-meshkantsi.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Міністр оборони Молдови подав у відставку: в чому причина",
-      "url": "https://suspilne.media/1462805-ministr-oboroni-moldovi-podav-u-vidstavku-cerez-antikorupcijne-rozsliduvanna-u-vidomstvi",
-      "date": "2026-12-08T13:00:37+00:00",
-      "excerpt": "Це сталося за кілька годин після того, як антикорупційні органи оголосили про арешт 13 людей у справі про ймовірні махінації під час державних закупівель у Міністерстві оборони країни — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/be/be2bacf0636518ee07b375b56f66e529ad94e2403826b363cde73156d0816869.jpg",
-      "source": "Суспільне"
+      "title": "Умєров заявив, що не писав колонки про протидію Росії в Африці, яку цитували українські медіа",
+      "url": "https://www.pravda.com.ua/news/2026/12/09/8066854",
+      "date": "2026-12-09T10:51:00+00:00",
+      "excerpt": "Рустем Умєров заявив, що не писав колонку про протидію Росії в Африці. Окремі ЗМІ видалили або оновили новини після його спростування.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/e/974112/aea2358792edc6ce4f15022b6814e568.jpeg?w=1200&q=85&stamp=1796813583",
+      "source": "Українська правда"
     },
     {
       "area": "local",
@@ -161,20 +161,20 @@
     },
     {
       "area": "region",
-      "title": "Що залишилося після атаки поблизу Вінниці? З'явилися фото з місця пожежі - 20 хвилин",
-      "url": "https://vn.20minut.ua/Kryminal/scho-zalishilosya-pislya-ataki-poblizu-vinnitsi-zyavilisya-foto-z-mist-12014797.html",
-      "date": "2026-12-08T09:01:00+00:00",
-      "excerpt": "Рятувальники показали, що залишилося після ворожої атаки поблизу Вінниці. Пошкоджені 27 автомобілів і три господарські споруди, постраждала 21-річна дівчина.",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195347-scho-zalishilosya-pislya-ataki-poblizu-vinnitsi-zyavilisya-foto-z-mistsya-pozhezhi.jpeg",
+      "title": "Графік відключення світла: де у Вінниці та області не буде електрики - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/na-vinnichchini-vvodyat-obmezhennya-elektriki-kogo-torknutsya-vidklyuc-11976644.html",
+      "date": "2026-12-09T07:00:00+00:00",
+      "excerpt": "Почали застосовувати обмеження електропостачання через напружену ситуацію в енергосистемі в Україні ще наприкінці вересня. «Вінницяобленерго» має сформований графік і застосовуватиме його у разі…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/60/4159312-grafik-vidklyuchennya-svitla-de-u-vinnitsi-ta-oblasti-ne-bude-elektriki.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Макрон оголосив про будівництво ще восьми ядерних реакторів у Франції",
-      "url": "https://www.ukrinform.ua/rubric-world/4193032-makron-ogolosiv-pro-budivnictvo-se-vosmi-adernih-reaktoriv-u-francii.html",
-      "date": "2026-12-08T13:00:00+00:00",
-      "excerpt": "Франція планує побудувати вісім нових ядерних реакторів на додаток до шести, проєкти яких уже реалізуються. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_05/thumb_files/630_360_1746884259-318.jpg",
+      "title": "Рада викликала Калашника для звіту щодо захисту енергооб’єктів Київщини",
+      "url": "https://www.ukrinform.ua/rubric-economy/4193334-rada-viklikala-kalasnika-dla-zvitu-sodo-zahistu-energoobektiv-kiivsini.html",
+      "date": "2026-12-09T10:46:00+00:00",
+      "excerpt": "Верховна Рада викликала сьогодні міністра з питань відновлення, інфраструктури та транспорту, колишнього голову Київської ОВА Миколу Калашника та його екзаступника Руслана Олійника для звіту про ситуацію із захистом енергетичних об’єктів області. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_10/thumb_files/630_360_1793357582-503.jpg",
       "source": "Укрінформ"
     },
     {
@@ -197,21 +197,21 @@
     },
     {
       "area": "region",
-      "title": "Олександр Малик знову переміг у конкурсі «Народний бренд» - 20 хвилин",
-      "url": "https://vn.20minut.ua/novini-kompanij/advokatska-bronza-narodniy-brend-znovu-obrav-oleksandra-malika-novini--12014790.html",
-      "date": "2026-12-08T09:00:00+00:00",
-      "excerpt": "У Вінниці 8 грудня відбудеться церемонія нагородження лауреатів премії «Народний бренд».",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195294-advokatska-bronza-narodniy-brend-znovu-obrav-oleksandra-malika-novini-kompaniy.jpeg",
+      "title": "Понад 600 тисяч для ЗСУ та тріумф лідерів: репортаж із нагородження «Народний бренд 2026» у Вінниці - 20 хвилин",
+      "url": "https://vn.20minut.ua/rubric_brand_vn/nespodivani-peremozhtsi-ta-triumf-lideriv-reportazh-iz-nagorodzhennya--12014830.html",
+      "date": "2026-12-08T23:15:00+00:00",
+      "excerpt": "Вже 25-й рік поспіль вінничани разом з «Народним брендом» обирають найкращі компанії у нашому місті. Під час великої війни проєкт змінив свій формат на благодійний і продовжує працювати разом з…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195828-ponad-600-tisyach-dlya-zsu-ta-triumf-lideriv-reportazh-iz-nagorodzhennya-narodniy-brend-2026-u-vinnitsi.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Більшість законопроєктів для виконання бенчмарків ЄС ще не зареєстровані в Раді",
-      "url": "https://suspilne.media/1462813-bilsist-zakonoproektiv-dla-vikonanna-bencmarkiv-es-se-ne-zareestrovani-v-radi",
-      "date": "2026-12-08T12:57:22+00:00",
-      "excerpt": "140 законопроєктів, які стосуються проміжних критеріїв (бенчмарків) за переговорними розділами 23 та 24 у переговорах про вступ України до Євросоюзу, не зареєстровані у Раді — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/db/dbe01497374a2a8a31d177fe43b58151292099eadd5004ad36ca9b3263426998.jpg",
-      "source": "Суспільне"
+      "title": "У Молдові неподалік кордону з Україною знайшли уламки безпілотника",
+      "url": "https://www.ukrinform.ua/rubric-world/4193336-u-moldovi-nepodalik-kordonu-z-ukrainou-znajsli-ulamki-bezpilotnika.html",
+      "date": "2026-12-09T10:43:00+00:00",
+      "excerpt": "В Єдинецькому районі Молдови, неподалік кордону з Чернівецькою областю України, після сильного вибуху виявили уламки безпілотника. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796813053-505.jpeg",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -224,21 +224,21 @@
     },
     {
       "area": "region",
-      "title": "Через відсутність напруги у Вінниці зупинився електротранспорт - 20 хвилин",
-      "url": "https://vn.20minut.ua/DTP/cherez-vidsutnist-naprugi-u-vinnitsi-zupinivsya-elektrotransport-12014795.html",
-      "date": "2026-12-08T08:53:00+00:00",
-      "excerpt": "У Вінниці тимчасово не курсують трамваї та тролейбуси. Причина — відсутність напруги в контактній мережі.",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195330-cherez-vidsutnist-naprugi-u-vinnitsi-zupinivsya-elektrotransport.jpeg",
+      "title": "Троє дітей із Вінниці стали чемпіонами Кубку світу з карате — їм 8, 10 та 11 років - 20 хвилин",
+      "url": "https://vn.20minut.ua/Sport/troe-ditey-iz-vinnitsi-stali-chempionami-kubku-svitu-z-karate--yim-8-1-12014834.html",
+      "date": "2026-12-08T18:04:00+00:00",
+      "excerpt": "Троє вихованців вінницького спортивного клубу «Keitaro» стали чемпіонами Кубку світу з кіокушинкай карате у Литві. Наймолодшому переможцю — лише вісім років, а загалом у турнірі змагалися майже 1800…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195563-troe-ditey-iz-vinnitsi-stali-chempionami-kubku-svitu-z-karate--yim-8-10-ta-11-rokiv.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Зеленський відреагував на можливість виведення військ США з Європи",
-      "url": "https://suspilne.media/1462810-ce-signal-rf-so-vona-ne-moze-okupuvati-bud-aku-teritoriu-zelenskij-pro-vijska-ssa-v-evropi",
-      "date": "2026-12-08T12:56:50+00:00",
-      "excerpt": "Президент Володимир Зеленський висловив сподівання, що США не виводитимуть свої війська з Європи та не скорочуватимуть допомогу Україні — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/af/afdc68b30dbabd9ccbfea92fc3e3f3a4a930cc5c300938545a103f9b45b21b0b.jpg",
-      "source": "Суспільне"
+      "title": "Зеленський закликав Кушнера не довіряти Путіну",
+      "url": "https://www.ukrinform.ua/rubric-polytics/4193335-zelenskij-zaklikav-kusnera-ne-dovirati-putinu.html",
+      "date": "2026-12-09T10:41:00+00:00",
+      "excerpt": "Президент Володимир Зеленський закликав зятя президента США Джареда Кушнера не довіряти очільнику Кремля Володимиру Путіну. Зеленський також вважає, що американські переговірники прагнуть завершити війну, але Путін цього не хоче. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_10/thumb_files/630_360_1790880305-676.jpeg",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -251,20 +251,20 @@
     },
     {
       "area": "region",
-      "title": "Частина споживачів на Вінниччині без електрики: енергетики взялися за відновлення - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/chastina-spozhivachiv-na-vinnichchini-bez-elektriki-energetiki-vzyalis-12014794.html",
-      "date": "2026-12-08T08:41:00+00:00",
-      "excerpt": "Через російські обстріли частина споживачів на Вінниччині залишилася без електроенергії. Загалом знеструмлення зафіксували у семи областях України, а енергетики продовжують відновлювати пошкоджені…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195322-chastina-spozhivachiv-na-vinnichchini-bez-elektriki-energetiki-vzyalisya-za-vidnovlennya.jpeg",
+      "title": "Мерс не на Борзова, а в салоні був згорток із рослинною речовиною. Які нові деталі ДТП біля Чукова? - 20 хвилин",
+      "url": "https://vn.20minut.ua/DTP/mers-ne-na-borzova-a-v-saloni-buv-zgortok-iz-roslinnoyu-rechovinoyu-ya-12014853.html",
+      "date": "2026-12-08T17:32:00+00:00",
+      "excerpt": "Після ДТП поблизу Чукова, внаслідок якої травмувалися жінка та шестирічна дитина, за кермом Mercedes-Benz міг перебувати колишній голова Вінницької ОВА Сергій Борзов. Сам чоловік повідомив, що…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195697-mers-ne-na-borzova-a-v-saloni-buv-zgortok-iz-roslinnoyu-rechovinoyu-yaki-novi-detali-dtp-bilya-chukova.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Проблеми із зарплатами, зниження якості та збільшення інтервалів: у КМДА назвали ризики безоплатного проїзду",
-      "url": "https://www.ukrinform.ua/rubric-regions/4193027-problemi-iz-zarplatami-znizenna-akosti-ta-zbilsenna-intervaliv-u-kmda-nazvali-riziki-bezoplatnogo-proizdu.html",
-      "date": "2026-12-08T12:47:01+00:00",
-      "excerpt": "Запровадження безоплатного проїзду в громадському транспорті може створити додаткове фінансове навантаження на бюджет і негативно вплинути на якість перевезень. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_01/thumb_files/630_360_1768305372-521.jpg",
+      "title": "Рада ухвалила закон про посилення незалежності НКРЕКП - що зміниться",
+      "url": "https://www.ukrinform.ua/rubric-economy/4193329-rada-uhvalila-zakon-pro-posilenna-nezaleznosti-nkrekp-so-zminitsa.html",
+      "date": "2026-12-09T10:31:00+00:00",
+      "excerpt": "Верховна Рада прийняла в цілому як законопроєкт №14282, який передбачає посилення гарантій здійснення повноважень Національної комісії, що здійснює державне регулювання у сферах енергетики та комунальних послуг (НКРЕКП). — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_01/thumb_files/630_360_1768315672-414.png",
       "source": "Укрінформ"
     },
     {
@@ -287,20 +287,20 @@
     },
     {
       "area": "region",
-      "title": "У Вінниці частина міста без води, а в будинках вимикатимуть світло й опалення - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/u-vinnitsi-chastina-mista-bez-vodi-a-v-budinkah-vimikatimut-svitlo-y-o-12014781.html",
-      "date": "2026-12-08T08:00:00+00:00",
-      "excerpt": "У Вінниці тривають роботи після аварії на головній водопровідній станції — більша частина міста тимчасово без води. Водночас комунальники ремонтуватимуть водогони, тепломережі та електрообладнання…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195248-u-vinnitsi-chastina-mista-bez-vodi-a-v-budinkah-vimikatimut-svitlo-y-opalennya.jpeg",
+      "title": "Коли Вінниччину скують морози до -10° та скільки ще сніжитиме? Прогноз погоди - 20 хвилин",
+      "url": "https://vn.20minut.ua/Pogoda/koli-vinnichchinu-skuyut-morozi-do-10-ta-skilki-sche-snizhitime-progno-12014815.html",
+      "date": "2026-12-08T17:13:00+00:00",
+      "excerpt": "У середу, 9 грудня, на Вінниччині прогнозують сніг, мокрий сніг і сильний вітер із поривами до 20 м/с. Далі опади поступово припиняться, але вночі температура опускатиметься до 10 градусів морозу.",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195438-koli-vinnichchinu-skuyut-morozi-do--10-ta-skilki-sche-snizhitime-prognoz-pogodi.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Зеленський заявив, що після війни хоче бути \"чоловіком і батьком\", а не президентом",
-      "url": "https://www.pravda.com.ua/news/2026/12/08/8066679",
-      "date": "2026-12-08T12:44:00+00:00",
-      "excerpt": "Володимир Зеленський повідомив в інтерв'ю 7NEWS Spotlight's, що завершить президентську каденцію після війни та прагне повернутися до звичайного життя",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/0/e/973315/0ef292d39af65b65a26222fd9c125651.jpeg?w=1200&q=85&stamp=1796733827",
+      "title": "У Сербії \"Студентський список\" висунув кандидатом у прем’єри професора-отоларинголога",
+      "url": "https://www.pravda.com.ua/news/2026/12/09/8066852",
+      "date": "2026-12-09T10:29:00+00:00",
+      "excerpt": "Професора Приштинського університету Югослава Гашича висунули на прем'єрство Сербії після перемоги \"Студентського списку\" на виборах.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/e/a/974100/ea4d2783d7eac1d4c1abec87381d0769.jpeg?w=1200&q=85&stamp=1796812159",
       "source": "Українська правда"
     },
     {
@@ -314,21 +314,21 @@
     },
     {
       "area": "region",
-      "title": "27 автомобілів пошкоджені, три споруди понівечені: подробиці атаки на Вінницю - 20 хвилин",
-      "url": "https://vn.20minut.ua/Kryminal/27-avtomobiliv-poshkodzheni-tri-sporudi-ponivecheni-podrobitsi-ataki-n-12014777.html",
-      "date": "2026-12-08T07:45:00+00:00",
-      "excerpt": "Ніч у Вінниці минула під кілька повітряних тривог, а вибухи містяни чули і серед ночі, і вранці. На околицях міста внаслідок ворожої атаки знищена вантажівка з двома причепами, пошкоджені ще 27…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195236-27-avtomobiliv-poshkodzheni-tri-sporudi-ponivecheni-podrobitsi-ataki-na-vinnitsyu.jpeg",
+      "title": "У Тарасівці Volkswagen злетів у кювет із пасажирами, а у Вінниці збили пенсіонерку - 20 хвилин",
+      "url": "https://vn.20minut.ua/DTP/u-tarasivtsi-volkswagen-zletiv-u-kyuvet-iz-pasazhirami-a-u-vinnitsi-zb-12014801.html",
+      "date": "2026-12-08T16:13:00+00:00",
+      "excerpt": "П’ятеро людей травмувалися у двох дорожньо-транспортних пригодах, які сталися 7 грудня у Вінниці та Гайсинському районі. Чотирьох постраждалих доставили до лікарні після з’їзду автомобіля в кювет…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195375-u-tarasivtsi-volkswagen-zletiv-u-kyuvet-iz-pasazhirami-a-u-vinnitsi-zbili-pensionerku.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Кандидат від \"АдН\" вперше став прем’єром федеральної землі в Німеччині",
-      "url": "https://www.pravda.com.ua/news/2026/12/08/8066680",
-      "date": "2026-12-08T12:42:00+00:00",
-      "excerpt": "Кандидат від «АдН» Ульріх Зігмунд обраний прем'єр-міністром Саксонії-Ангальт. Він здобув 44 з 83 голосів, включно з підтримкою депутатів інших партій.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/a/973316/1a58ff888025e75212e2d15f27fae5fb.jpeg?w=1200&q=85&stamp=1796733833",
-      "source": "Українська правда"
+      "title": "СБУ уразила російську нафтобазу «Дінська» в Краснодарському краї",
+      "url": "https://suspilne.media/1463183-sbu-urazila-naftobazu-dinska-v-krasnodarskomu-krai-rf",
+      "date": "2026-12-09T10:27:46+00:00",
+      "excerpt": "Унаслідок дій українського підрозділу на об'єкті зафіксовано серію вибухів та подальше масштабне займання на території резервуарного парку та прилеглої інфраструктури — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/b4/b457478fd6a72264759ef3ccd7b8e60cf304bfaf7da10d3f26dc1fbd9c76afe5.jpg",
+      "source": "Суспільне"
     },
     {
       "area": "local",
@@ -341,21 +341,21 @@
     },
     {
       "area": "region",
-      "title": "Бюджетно чи по-багатому: скільки коштують ялинкові прикраси у Вінниці та який колір обрати - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/byudzhetno-chi-po-bagatomu-skilki-koshtuyut-yalinkovi-prikrasi-u-vinni-12014761.html",
-      "date": "2026-12-08T07:30:00+00:00",
-      "excerpt": "Нарядити новорічну ялинку у Вінниці можна на будь-який гаманець — як за сотню гривень у масмаркеті, так і за кілька тисяч, зібравши колекцію дизайнерського скла чи авторських іграшок ручної роботи…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195126-byudzhetno-chi-po-bagatomu-skilki-koshtuyut-yalinkovi-prikrasi-u-vinnitsi-ta-yakiy-kolir-obrati.jpeg",
+      "title": "Троє загиблих і 13 поранених — на околицях Вінниці документують наслідки атаки - 20 хвилин",
+      "url": "https://vn.20minut.ua/Kryminal/troe-zagiblih-i-13-poranenih--na-okolitsyah-vinnitsi-dokumentuyut-nasl-12014844.html",
+      "date": "2026-12-08T14:05:00+00:00",
+      "excerpt": "Троє людей загинули, ще 13 отримали поранення внаслідок повторної російської атаки на околицях Вінниці. Поліція повідомила вік загиблих, а прокуратура розпочала розслідування за фактом воєнного…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/96/4195623-troe-zagiblih-i-13-poranenih--na-okolitsyah-vinnitsi-dokumentuyut-naslidki-ataki.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Прем'єр-міністр Фінляндії анонсував військову допомогу Україні на 340 млн євро",
-      "url": "https://www.pravda.com.ua/news/2026/12/08/8066678",
-      "date": "2026-12-08T12:41:00+00:00",
-      "excerpt": "Прем'єр-міністр Фінляндії Петтері Орпо повідомив, що цього тижня уряд планує затвердити 36-й пакет військової допомоги Україні на 340 млн євро, до якого увійдуть засоби протиповітряної оборони.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/0/973314/30a73225475a246b84997fc4ff5143ae.jpeg?w=1200&q=85&stamp=1796733807",
-      "source": "Українська правда"
+      "title": "Європа досі розділена в питанні підходу до Росії - глава МЗС Норвегії",
+      "url": "https://www.ukrinform.ua/rubric-world/4193324-evropa-dosi-rozdilena-v-pitanni-pidhodu-do-rosii-glava-mzs-norvegii.html",
+      "date": "2026-12-09T10:21:28+00:00",
+      "excerpt": "Європейські лідери досі розходяться в думках щодо того, як Європі слід взаємодіяти з Росією під час мирних переговорів. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796811223-661.png",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
