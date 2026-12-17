@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:25:36.316912+00:00",
+  "updated_at": "2026-12-17T22:49:39.810478+00:00",
   "distribution_target": {
     "local": 40,
     "region": 30,
@@ -8,11 +8,101 @@
   "items": [
     {
       "area": "local",
+      "title": "Жмеринська громада ухвалила бюджет на 2027 рік та спрямувала 400 тисяч гривень на підтримку ЗСУ – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489652/zhmerinska-gromada-uhvalila-byudzhet-na-2027-rik-ta-spryamuvala-400-tisyach-griven-na-pidtrimku-zsu",
+      "date": "2026-12-17T17:05:00+00:00",
+      "excerpt": "Жмеринська громада ухвалила бюджет на 2027 рік та спрямувала 400 тисяч гривень на підтримку ЗСУ",
+      "image": "https://im2.abo.media/media/64/article/de741916b1ad40beaba62595121f21fc.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "Ялинкові прикраси з душею: хто у Вінниці та області створює різдвяний декор ручної роботи - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/yalinkovi-prikrasi-z-dusheyu-hto-u-vinnitsi-ta-oblasti-stvoryue-rizdvy-12015660.html",
+      "date": "2026-12-17T19:07:00+00:00",
+      "excerpt": "Якщо однотипні пластикові кульки з магазинів більше не створюють святкового настрою, саме час придивитися до робіт локальних ремісників. У Вінниці та громадах області майстри відроджують давні…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/05/4204841-yalinkovi-prikrasi-z-dusheyu-hto-u-vinnitsi-ta-oblasti-stvoryue-rizdvyaniy-dekor-ruchnoyi-roboti.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Офіційні документи",
+      "url": "https://www.ukrinform.ua/block-docs",
+      "date": "2026-12-17T22:48:32+00:00",
+      "excerpt": "",
+      "image": "https://www.ukrinform.ua/img/img_none.jpg",
+      "source": "Укрінформ"
+    },
+    {
+      "area": "local",
+      "title": "Сучасний цифровий рентген у Жмеринці в клініці MEDSUN: нові можливості якісної діагностики – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489592/suchasnij-cifrovij-rentgen-u-zhmerinci-v-klinici-medsun-novi-mozhlivosti-yakisnoi-diagnostiki",
+      "date": "2026-12-17T15:55:00+00:00",
+      "excerpt": "Сучасний цифровий рентген у Жмеринці в клініці MEDSUN",
+      "image": "https://im2.abo.media/media/64/article/cb4bed4780ed4dd5ac4dcae60f4d85a8.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "Наруга над могилою «Грєнки»: у Вінниці засудили жінку, яка забрала пам'ятні речі - 20 хвилин",
+      "url": "https://vn.20minut.ua/Kryminal/naruga-nad-mogiloyu-grenki-u-vinnitsi-zasudili-zhinku-yaka-zabrala-pam-12015663.html",
+      "date": "2026-12-17T19:00:00+00:00",
+      "excerpt": "З могили загиблого азовця Назарія Гринцевича забрали булаву та свічки, які родина привезла з Карпат. Для його мами Маріанни Колос це стало черговим болючим ударом. Після майже двох років судового…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/05/4204882-naruga-nad-mogiloyu-grenki-u-vinnitsi-zasudili-zhinku-yaka-zabrala-pamyatni-rechi.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Мельник: Генсек ООН має прозвітувати перед Генасамблеєю про виконання резолюції щодо повернення викрадених Росією дітей",
+      "url": "https://www.ukrinform.ua/rubric-society/4196526-melnik-gensek-oon-mae-prozvituvati-pered-genasambleeu-pro-vikonanna-rezolucii-sodo-povernenna-vikradenih-rosieu-ditej.html",
+      "date": "2026-12-17T22:33:00+00:00",
+      "excerpt": "Постпред України при ООН Андрій Мельник запропонував секретаріату Організації підготувати доповідь генсека про виконання резолюції щодо повернення незаконно переміщених українських дітей та відновити спеціальну сесію Генасамблеї для її обговорення. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2025_06/thumb_files/630_360_1750978428-933.jpeg",
+      "source": "Укрінформ"
+    },
+    {
+      "area": "local",
       "title": "Жмеринську окружну прокуратуру очолив Володимир Шаргало – Жмеринка.City",
       "url": "https://zhmerynka.city/articles/489495/zhmerinsku-okruzhnu-prokuraturu-ocholiv-volodimir-shargalo",
       "date": "2026-12-16T10:22:00+00:00",
       "excerpt": "Жмеринську окружну прокуратуру очолив Володимир Шаргало",
       "image": "https://im2.abo.media/media/64/article/bec0e10c20a14e87ab793bcf3c795d98.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "«Кожна деталь давала надію»: розповідь доньки звільненого з полону бійця",
+      "url": "https://suspilne.media/vinnytsia/1466935-kozna-detal-pro-batka-davala-nadiu-rozpovid-donki-zvilnenogo-z-polonu-zahisnika-volodimira-stecuka",
+      "date": "2026-12-17T18:33:02+00:00",
+      "excerpt": "Донька звільненого з полону Володимира Стецюка Олена Кривошия розповіла Суспільному про службу батька, пошуки інформації про нього та як отримали звістку про звільнення — Суспільне Вінниця",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/eb/ebfd765177125a9324dda5f2b64cf9001452ff7ffa6708212ec0f0612e6724a5.jpg",
+      "source": "Суспільне Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "У Києві запровадили безоплатний проїзд, уряд оновив правила бронювання",
+      "url": "https://suspilne.media/1466968-u-kievi-zaprovadili-bezoplatnij-proizd-urad-onoviv-pravila-bronuvanna-1759-den-vijni",
+      "date": "2026-12-17T22:19:47+00:00",
+      "excerpt": "Кабмін оновив правила бронювання на підпиємствах для працівників. У Києві з 21 грудня в комунальному транспорті буде безкоштовний проїзд — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/4f/4f1661c2b7f80fc92f554ce3b29e4ad8290322d93d63deacc469264b810ccc77.jpg",
+      "source": "Суспільне"
+    },
+    {
+      "area": "local",
+      "title": "Жмеринський міський районний суд очолює Костянтин Анатолійович Шепель.",
+      "url": "https://zhmerynka-rda.gov.ua/2026/12/16/%D0%B6%D0%BC%D0%B5%D1%80%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9-%D0%BC%D1%96%D1%81%D1%8C%D0%BA%D0%B8%D0%B9-%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%BD%D0%B8%D0%B9-%D1%81%D1%83%D0%B4-%D0%BE%D1%87%D0%BE",
+      "date": "2026-12-16T08:16:00+00:00",
+      "excerpt": "У колективі щиро шанують ветеранів праці, бережуть професійні традиції й підтримують молодих спеціалістів – саме так формується справжня наступність поколінь і сталий розвиток установи. За час діяльності суду змужніла ціла когорта високопрофесійних і відповідальних фахівців. Це люди, яким було і залишається довірено ух",
+      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2026/10/01-8-212x300.jpg",
+      "source": "Жмеринська РВА"
+    },
+    {
+      "area": "local",
+      "title": "Людина, яка зберегла душу Поділля: у Жмеринці відзначили 100-річчя Володимира Вовкодава – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489478/lyudina-yaka-zberegla-dushu-podillya-u-zhmerinci-vidznachili-100-richchya-volodimira-vovkodava",
+      "date": "2026-12-15T20:34:00+00:00",
+      "excerpt": "У Жмеринці відзначили 100-річчя Володимира Вовкодава",
+      "image": "https://im2.abo.media/media/64/article/73d2792ee7d94576a39f053beae46e01.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -26,21 +116,21 @@
     },
     {
       "area": "ukraine",
-      "title": "Офіційні документи",
-      "url": "https://www.ukrinform.ua/block-docs",
-      "date": "2026-12-17T18:24:31+00:00",
-      "excerpt": "",
-      "image": "https://www.ukrinform.ua/img/img_none.jpg",
+      "title": "ПАР запровадить контроль над імпортом сталевої продукції",
+      "url": "https://www.ukrinform.ua/rubric-world/4196321-par-zaprovadit-kontrol-nad-importom-stalevoi-produkcii.html",
+      "date": "2026-12-17T22:09:00+00:00",
+      "excerpt": "Південно-Африканська Республіка вимагатиме дозволів на імпорт широкого спектра сталевої продукції з метою припинити митне шахрайство, обхід тарифів та підтримати внутрішній ланцюг створення вартості сталі, який зазнає труднощів. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_09/thumb_files/630_360_1788890438-859.jpeg",
       "source": "Укрінформ"
     },
     {
       "area": "local",
-      "title": "Жмеринський міський районний суд очолює Костянтин Анатолійович Шепель.",
-      "url": "https://zhmerynka-rda.gov.ua/2026/12/16/%D0%B6%D0%BC%D0%B5%D1%80%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9-%D0%BC%D1%96%D1%81%D1%8C%D0%BA%D0%B8%D0%B9-%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%BD%D0%B8%D0%B9-%D1%81%D1%83%D0%B4-%D0%BE%D1%87%D0%BE",
-      "date": "2026-12-16T08:16:00+00:00",
-      "excerpt": "У колективі щиро шанують ветеранів праці, бережуть професійні традиції й підтримують молодих спеціалістів – саме так формується справжня наступність поколінь і сталий розвиток установи. За час діяльності суду змужніла ціла когорта високопрофесійних і відповідальних фахівців. Це люди, яким було і залишається довірено ух",
-      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2025/06/002-8-300x225.jpg",
-      "source": "Жмеринська РВА"
+      "title": "«Жмеринський меридіан»: у Жмеринці відбувся обласний Кубок із шахів – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489155/zhmerinskij-meridian-u-zhmerinci-vidbuvsya-oblasnij-kubok-iz-shahiv",
+      "date": "2026-12-14T11:22:00+00:00",
+      "excerpt": "Спортивне свято інтелектуалів відбулося у Жмеринці",
+      "image": "https://im2.abo.media/media/64/article/bc3ec725db0746a49fd9813a1258f8cc.webp",
+      "source": "Жмеринка.City"
     },
     {
       "area": "region",
@@ -53,20 +143,20 @@
     },
     {
       "area": "ukraine",
-      "title": "Швеція надає Україні новий зимовий пакет допомоги на близько 47 млн євро",
-      "url": "https://www.pravda.com.ua/news/2026/12/17/8068265",
-      "date": "2026-12-17T18:18:00+00:00",
-      "excerpt": "На тлі посилення атак РФ на цивільну інфраструктуру України уряд Швеції оголосив про виділення нового зимового пакета допомоги на суму 534 млн шведських крон (близько 47 млн євро).",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/6/4/979620/64a205ad13b2fbc8ac1d5c9ab4f2e2fe.jpeg?w=1200&q=85&stamp=1797531531",
+      "title": "Генштаб: Від початку доби на фронті відбулось 92 бойових зіткнення",
+      "url": "https://www.pravda.com.ua/news/2026/12/17/8068287",
+      "date": "2026-12-17T21:53:00+00:00",
+      "excerpt": "Від початку доби 17 грудня на фронті відбулось 92 бойових зіткнення, зокрема 15 – на Покровському напрямку.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/8/979677/d828fda8579383f159aebe5be1033741.jpeg?w=1200&q=85&stamp=1797544434",
       "source": "Українська правда"
     },
     {
       "area": "local",
-      "title": "Людина, яка зберегла душу Поділля: у Жмеринці відзначили 100-річчя Володимира Вовкодава – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489478/lyudina-yaka-zberegla-dushu-podillya-u-zhmerinci-vidznachili-100-richchya-volodimira-vovkodava",
-      "date": "2026-12-15T20:34:00+00:00",
-      "excerpt": "У Жмеринці відзначили 100-річчя Володимира Вовкодава",
-      "image": "https://im2.abo.media/media/64/article/73d2792ee7d94576a39f053beae46e01.webp",
+      "title": "У Жмеринці вшанували ліквідаторів аварії на Чорнобильській АЕС – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489178/u-zhmerinci-vshanuvali-likvidatoriv-avarii-na-chornobilskij-aes",
+      "date": "2026-12-14T10:39:00+00:00",
+      "excerpt": "Пам’ять про людську мужність та самопожертву",
+      "image": "https://im2.abo.media/media/64/article/4e2f6a3014cf4d7d8749badb3fbb1976.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -80,29 +170,29 @@
     },
     {
       "area": "ukraine",
-      "title": "В Україні завтра без опадів, очікується туман та ожеледиця",
-      "url": "https://www.ukrinform.ua/rubric-regions/4196344-v-ukraini-zavtra-bez-opadiv-ocikuetsa-tuman-ta-ozeledica.html",
-      "date": "2026-12-17T18:14:00+00:00",
-      "excerpt": "У п'ятницю, 18 грудня, в Україні істотних опадів не передбачається, на всій території, крім східних і Дніпропетровської областей, туман, на дорогах місцями ожеледиця. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_12/thumb_files/630_360_1764693991-634.jpg",
+      "title": "Конгрес США подолав вето Трампа на законопроєкт щодо матеріалів Епштейна",
+      "url": "https://www.ukrinform.ua/rubric-world/4196518-kongres-ssa-podolav-veto-trampa-na-zakonoproekt-sodo-materialiv-epstejna.html",
+      "date": "2026-12-17T21:39:00+00:00",
+      "excerpt": "Обидві палати Конгресу США проголосували в четвер за подолання вето президента Дональда Трампа на законопроєкт про оприлюднення документів у справі сексуального злочинця Джеффрі Епштейна, відтак документ набуде чинності без підпису глави держави. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2025_07/thumb_files/630_360_1753862337-665.jpg",
       "source": "Укрінформ"
     },
     {
       "area": "local",
-      "title": "«Жмеринський меридіан»: у Жмеринці відбувся обласний Кубок із шахів – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489155/zhmerinskij-meridian-u-zhmerinci-vidbuvsya-oblasnij-kubok-iz-shahiv",
-      "date": "2026-12-14T11:22:00+00:00",
-      "excerpt": "Спортивне свято інтелектуалів відбулося у Жмеринці",
-      "image": "https://im2.abo.media/media/64/article/bc3ec725db0746a49fd9813a1258f8cc.webp",
+      "title": "До Жмеринки «на щиті» повертається Максим Афанасьєв: понад півтора року рідні чекали на повернення – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489054/do-zhmerinki-na-schiti-povertayetsya-maksim-afanasyev-ponad-pivtora-roku-ridni-chekali-na-povernennya",
+      "date": "2026-12-12T13:17:00+00:00",
+      "excerpt": "До Жмеринки «на щиті» повертається Максим Афанасьєв",
+      "image": "https://im2.abo.media/media/64/article/0994a4e205074cb39fd7f70b4bc4e352.webp",
       "source": "Жмеринка.City"
     },
     {
       "area": "local",
-      "title": "У Жмеринці вшанували ліквідаторів аварії на Чорнобильській АЕС – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489178/u-zhmerinci-vshanuvali-likvidatoriv-avarii-na-chornobilskij-aes",
-      "date": "2026-12-14T10:39:00+00:00",
-      "excerpt": "Пам’ять про людську мужність та самопожертву",
-      "image": "https://im2.abo.media/media/64/article/4e2f6a3014cf4d7d8749badb3fbb1976.webp",
+      "title": "До Жмеринки «на щиті» повертається сержант Віталій Кравчук: захищав Україну з 2014 року – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489005/do-zhmerinki-na-schiti-povertayetsya-serzhant-vitalij-kravchuk-zahischav-ukrainu-z-2014-roku",
+      "date": "2026-12-11T15:57:00+00:00",
+      "excerpt": "До Жмеринки «на щиті» повертається сержант Віталій Кравчук",
+      "image": "https://im2.abo.media/media/64/article/d10a1b95d3534058a74183301c380005.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -116,20 +206,20 @@
     },
     {
       "area": "ukraine",
-      "title": "Єврокомісія виділить ще 3,2 млрд євро кредитів на оборонні проєкти з Україною",
-      "url": "https://www.pravda.com.ua/news/2026/12/17/8068264",
-      "date": "2026-12-17T18:12:00+00:00",
-      "excerpt": "Європейська комісія затвердила попередній розподіл коштів у межах другого конкурсу за програмою \"Заходи з безпеки для Європи\" (SAFE), передбачивши майже 3,2 млрд євро на посилення оборонної співпраці з Україною.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/a/979619/2ab5acd3188fdc1346f5ce6c81c0cd39.jpeg?w=1200&q=85&stamp=1797531256",
+      "title": "\"Не було обману\": командир \"Скелі\" розповів, чому вдалося зачистити Добропілля",
+      "url": "https://www.pravda.com.ua/news/2026/12/17/8068282",
+      "date": "2026-12-17T21:27:00+00:00",
+      "excerpt": "Командир 425-го полку \"Скеля\" Дмитро Семенюк (\"Водолій\"), чий підрозділ зачищав Добропілля, пояснив, що зачистка була вдалою, бо не було брехні між підрозділами та командуванням.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/8/8/979671/8871cce0729daebb1501cf9ca9549409.jpeg?w=1200&q=85&stamp=1797539125",
       "source": "Українська правда"
     },
     {
       "area": "local",
-      "title": "До Жмеринки «на щиті» повертається Максим Афанасьєв: понад півтора року рідні чекали на повернення – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489054/do-zhmerinki-na-schiti-povertayetsya-maksim-afanasyev-ponad-pivtora-roku-ridni-chekali-na-povernennya",
-      "date": "2026-12-12T13:17:00+00:00",
-      "excerpt": "До Жмеринки «на щиті» повертається Максим Афанасьєв",
-      "image": "https://im2.abo.media/media/64/article/0994a4e205074cb39fd7f70b4bc4e352.webp",
+      "title": "Як підтримати друга у важкий момент і не нашкодити: у Жмеринці для молоді провели тренінг – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489246/yak-pidtrimati-druga-u-vazhkij-moment-i-ne-nashkoditi-u-zhmerinci-dlya-molodi-proveli-trening",
+      "date": "2026-12-10T18:37:00+00:00",
+      "excerpt": "У Жмеринці для молоді провели тренінг",
+      "image": "https://im2.abo.media/media/64/article/57007d568252484cbb7ab77ec16be3bf.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -143,20 +233,20 @@
     },
     {
       "area": "ukraine",
-      "title": "Росіяни атакували дроном маршрутку в Запоріжжі, є поранені",
-      "url": "https://www.ukrinform.ua/rubric-regions/4196470-rosiani-atakuvali-dronom-marsrutku-v-zaporizzi-e-poraneni.html",
-      "date": "2026-12-17T18:09:00+00:00",
-      "excerpt": "Російські загарбники атакували FPV-дроном маршрутне таксі у Вознесенівському районі Запоріжжя, поранені двоє пасажирів. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797531483-443.jpg",
+      "title": "Естонія заборонила купувати житло громадянам Росії та Білорусі",
+      "url": "https://www.ukrinform.ua/rubric-world/4196436-estonia-zaboronila-kupuvati-zitlo-gromadanam-rosii-ta-bilorusi.html",
+      "date": "2026-12-17T21:17:00+00:00",
+      "excerpt": "Уряд Естонії затвердив нормативні акти, які забороняють громадянам Росії та Білорусі, котрі не мають посвідок на довгострокове проживання в Естонії, отримувати у власність нерухомість у країні. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797525173-277.jpg",
       "source": "Укрінформ"
     },
     {
       "area": "local",
-      "title": "До Жмеринки «на щиті» повертається сержант Віталій Кравчук: захищав Україну з 2014 року – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489005/do-zhmerinki-na-schiti-povertayetsya-serzhant-vitalij-kravchuk-zahischav-ukrainu-z-2014-roku",
-      "date": "2026-12-11T15:57:00+00:00",
-      "excerpt": "До Жмеринки «на щиті» повертається сержант Віталій Кравчук",
-      "image": "https://im2.abo.media/media/64/article/d10a1b95d3534058a74183301c380005.webp",
+      "title": "Жмеринські легкоатлети здобули 3 золоті нагороди на турнірі «Подільська зима» – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489212/zhmerinski-legkoatleti-zdobuli-3-zoloti-nagorodi-na-turniri-podilska-zima",
+      "date": "2026-12-10T15:10:00+00:00",
+      "excerpt": "За кожною нагородою - наполеглива праця, тренування та віра у власні сили",
+      "image": "https://im2.abo.media/media/64/article/c42abf4302204e8b955e0f3fe07cd089.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -170,29 +260,29 @@
     },
     {
       "area": "ukraine",
-      "title": "Після ударів ЗСУ завод із виробництва палива для «Іскандерів» зупинив роботу",
-      "url": "https://suspilne.media/1466932-pisla-udariv-sil-oboroni-zavod-iz-virobnictva-paliva-dla-raket-iskander-m-u-leningradskij-oblasti-rf-zupiniv-robotu",
-      "date": "2026-12-17T17:49:29+00:00",
-      "excerpt": "За наявними даними Генштабу ЗСУ, завод повністю зупинив роботу на чотири місяці. Зірвано виконання державного оборонного замовлення на 250 балістичних ракет «Іскандер», а також на всі ракети «Ярс» — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/ff/ffc91b19a254941487305cac442de52c622bbaf292761981f178fbdabf04d2cc.jpg",
-      "source": "Суспільне"
+      "title": "В РФ поблизу військового аеродрому в Липецьку зафіксували вибух",
+      "url": "https://www.pravda.com.ua/news/2026/12/17/8068285",
+      "date": "2026-12-17T21:11:00+00:00",
+      "excerpt": "В Липецькій області РФ 17 грудня зафіксували вибух в районі військового аеродрому \"Липецьк-2\".",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/e/8/979674/e8ee06c87f9c51c9c87662d0415de7be.jpeg?w=1200&q=85&stamp=1797541740",
+      "source": "Українська правда"
     },
     {
       "area": "local",
-      "title": "Як підтримати друга у важкий момент і не нашкодити: у Жмеринці для молоді провели тренінг – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489246/yak-pidtrimati-druga-u-vazhkij-moment-i-ne-nashkoditi-u-zhmerinci-dlya-molodi-proveli-trening",
-      "date": "2026-12-10T18:37:00+00:00",
-      "excerpt": "У Жмеринці для молоді провели тренінг",
-      "image": "https://im2.abo.media/media/64/article/57007d568252484cbb7ab77ec16be3bf.webp",
+      "title": "Доброчесність як основа довіри: у Жмеринській міській раді провели антикорупційний семінар – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/488957/dobrochesnist-yak-osnova-doviri-u-zhmerinskij-miskij-radi-proveli-antikorupcijnij-seminar",
+      "date": "2026-12-10T12:02:00+00:00",
+      "excerpt": "У Жмеринській міській раді провели антикорупційний семінар",
+      "image": "https://im2.abo.media/media/64/article/1e18aaa1e084457c9310d762af40a2aa.webp",
       "source": "Жмеринка.City"
     },
     {
       "area": "local",
-      "title": "Жмеринські легкоатлети здобули 3 золоті нагороди на турнірі «Подільська зима» – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489212/zhmerinski-legkoatleti-zdobuli-3-zoloti-nagorodi-na-turniri-podilska-zima",
-      "date": "2026-12-10T15:10:00+00:00",
-      "excerpt": "За кожною нагородою - наполеглива праця, тренування та віра у власні сили",
-      "image": "https://im2.abo.media/media/64/article/c42abf4302204e8b955e0f3fe07cd089.webp",
+      "title": "З другої спроби: депутати у Жмеринці підтримали всі питання позачергової сесії – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/488694/z-drugoi-sprobi-deputati-u-zhmerinci-pidtrimali-vsi-pitannya-pozachergovoi-sesii",
+      "date": "2026-12-09T09:48:00+00:00",
+      "excerpt": "Депутати у Жмеринці підтримали всі питання позачергової сесії",
+      "image": "https://im2.abo.media/media/64/article/d94c4ea7b4d342c6a2ad28a174dde0d2.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -206,20 +296,20 @@
     },
     {
       "area": "ukraine",
-      "title": "Арахамія: 25% ймовірне завершення війни РФ проти України у 2027 році",
-      "url": "https://suspilne.media/1466938-arahamia-zaaviv-pro-25-jmovirnosti-zaversenna-vijni-rf-proti-ukraini-u-2027-roci",
-      "date": "2026-12-17T17:46:28+00:00",
-      "excerpt": "Глава фракції «Слуга Народу» Давид Арахамія заявив, що ймовірність завершення війни, яку розпочала Росія проти України, у 2027 році складає 25% — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/b0/b0e4c3433113fed5d12f8183c54da94eeb90d832c5e382fe2df0064aa4ca47aa.jpg",
-      "source": "Суспільне"
+      "title": "Корецький: Працюємо над тим, щоб змінити алгоритм підтвердження втрати зруйнованого житла",
+      "url": "https://www.ukrinform.ua/rubric-vidbudova/4196514-koreckij-pracuemo-nad-tim-sob-zminiti-algoritm-pidtverdzenna-vtrati-zrujnovanogo-zitla.html",
+      "date": "2026-12-17T20:50:00+00:00",
+      "excerpt": "У межах робочої поїздки до Харківської області глава уряду сьогодні зустрівся з головами громад. Разом із міністрами, народними депутатами та керівництвом регіону він обговорив питання, які є найважливішими для жителів прифронтових територій. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797540286-461.jpeg",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
-      "title": "Доброчесність як основа довіри: у Жмеринській міській раді провели антикорупційний семінар – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/488957/dobrochesnist-yak-osnova-doviri-u-zhmerinskij-miskij-radi-proveli-antikorupcijnij-seminar",
-      "date": "2026-12-10T12:02:00+00:00",
-      "excerpt": "У Жмеринській міській раді провели антикорупційний семінар",
-      "image": "https://im2.abo.media/media/64/article/1e18aaa1e084457c9310d762af40a2aa.webp",
+      "title": "Жмеринчанин Вадим Демчуков – майстер спорту України з кікбоксингу – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/488569/zhmerinchanin-vadim-demchukov-majster-sportu-ukraini-z-kikboksingu",
+      "date": "2026-12-08T13:14:00+00:00",
+      "excerpt": "Жмеринчанин Вадим Демчуков – майстер спорту України з кікбоксингу",
+      "image": "https://im2.abo.media/media/64/article/3aa23df9cfb44d2dacd6f159c1716b15.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -233,20 +323,20 @@
     },
     {
       "area": "ukraine",
-      "title": "Київ отримав бюджет на наступний рік: куди спрямують понад ₴133 мільярди",
-      "url": "https://www.ukrinform.ua/rubric-economy/4196464-kiiv-otrimav-budzet-na-nastupnij-rik-kudi-spramuut-ponad-133-milardi.html",
-      "date": "2026-12-17T17:46:04+00:00",
-      "excerpt": "Київська міська рада ухвалила бюджет столиці на 2027 рік та внесла зміни до міських цільових програм, зокрема програми «Підтримка та розвиток галузі охорони здоров’я столиці». — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2021_02/thumb_files/630_360_1612866579-728.jpg",
+      "title": "Росіяни атакували Дніпро - є поранені, пошкоджені адмінбудівля та храм",
+      "url": "https://www.ukrinform.ua/rubric-regions/4196513-rosiani-atakuvali-dnipro-e-postrazdalij-poskodzeni-adminbudivla-ta-hram.html",
+      "date": "2026-12-17T20:41:00+00:00",
+      "excerpt": "Російські війська атакували Дніпро, пошкоджені адмінбудівля та храм, щонайменше троє людей отримали поранення. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797539887-935.jpg",
       "source": "Укрінформ"
     },
     {
       "area": "local",
-      "title": "З другої спроби: депутати у Жмеринці підтримали всі питання позачергової сесії – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/488694/z-drugoi-sprobi-deputati-u-zhmerinci-pidtrimali-vsi-pitannya-pozachergovoi-sesii",
-      "date": "2026-12-09T09:48:00+00:00",
-      "excerpt": "Депутати у Жмеринці підтримали всі питання позачергової сесії",
-      "image": "https://im2.abo.media/media/64/article/d94c4ea7b4d342c6a2ad28a174dde0d2.webp",
+      "title": "17 грудня відбудеться 84 сесія міської ради: путати розглянуть проєкт бюджету на 2027 рік – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/488971/17-grudnya-vidbudetsya-84-sesiya-miskoi-radi-putati-rozglyanut-proyekt-byudzhetu-na-2027-rik",
+      "date": "2026-12-08T12:51:00+00:00",
+      "excerpt": "17 грудня відбудеться 84 сесія міської ради",
+      "image": "https://im2.abo.media/media/64/article/d21c84e2a2b24100b672d0b5f81f47ef.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -260,48 +350,12 @@
     },
     {
       "area": "ukraine",
-      "title": "Bloomberg: Китай постачає хуситам компоненти для зброї в обмін на безпечний прохід танкерів через Червоне море",
-      "url": "https://www.ukrinform.ua/rubric-world/4196460-bloomberg-kitaj-postacae-husitam-komponenti-dla-zbroi-v-obmin-na-bezpecnij-prohid-tankeriv-cerez-cervone-more.html",
-      "date": "2026-12-17T17:44:00+00:00",
-      "excerpt": "Китай погодився й надалі дозволяти постачання компонентів озброєння хуситам у Ємені, яких підтримує Іран, в обмін на гарантії безпечного проходу нафтових танкерів через Червоне море. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_03/thumb_files/630_360_1741173086-624.jpg",
+      "title": "На фронті за добу сталися 92 боєзіткнення, найгарячіший - Покровський напрямок",
+      "url": "https://www.ukrinform.ua/rubric-ato/4196512-na-fronti-za-dobu-stalisa-92-boezitknenna-najgaracisij-pokrovskij-napramok.html",
+      "date": "2026-12-17T20:34:00+00:00",
+      "excerpt": "Протягом 17 грудня на фронті сталося 92 боєзіткнення Сил оборони України з російськими загарбниками, зокрема на Покровському напрямку відбито 15 ворожих атак. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2018_01/thumb_files/630_360_1516623879-5004-foto-milgovua.jpg",
       "source": "Укрінформ"
-    },
-    {
-      "area": "local",
-      "title": "Жмеринчанин Вадим Демчуков – майстер спорту України з кікбоксингу – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/488569/zhmerinchanin-vadim-demchukov-majster-sportu-ukraini-z-kikboksingu",
-      "date": "2026-12-08T13:14:00+00:00",
-      "excerpt": "Жмеринчанин Вадим Демчуков – майстер спорту України з кікбоксингу",
-      "image": "https://im2.abo.media/media/64/article/3aa23df9cfb44d2dacd6f159c1716b15.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "local",
-      "title": "17 грудня відбудеться 84 сесія міської ради: путати розглянуть проєкт бюджету на 2027 рік – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/488971/17-grudnya-vidbudetsya-84-sesiya-miskoi-radi-putati-rozglyanut-proyekt-byudzhetu-na-2027-rik",
-      "date": "2026-12-08T12:51:00+00:00",
-      "excerpt": "17 грудня відбудеться 84 сесія міської ради",
-      "image": "https://im2.abo.media/media/64/article/d21c84e2a2b24100b672d0b5f81f47ef.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "У 87 років продовжує малювати й навчає інших: історія художниці Галини Рибак",
-      "url": "https://suspilne.media/vinnytsia/1466816-mae-ucniv-v-ukraini-ta-za-kordonom-ak-87-ricna-hudoznica-u-vinnici-navcae-petrikivskogo-rozpisu",
-      "date": "2026-12-17T14:22:52+00:00",
-      "excerpt": "У Вінницькому обласному пансіонаті відкрили виставку петриківського розпису 87-річної художниці Галини Рибак та її учнів. Представили 27 картин — Суспільне Вінниця",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/a6/a6b537e9c3b39294572082cdd7337769bd6e4a31caf37e191ed4565f73c11106.jpg",
-      "source": "Суспільне Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "У Запоріжжі війська РФ повторно атакували рятувальників: п’ятеро поранені",
-      "url": "https://www.pravda.com.ua/news/2026/12/17/8068261",
-      "date": "2026-12-17T17:43:00+00:00",
-      "excerpt": "Російська армія 17 грудня завдала удару по рятувальниках у Запоріжжі: п'ятеро отримали поранення.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/9/979610/29f8f83e3ae6499669d41c4400feb2ce.jpeg?w=1200&q=85&stamp=1797529433",
-      "source": "Українська правда"
     },
     {
       "area": "local",
@@ -310,60 +364,6 @@
       "date": "2026-12-08T11:06:00+00:00",
       "excerpt": "Депутати не з’явилися на позачергову сесію у Жмеринці: які питання мали розглянути",
       "image": "https://im2.abo.media/media/64/article/b48cbe0614e5446aac2332d932c8731b.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "Дві історичні пам’ятки Вінниці отримали посилений захист ЮНЕСКО. Що це означає - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/dvi-istorichni-pamyatki-vinnitsi-otrimali-posileniy-zahist-yunesko-sch-12015586.html",
-      "date": "2026-12-17T13:11:00+00:00",
-      "excerpt": "Міжнародний охоронний статус надали комплексам колишніх Домініканського та Єзуїтського монастирів у центрі міста. Тепер вони мають додаткові гарантії захисту під час війни, а в разі пошкодження до…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/05/4204308-dvi-istorichni-pamyatki-vinnitsi-otrimali-posileniy-zahist-yunesko-scho-tse-oznachae.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Понад 3 тис. авіабомб, 200 ракет і 58 тонн вибухівки: ЗМІ з’ясували, що здетонувало на складах у Милій",
-      "url": "https://www.pravda.com.ua/news/2026/12/17/8068259",
-      "date": "2026-12-17T17:39:00+00:00",
-      "excerpt": "Унаслідок влучання російського дрона та вибуху на овочесховищі у селі Мила на Київщині 28 серпня 2026 року здетонували понад 58,5 тонн вибухівки, 212 ракет, понад 3,2 тисячі авіабомб та інше озброєння.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/7/979609/77dd5c7ce5a3754147fcc1ca2d372f7a.jpeg?w=1200&q=85&stamp=1797529209",
-      "source": "Українська правда"
-    },
-    {
-      "area": "local",
-      "title": "Яким буде бюджет-2027 для Жмеринської громади: обговорення і рішення на виконкомі – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/488530/yakim-bude-byudzhet-2027-dlya-zhmerinskoi-gromadi-obgovorennya-i-rishennya-na-vikonkomi",
-      "date": "2026-12-08T10:07:00+00:00",
-      "excerpt": "Яким буде бюджет-2027 для Жмеринської громади",
-      "image": "https://im2.abo.media/media/64/article/4a83fd42aad74fd89cb0fd0aeceb3b3b.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "Із російського полону звільнили нацгвардійця Дениса Убейника з Вінниччини",
-      "url": "https://suspilne.media/vinnytsia/1466659-naresti-a-mozu-zagovoriti-ukrainskou-z-polonu-povernuvsa-vijskovij-iz-krizopola-denis-ubejnik",
-      "date": "2026-12-17T13:00:00+00:00",
-      "excerpt": "З полону повернувся 32-річний нацгвардієць Денис Убейник із Крижополя. Він зник безвісти на Запорізькому напрямку у січні 2024 року. Після звільнення сказав рідним, що нарешті може говорити українською. Він проходить реабілітацію. — Суспільне Вінниця",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/ea/ea1f16517742cd89bbdde110ab70e4cecb4e61fb5f2d3869789d558c1dfdc9b8.jpg",
-      "source": "Суспільне Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Латвійський суспільний мовник з 2027 року припиняє регулярне створення матеріалів російською",
-      "url": "https://www.ukrinform.ua/rubric-world/4196463-latvijskij-suspilnij-movnik-z-2027-roku-pripinae-regularne-stvorenna-materialiv-rosijskou.html",
-      "date": "2026-12-17T17:32:00+00:00",
-      "excerpt": "З 1 січня 2027 року Латвійське суспільне медіа (LSM) припинить регулярне створення щоденного контенту російською мовою. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797528809-715.jpg",
-      "source": "Укрінформ"
-    },
-    {
-      "area": "local",
-      "title": "Жмеринські волейболісти – чемпіони волейбольної дитячої ліги Вінниччини – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489209/zhmerinski-volejbolisti-chempioni-volejbolnoi-dityachoi-ligi-vinnichchini",
-      "date": "2026-12-07T12:56:00+00:00",
-      "excerpt": "Перемога серед 12 команд Вінниччини",
-      "image": "https://im2.abo.media/media/64/article/dd7686f2f90b4d4e8140df164268e7fc.webp",
       "source": "Жмеринка.City"
     }
   ]
