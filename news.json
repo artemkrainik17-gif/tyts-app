@@ -1,65 +1,11 @@
 {
-  "updated_at": "2026-12-19T12:02:46.624150+00:00",
+  "updated_at": "2026-12-19T17:00:51.174225+00:00",
   "distribution_target": {
     "local": 40,
     "region": 30,
     "ukraine": 30
   },
   "items": [
-    {
-      "area": "local",
-      "title": "Повідомлення про отримання висновку з оцінці впливу на довкілля ФГ “Врожайне”",
-      "url": "https://zhmerynka-rda.gov.ua/2026/12/18/%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%BD%D1%8F-%D0%BF%D1%80%D0%BE-%D0%BE%D1%82%D1%80%D0%B8%D0%BC%D0%B0%D0%BD%D0%BD%D1%8F-%D0%B2%D0%B8%D1%81%D0%BD%D0%BE%D0%B2%D0%BA%D1%83",
-      "date": "2026-12-18T13:24:03+00:00",
-      "excerpt": "ФЕРМЕРСЬКОМУ ГОСПОДАРСТВУ «ВРОЖАЙНЕ» Управлінням розвитку територій та інфраструктури Вінницької ОВА був виданий висновок з оцінки впливу надовкілля планованої діяльності: «Експлуатація підземних резервуарів заадресою: 23542, Вінницька обл., Жмеринський р-н., с. Політанки, вул.Суворова, буд. 8, які призначені для збері",
-      "image": "",
-      "source": "Жмеринська РВА"
-    },
-    {
-      "area": "region",
-      "title": "На Келецькій у Вінниці зіткнулися Audi та мікроавтобус Volkswagen. Водії оформили європротокол - 20 хвилин",
-      "url": "https://vn.20minut.ua/DTP/na-keletskiy-u-vinnitsi-zitknulisya-audi-ta-mikroavtobus-volkswagen-vo-12015715.html",
-      "date": "2026-12-19T09:17:00+00:00",
-      "excerpt": "Ранкова аварія на одній із жвавих вулиць Вінниці потрапила на міські камери спостереження. Внаслідок зіткнення легковик Audi та мікроавтобус Volkswagen отримали механічні пошкодження. Водії вирішили…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205285-na-keletskiy-u-vinnitsi-zitknulisya-audi-ta-mikroavtobus-volkswagen-vodiyi-oformili-evroprotokol.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Офіційні документи",
-      "url": "https://www.ukrinform.ua/block-docs",
-      "date": "2026-12-19T12:02:42+00:00",
-      "excerpt": "",
-      "image": "https://www.ukrinform.ua/img/img_none.jpg",
-      "source": "Укрінформ"
-    },
-    {
-      "area": "local",
-      "title": "На сесії Вінницької обласної ради розглянули питання життєдіяльності громад, обласних закладів і стійкості Вінниччини.",
-      "url": "https://zhmerynka-rda.gov.ua/2026/12/18/%D0%BD%D0%B0-%D1%81%D0%B5%D1%81%D1%96%D1%97-%D0%B2%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%BE%D1%97-%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D0%BD%D0%BE%D1%97-%D1%80%D0%B0%D0%B4%D0%B8-%D1%80%D0%BE%D0%B7",
-      "date": "2026-12-18T13:04:10+00:00",
-      "excerpt": "Точкові питання, але вони усі стосуються конкретних закладів, установ і населення вцілому. В пріоритеті на 2027 рік залишається допомога Силам безпеки й оборони України, обʼєднання зусиль заради Перемоги. Крокуємо вперед заради зміцнення Вінниччини й України. Цимбал Інна, начальник Жмеринської районної військової адмін",
-      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2025/11/photo_2025-11-17_11-18-38-300x225.jpg",
-      "source": "Жмеринська РВА"
-    },
-    {
-      "area": "region",
-      "title": "Двоє вінничан загинули на Покровському напрямку: сьогодні місто прощається із Сергієм Ткачуком та Анатолієм Костюком - 20 хвилин",
-      "url": "https://vn.20minut.ua/lyudi/dvoe-vinnichan-zaginuli-na-pokrovskomu-napryamku-sogodni-misto-proscha-12015780.html",
-      "date": "2026-12-19T08:06:00+00:00",
-      "excerpt": "Обидва стали на захист України та загинули восени 2024 року на Донеччині. Сергію Ткачуку було 33 роки, він залишив дружину та двох маленьких доньок. Анатолію Костюку — 45, вдома на нього чекали…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205735-dvoe-vinnichan-zaginuli-na-pokrovskomu-napryamku-sogodni-misto-proschaetsya-iz-sergiem-tkachukom-ta-anatoliem-kostyukom.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "\"Мадяр\" повідомив про ураження понад 10 тисяч росіян у грудні",
-      "url": "https://www.pravda.com.ua/news/2026/12/19/8068505",
-      "date": "2026-12-19T11:50:00+00:00",
-      "excerpt": "Підрозділи СБС вразили понад 10 тисяч російських військових і понад 32 тисячі цілей із 1 по 18 грудня. Більшість втрат – на двох напрямках.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/8/a/980593/8a3ea296fb46146b7d8e6112f33f589a.jpeg?w=1200&q=85&stamp=1797680815",
-      "source": "Українська правда"
-    },
     {
       "area": "local",
       "title": "Жмеринська громада ухвалила бюджет на 2027 рік та спрямувала 400 тисяч гривень на підтримку ЗСУ – Жмеринка.City",
@@ -71,20 +17,20 @@
     },
     {
       "area": "region",
-      "title": "Новий дім для п’ятьох дітей: у Вінниці виділять державну субвенцію для дитячого будинку сімейного типу - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/noviy-dim-dlya-pyatoh-ditey-u-vinnitsi-vidilyat-derzhavnu-subventsiyu--12015765.html",
-      "date": "2026-12-19T07:03:00+00:00",
-      "excerpt": "У 2023 році Тетяна Ставицька разом із п’ятьма дітьми евакуювалася з Херсонщини через бойові дії. У новому місті родина продовжила жити разом, а згодом прийомна сім’я отримала статус дитячого будинку…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205562-noviy-dim-dlya-pyatoh-ditey-u-vinnitsi-vidilyat-derzhavnu-subventsiyu-dlya-dityachogo-budinku-simeynogo-tipu.jpeg",
-      "source": "20 хвилин. Вінниця"
+      "title": "Від бізнес-ідеї до реєстрації ФОП: як на Вінниччині підтримують підприємців",
+      "url": "https://suspilne.media/vinnytsia/1467340-vid-vipikanna-kruasaniv-do-marketingovih-poslug-ak-na-vinniccini-dopomagaut-zapocatkuvati-vlasnu-spravu",
+      "date": "2026-12-19T16:32:00+00:00",
+      "excerpt": "На Вінниччині 84 людини долучилися до проєкту «Власна справа — стійка громада». Як підприємцям допомагають отримати гранти, започаткувати та розвивати бізнес — Суспільне Вінниця",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/c2/c21fff63899ba48f34aabd8b05b292caef977b84e7dfa7625c81d71c42c09db8.jpg",
+      "source": "Суспільне Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Росіяни завдали удару дроном по Харкову, постраждала дитина",
-      "url": "https://www.ukrinform.ua/rubric-regions/4197027-rosiani-zavdali-udaru-dronom-po-harkovu-postrazdala-ditina.html",
-      "date": "2026-12-19T11:48:00+00:00",
-      "excerpt": "Російська армія вдень 19 грудня завдала удару по Київському району Харкова. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_11/thumb_files/630_360_1762590638-279.jpeg",
+      "title": "Офіційні документи",
+      "url": "https://www.ukrinform.ua/block-docs",
+      "date": "2026-12-19T16:59:24+00:00",
+      "excerpt": "",
+      "image": "https://www.ukrinform.ua/img/img_none.jpg",
       "source": "Укрінформ"
     },
     {
@@ -97,6 +43,24 @@
       "source": "Жмеринка.City"
     },
     {
+      "area": "region",
+      "title": "Морози відступили, у Вінниці знову взялися мити зупинки громадського транспорту - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/morozi-vidstupili-u-vinnitsi-znovu-vzyalisya-miti-zupinki-gromadskogo--12015805.html",
+      "date": "2026-12-19T16:07:00+00:00",
+      "excerpt": "Після періоду морозів комунальники відновили миття зупинок у Вінниці. Працівники шляхового управління очищають павільйони від бруду, щоб підтримувати належний стан міської інфраструктури навіть…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205905-morozi-vidstupili-u-vinnitsi-znovu-vzyalisya-miti-zupinki-gromadskogo-transportu.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Генштаб: Сили оборони вразили \"три опори\", на яких тримається наступ росіян",
+      "url": "https://www.pravda.com.ua/news/2026/12/19/8068531",
+      "date": "2026-12-19T16:38:00+00:00",
+      "excerpt": "Сили оборони знищили підрозділ ремонту техніки на Херсонщині, штаб дронів на Донеччині та скупчення військ у Ростовській області РФ.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/5/d/980706/5d6a2762ba1cf4bcaa4108089fd84981.jpeg?w=1200&q=85&stamp=1797698050",
+      "source": "Українська правда"
+    },
+    {
       "area": "local",
       "title": "Жмеринську окружну прокуратуру очолив Володимир Шаргало – Жмеринка.City",
       "url": "https://zhmerynka.city/articles/489495/zhmerinsku-okruzhnu-prokuraturu-ocholiv-volodimir-shargalo",
@@ -107,20 +71,20 @@
     },
     {
       "area": "region",
-      "title": "Графік відключення світла: де у Вінниці та області не буде електрики - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/na-vinnichchini-vvodyat-obmezhennya-elektriki-kogo-torknutsya-vidklyuc-11976644.html",
-      "date": "2026-12-19T06:30:00+00:00",
-      "excerpt": "Почали застосовувати обмеження електропостачання через напружену ситуацію в енергосистемі в Україні ще наприкінці вересня. «Вінницяобленерго» має сформований графік і застосовуватиме його у разі…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/60/4159312-grafik-vidklyuchennya-svitla-de-u-vinnitsi-ta-oblasti-ne-bude-elektriki.jpeg",
+      "title": "Дві гранати із запалами та пів кілограма канабісу знайшли вдома у жителя Вінниччини - 20 хвилин",
+      "url": "https://vn.20minut.ua/Kryminal/dvi-granati-iz-zapalami-ta-piv-kilograma-kanabisu-znayshli-vdoma-u-zhi-12015803.html",
+      "date": "2026-12-19T15:25:00+00:00",
+      "excerpt": "У Немирівській громаді правоохоронці провели обшук у помешканні 38-річного чоловіка. Там виявили боєприпаси та наркотичну речовину. Тепер йому загрожує до семи років позбавлення волі.",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205898-dvi-granati-iz-zapalami-ta-piv-kilograma-kanabisu-znayshli-vdoma-u-zhitelya-vinnichchini.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "У розвідці Естонії вважають, що Росія не планує нападу на країни НАТО найближчим часом",
-      "url": "https://www.ukrinform.ua/rubric-world/4197012-u-rozvidci-estonii-vvazaut-so-rosia-ne-planue-napadu-na-kraini-nato-najblizcim-casom.html",
-      "date": "2026-12-19T11:44:00+00:00",
-      "excerpt": "В естонській розвідці вважають, що Росія не планує нападу на країни НАТО найближчим часом. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2022_09/thumb_files/630_360_1662635250-745.png",
+      "title": "Загарбники атакували дроном евакуаційну команду «Янголів Спасіння» на Донеччині",
+      "url": "https://www.ukrinform.ua/rubric-regions/4197096-zagarbniki-atakuvali-dronom-evakuacijnu-komandu-angoliv-spasinna-na-doneccini.html",
+      "date": "2026-12-19T16:37:42+00:00",
+      "excerpt": "Російські загарбники атакували безпілотником автомобіль евакуаційної команди благодійного фонду «Янголи Спасіння» в Донецькій області. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797698186-777.png",
       "source": "Укрінформ"
     },
     {
@@ -133,24 +97,6 @@
       "source": "Жмеринка.City"
     },
     {
-      "area": "region",
-      "title": "На Вінниччині посилили патрулювання лісів перед Різдвом: уже спіймали чотирьох порушників - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/na-vinnichchini-posilili-patrulyuvannya-lisiv-pered-rizdvom-uzhe-spiym-12015719.html",
-      "date": "2026-12-18T17:11:00+00:00",
-      "excerpt": "Напередодні різдвяних свят лісівники посилено перевіряють хвойні насадження, щоб запобігти незаконній вирубці ялинок. На Вінниччині від початку грудня вже виявили чотирьох порушників. За незаконно…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205312-na-vinnichchini-posilili-patrulyuvannya-lisiv-pered-rizdvom-uzhe-spiymali-chotiroh-porushnikiv.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Загарбники обстріляли Херсон із артилерії, є загибла",
-      "url": "https://www.ukrinform.ua/rubric-regions/4197021-zagarbniki-obstrilali-herson-iz-artilerii-e-zagibla.html",
-      "date": "2026-12-19T11:30:00+00:00",
-      "excerpt": "Внаслідок російського удару по Херсону загинула 60-річна жінка. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_11/thumb_files/630_360_1763119100-724.jpeg",
-      "source": "Укрінформ"
-    },
-    {
       "area": "local",
       "title": "«Жмеринський меридіан»: у Жмеринці відбувся обласний Кубок із шахів – Жмеринка.City",
       "url": "https://zhmerynka.city/articles/489155/zhmerinskij-meridian-u-zhmerinci-vidbuvsya-oblasnij-kubok-iz-shahiv",
@@ -161,20 +107,20 @@
     },
     {
       "area": "region",
-      "title": "Резонансна ДТП біля Чукова може коштувати Борзову посади в НОК: депутати вимагають його звільнення - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/rezonansna-dtp-bilya-chukova-mozhe-koshtuvati-borzovu-posadi-v-nok-dep-12015762.html",
-      "date": "2026-12-18T16:11:00+00:00",
-      "excerpt": "На сесії Вінницької обласної ради 18 грудня зачитали звернення до Міністерства молоді та спорту, Національного олімпійського комітету, НАЗК, Нацполіції та Офісу Генпрокурора. Депутати просять…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205540-tse-politichniy-tisk-borzov-vidpoviv-deputatam-yaki-vimagayut-yogo-zvilnennya-z-nok.jpeg",
+      "title": "Як жила Вінниця 100 років тому: п'ять історичних відео, на яких це можна побачити - 20 хвилин",
+      "url": "https://vn.20minut.ua/Reviews/yak-zhila-vinnitsya-100-rokiv-tomu-pyat-istorichnih-video-na-yakih-tse-12015806.html",
+      "date": "2026-12-19T14:30:00+00:00",
+      "excerpt": "У добірці — зустріч Симона Петлюри з Юзефом Пілсудським, мітинги, демонстрація біля синагоги та події на вінницькій взуттєвій фабриці.",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205903-yak-zhila-vinnitsya-100-rokiv-tomu-pyat-istorichnih-video-na-yakih-tse-mozhna-pobachiti.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Трамп пригрозив вивести війська з Південної Кореї через торговельний дефіцит",
-      "url": "https://www.ukrinform.ua/rubric-world/4197016-tramp-prigroziv-vivesti-vijska-z-pivdennoi-korei-cerez-torgovelnij-deficit.html",
-      "date": "2026-12-19T11:24:00+00:00",
-      "excerpt": "Президент США Дональд Трамп заявив, що Вашингтон може вивести свої війська з Південної Кореї, якщо не вдасться домовитися щодо скорочення торговельного дефіциту США у двосторонній торгівлі. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_03/thumb_files/630_360_1773775341-947.jpg",
+      "title": "У Запоріжжі після атаки РФ горить багатоповерхівка, є поранені",
+      "url": "https://www.ukrinform.ua/rubric-regions/4197095-u-zaporizzi-pisla-ataki-rf-gorit-bagatopoverhivka-e-poraneni.html",
+      "date": "2026-12-19T16:21:00+00:00",
+      "excerpt": "Російські війська вдарили по багатоповерхівці у Вознесенівському районі Запоріжжя, внаслідок чого горять квартири з 5-го по 7-й поверхи та припарковані поруч автівки. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797697380-673.jpg",
       "source": "Укрінформ"
     },
     {
@@ -187,6 +133,24 @@
       "source": "Жмеринка.City"
     },
     {
+      "area": "region",
+      "title": "У Вінниці релокованому бізнесу компенсуватимуть чверть сплачених податків - 20 хвилин",
+      "url": "https://vn.20minut.ua/Groshi/u-vinnitsi-relokovanomu-biznesu-kompensuvatimut-chvert-splachenih-poda-12015804.html",
+      "date": "2026-12-19T14:03:00+00:00",
+      "excerpt": "Підприємства, які переїхали до Вінницької громади з інших регіонів України, зможуть отримати часткове відшкодування витрат на відновлення роботи. Міська рада повертатиме їм 25% податків, сплачених…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205901-u-vinnitsi-relokovanomu-biznesu-kompensuvatimut-chvert-splachenih-podatkiv.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Росіяни атакували багатоповерхівку в Запоріжжі: палають три поверхи, є поранені",
+      "url": "https://www.pravda.com.ua/news/2026/12/19/8068530",
+      "date": "2026-12-19T16:09:00+00:00",
+      "excerpt": "У Запоріжжі після атаки РФ загорілися квартири на трьох поверхах багатоповерхівки та автомобілі. Інформація про постраждалих уточнюється.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/1/980703/b18e053478891059a97eed0a2d3adee4.jpeg?w=1200&q=85&stamp=1797696380",
+      "source": "Українська правда"
+    },
+    {
       "area": "local",
       "title": "До Жмеринки «на щиті» повертається Максим Афанасьєв: понад півтора року рідні чекали на повернення – Жмеринка.City",
       "url": "https://zhmerynka.city/articles/489054/do-zhmerinki-na-schiti-povertayetsya-maksim-afanasyev-ponad-pivtora-roku-ridni-chekali-na-povernennya",
@@ -197,21 +161,21 @@
     },
     {
       "area": "region",
-      "title": "Від озер під Вінницею до курорту в Карпатах: як зараз живе екскерівниця Вінницької МСЕК та її сім’я? - 20 хвилин",
-      "url": "https://vn.20minut.ua/Groshi/vid-ozer-pid-vinnitseyu-do-kurortu-v-karpatah-yak-zaraz-zhive-ekskeriv-12015752.html",
-      "date": "2026-12-18T15:35:00+00:00",
-      "excerpt": "Земля біля двох озер під Вінницею, квартира в центрі Києва, фінансова компанія та інвестиції в курортну нерухомість — журналісти Bihus.Info дослідили, як змінювалися активи родини колишньої…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205482-vid-ozer-pid-vinnitseyu-do-kurortu-v-karpatah-yak-zaraz-zhive-ekskerivnitsya-vinnitskoyi-msek-ta-yiyi-simya.jpeg",
-      "source": "20 хвилин. Вінниця"
+      "title": "На Вінниччині намолотили близько 5,2 млн тонн зерна",
+      "url": "https://suspilne.media/vinnytsia/1467397-na-vinniccini-namolotili-blizko-52-mln-tonn-zerna",
+      "date": "2026-12-19T13:09:00+00:00",
+      "excerpt": "На Вінниччині намолотили близько 5,2 млн тонн зерна. У полі залишається близько 46 тис. га кукурудзи на зерно. Уже зібрано 339 тис. га, або 88% площ, за середньої врожайності 79,3 ц/га — Суспільне Вінниця",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/88/88f94eff10f58b71ef2f803e329c94c65fad962e2c3cd14b6c8129422eda74f5.jpg",
+      "source": "Суспільне Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Кандидат у президенти Франції звинуватив Трампа у підігруванню наративам Кремля",
-      "url": "https://www.pravda.com.ua/news/2026/12/19/8068503",
-      "date": "2026-12-19T11:20:00+00:00",
-      "excerpt": "Габріель Атталь у Києві заявив, що слова Дональда Трампа про Україну сприяють позиціям Кремля та потребують активнішої підтримки Європою.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/c/0/980591/c0305250c718c594810c011a5c876ca1.jpeg?w=1200&q=85&stamp=1797678792",
-      "source": "Українська правда"
+      "title": "Румунські винищувачі збили дрон над Чорним морем",
+      "url": "https://www.ukrinform.ua/rubric-world/4197094-rumunski-vinisuvaci-zbili-dron-nad-cornim-morem.html",
+      "date": "2026-12-19T16:02:00+00:00",
+      "excerpt": "Сьогодні, 19 грудня, румунські винищувачі F-16 збили безпілотник над Чорним морем. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797696038-399.jpg",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -221,24 +185,6 @@
       "excerpt": "До Жмеринки «на щиті» повертається сержант Віталій Кравчук",
       "image": "https://im2.abo.media/media/64/article/d10a1b95d3534058a74183301c380005.webp",
       "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "До Різдва без морозів, зате з туманами: якою буде погода на Вінниччині - 20 хвилин",
-      "url": "https://vn.20minut.ua/Pogoda/do-rizdva-bez-moroziv-zate-z-tumanami-yakoyu-bude-pogoda-na-vinnichchi-12015716.html",
-      "date": "2026-12-18T15:06:00+00:00",
-      "excerpt": "Зимові морози поки відступають, а разом із ними й сніг. Найближчими днями у Вінниці буде хмарно, без опадів і з плюсовою температурою. Проте розслаблятися не варто: синоптики попереджають про густий…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205297-do-rizdva-bez-moroziv-zate-z-tumanami-yakoyu-bude-pogoda-na-vinnichchini.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Удар РФ по Черкасах: кількість поранених зросла до семи, один загиблий",
-      "url": "https://www.ukrinform.ua/rubric-regions/4197013-udar-rf-po-cerkasah-kilkist-poranenih-zrosla-do-semi-odin-zagiblij.html",
-      "date": "2026-12-19T11:10:00+00:00",
-      "excerpt": "Кількість поранених внаслідок нічного удару ворога по Черкасах зросла до семи. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797660568-684.jpg",
-      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -251,20 +197,20 @@
     },
     {
       "area": "region",
-      "title": "У лісах Тульчинщини проведуть відстріл хижаків. Коли та де він триватиме - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/u-lisah-tulchinschini-provedut-vidstril-hizhakiv-koli-ta-de-vin-trivat-12015661.html",
-      "date": "2026-12-18T14:09:00+00:00",
-      "excerpt": "У лісах і польових угіддях Тульчинського району проводитимуть заходи з регулювання чисельності хижих тварин. У списку — десятки урочищ у різних громадах, а також території 11 старостинських округів…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/05/4204873-v-lisah-tulchinschini-provedut-vidstril-hizhakiv-koli-ta-de-vin-trivatime.jpeg",
+      "title": "Вінниця в Instagram. Кращі фото за тиждень, що минає - 20 хвилин",
+      "url": "https://vn.20minut.ua/Reviews/vinnitsya-v-instagram-kraschi-foto-za-tizhden-scho-minae-12015796.html",
+      "date": "2026-12-19T12:20:00+00:00",
+      "excerpt": "Щодня у соціальних мережах з'являються нові фотографії, що відображають міські ритми, мальовничі пейзажі, незвичайні споруди або пам'ятники, а також яскраві події з життя Вінниці та вінничан…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205861-vinnitsya-v-instagram-kraschi-foto-za-tizhden-scho-minae.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Війська РФ завдали ударів по будівлях аграрного коледжу на Харківщині",
-      "url": "https://www.ukrinform.ua/rubric-regions/4197011-vijska-rf-zavdali-udariv-po-budivlah-agrarnogo-koledzu-na-harkivsini.html",
-      "date": "2026-12-19T11:06:00+00:00",
-      "excerpt": "Російська армія 19 грудня завдала ударів по навчально-виробничому комплексу Липкуватівського аграрного коледжу на Харківщині, виникла пожежа. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797678775-499.jpg",
+      "title": "У Колумбії хочуть з допомогою України створити антидроновий щит - ЗМІ",
+      "url": "https://www.ukrinform.ua/rubric-world/4197093-u-kolumbii-hocut-z-dopomogou-ukraini-stvoriti-antidronovij-sit-zmi.html",
+      "date": "2026-12-19T15:56:24+00:00",
+      "excerpt": "Колумбія зацікавлена у співпраці з Україною для створення системи захисту від дронів. Зокрема, країна розглядає можливість налагодження виробництва українських антидронових систем на власній території. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2025_10/thumb_files/630_360_1760974054-876.jpg",
       "source": "Укрінформ"
     },
     {
@@ -277,6 +223,24 @@
       "source": "Жмеринка.City"
     },
     {
+      "area": "region",
+      "title": "Повернутися до себе і знову писати: історія ветеранки та письменниці",
+      "url": "https://suspilne.media/vinnytsia/1465068-povernutisa-do-sebe-i-znovu-pisati-istoria-veteranki-ta-pismennici-z-vinniccini",
+      "date": "2026-12-19T11:28:00+00:00",
+      "excerpt": "Ветеранка, психологиня та письменниця з Вінниччини Ніна Бажура, яка пише під літературним псевдонімом Ніна Ягоджинська, у грудні 2026 року звільнилася зі служби у Збройних силах України — Суспільне Вінниця",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/62/6218e7050bb23edad1df6ce1db2689a51b32cd4577490ce546e322f329fe6494.jpg",
+      "source": "Суспільне Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Україна та Польща домовилися продовжити пошукові й ексгумаційні роботи",
+      "url": "https://suspilne.media/1467657-ukraina-ta-polsa-domovilisa-prodovziti-posukovi-j-eksgumacijni-roboti-u-2027-2028-rokah",
+      "date": "2026-12-19T15:38:20+00:00",
+      "excerpt": "Україна та Польща узгодили подальші пошукові й ексгумаційні роботи на 2027–2028 роки та обмінялися переліками місць для їх проведення — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/52/52be3b7ded63bb93cabaa0ed7a44ad6bbce4708bfc9ee54db610353b6b05c355.jpg",
+      "source": "Суспільне"
+    },
+    {
       "area": "local",
       "title": "Доброчесність як основа довіри: у Жмеринській міській раді провели антикорупційний семінар – Жмеринка.City",
       "url": "https://zhmerynka.city/articles/488957/dobrochesnist-yak-osnova-doviri-u-zhmerinskij-miskij-radi-proveli-antikorupcijnij-seminar",
@@ -287,20 +251,20 @@
     },
     {
       "area": "region",
-      "title": "Збив 52-річного чоловіка та поїхав — водій Skoda через три дні сам прийшов до поліції - 20 хвилин",
-      "url": "https://vn.20minut.ua/DTP/zbiv-52-richnogo-cholovika-ta-poyihav-vodiy-skoda-cherez-tri-dni-sam-p-12015721.html",
-      "date": "2026-12-18T13:13:00+00:00",
-      "excerpt": "Поліцейські Вінниччини встановили водія автомобіля Skoda, який збив пішохода та залишив місце ДТП. Аварія сталася у селі Гущинці Хмільницького району. Постраждалого 52-річного місцевого жителя…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205317-zbiv-52-richnogo-cholovika-ta-poyihav--vodiy-skoda-cherez-tri-dni-sam-priyshov-do-politsiyi.jpeg",
-      "source": "20 хвилин. Вінниця"
+      "title": "На Вінниччині затримали чоловіка, якого підозрюють у зберіганні боєприпасів",
+      "url": "https://suspilne.media/vinnytsia/1467551-na-vinniccini-zatrimali-colovika-akogo-pidozruut-u-zberiganni-boepripasiv-ta-narkotikiv",
+      "date": "2026-12-19T09:31:16+00:00",
+      "excerpt": "На Вінниччині затримали 38-річного жителя Немирівської громади, якого підозрюють у зберіганні боєприпасів та наркотиків. Йому оголосили про підозру — Суспільне Вінниця",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/98/98e233dfe1d42cdfda9ee134525600e871feaa68b9d974cdd0620f3c3219892e.jpg",
+      "source": "Суспільне Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Уряд тимчасово спрощує вимоги до зберігання пестицидів та агрохімікатів - Корецький",
-      "url": "https://www.ukrinform.ua/rubric-economy/4197008-urad-timcasovo-sprosue-vimogi-do-zberiganna-pesticidiv-ta-agrohimikativ-koreckij.html",
-      "date": "2026-12-19T10:56:49+00:00",
-      "excerpt": "Кабінет міністрів України на запит агробізнесу тимчасово спрощує вимоги до зберігання пестицидів, агрохімікатів та обробленого насіння, щоб допомогти аграріям підготуватися до весняної посівної. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_09/thumb_files/630_360_1789373414-969.jpg",
+      "title": "У Міносвіти розповіли, у яких регіонах найбільше бракує вчителів",
+      "url": "https://www.ukrinform.ua/rubric-society/4197091-u-minosviti-rozpovili-u-akih-regionah-najbilse-brakue-vciteliv.html",
+      "date": "2026-12-19T15:32:00+00:00",
+      "excerpt": "У закладах загальної середньої освіти, які продовжують працювати, станом на 1 листопада 2026 року налічувалося 4973 вакантні ставки педагогічних працівників. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797605936-977.jpg",
       "source": "Укрінформ"
     },
     {
@@ -313,24 +277,6 @@
       "source": "Жмеринка.City"
     },
     {
-      "area": "region",
-      "title": "Кухні під ключ у Вінниці: 3D-проєкт і гарантія 10 років від Denli - 20 хвилин",
-      "url": "https://vn.20minut.ua/novini-kompanij/denli-sered-lideriv-narodnogo-brendu-2026-kuhni-pid-klyuch-iz-3d-proek-12015724.html",
-      "date": "2026-12-18T12:40:00+00:00",
-      "excerpt": "Кухня — місце, де родина збирається щодня, тому важливо, щоб вона була зручною, красивою і служила роками. У Вінниці такі кухні на замовлення вже 20 років виготовляє компанія Denli: від…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205326-denli-sered-lideriv-narodnogo-brendu-2026-kuhni-pid-klyuch-iz-3d-proektom-ta-garantieyu-10-rokiv-novini-kompaniy.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Усі переговорні кластери для вступу України в ЄС відкриті - Зеленський",
-      "url": "https://www.ukrinform.ua/rubric-polytics/4197003-usi-peregovorni-klasteri-dla-vstupu-ukraini-v-es-vidkriti-zelenskij.html",
-      "date": "2026-12-19T10:40:00+00:00",
-      "excerpt": "Є рішення про відкриття двох останніх кластерів для вступу України в ЄС. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_09/thumb_files/630_360_1759138076-754.jpg",
-      "source": "Укрінформ"
-    },
-    {
       "area": "local",
       "title": "Жмеринчанин Вадим Демчуков – майстер спорту України з кікбоксингу – Жмеринка.City",
       "url": "https://zhmerynka.city/articles/488569/zhmerinchanin-vadim-demchukov-majster-sportu-ukraini-z-kikboksingu",
@@ -341,21 +287,21 @@
     },
     {
       "area": "region",
-      "title": "Поки немає світла, зростає небезпека пожеж: на Вінниччині за добу горіли два генератори - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/poki-nemae-svitla-zrostae-nebezpeka-pozhezh-na-vinnichchini-za-dobu-go-12015714.html",
-      "date": "2026-12-18T12:04:00+00:00",
-      "excerpt": "У Вінниці та Вінницьких Хуторах зайнялися генератори. Ще кілька пожеж сталися у житлових будинках через несправну електромережу та пічне опалення. Рятувальники нагадують, як безпечно користуватися…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205279-poki-nemae-svitla-zrostae-nebezpeka-pozhezh-na-vinnichchini-za-dobu-gorili-dva-generatori.jpeg",
+      "title": "На Келецькій у Вінниці зіткнулися Audi та мікроавтобус Volkswagen. Водії оформили європротокол - 20 хвилин",
+      "url": "https://vn.20minut.ua/DTP/na-keletskiy-u-vinnitsi-zitknulisya-audi-ta-mikroavtobus-volkswagen-vo-12015715.html",
+      "date": "2026-12-19T09:17:00+00:00",
+      "excerpt": "Ранкова аварія на одній із жвавих вулиць Вінниці потрапила на міські камери спостереження. Внаслідок зіткнення легковик Audi та мікроавтобус Volkswagen отримали механічні пошкодження. Водії вирішили…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205285-na-keletskiy-u-vinnitsi-zitknulisya-audi-ta-mikroavtobus-volkswagen-vodiyi-oformili-evroprotokol.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Різниця в знаннях школярів сіл і міст сягає трьох років навчання - заступник глави МОН",
-      "url": "https://www.ukrinform.ua/rubric-society/4197002-riznica-v-znannah-skolariv-sil-i-mist-sagae-troh-rokiv-navcanna-zastupnik-glavi-mon.html",
-      "date": "2026-12-19T10:39:50+00:00",
-      "excerpt": "Різниця в результатах навчання учнів із сільської місцевості та великих міст України, згідно з даними міжнародного дослідження PISA-2025, еквівалентна приблизно трьом рокам навчання. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797605936-977.jpg",
-      "source": "Укрінформ"
+      "title": "У Сенаті США хочуть розслідувати рішення Трампа почати війну з Іраном",
+      "url": "https://suspilne.media/1467643-u-senati-ssa-hocut-rozsliduvati-risenna-trampa-pocati-vijnu-z-iranom",
+      "date": "2026-12-19T15:28:46+00:00",
+      "excerpt": "Майбутній голова комітету з міжнародних відносин Сенату США Кріс Кунс планує провести розслідування того, як президент Дональд Трамп втягнув країну у війну з Іраном — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/97/97ea1306c603573a6c1cf703c2936c6532b7ad19eb344f042d55b3622650f798.jpg",
+      "source": "Суспільне"
     },
     {
       "area": "local",
@@ -364,6 +310,60 @@
       "date": "2026-12-08T12:51:00+00:00",
       "excerpt": "17 грудня відбудеться 84 сесія міської ради",
       "image": "https://im2.abo.media/media/64/article/d21c84e2a2b24100b672d0b5f81f47ef.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "У Крижополі ліквідовують наслідки російської атаки",
+      "url": "https://suspilne.media/vinnytsia/1467518-u-krizopoli-likvidovuut-naslidki-rosijskoi-ataki",
+      "date": "2026-12-19T09:04:30+00:00",
+      "excerpt": "У Крижополі, що на Вінниччині, ліквідовують наслідки російської атаки, яка сталася учора, 18 грудня. Суспільне поспілкувалось із очевидцями та місцевими жителями, будівлі яких постраждали від вибухової хвилі — Суспільне Вінниця",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/80/80fdbc71a3dd125a1e62cb41a3a909eeb764dcf17ed8642c2c30bc342c2f2ecc.jpg",
+      "source": "Суспільне Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "У Сенаті США анонсували розслідування щодо рішення Трампа почати війну з Іраном",
+      "url": "https://www.pravda.com.ua/news/2026/12/19/8068527",
+      "date": "2026-12-19T15:25:00+00:00",
+      "excerpt": "Крис Кунс анонсував розслідування рішень Дональда Трампа про втягнення США у війну з Іраном. Демократи готуються до нових слухань.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/8/b/980672/8b3804432ab69452c709620e3666928f.jpeg?w=1200&q=85&stamp=1797693868",
+      "source": "Українська правда"
+    },
+    {
+      "area": "local",
+      "title": "Депутати не з’явилися на позачергову сесію у Жмеринці: які питання мали розглянути – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/488540/deputati-ne-zyavilisya-na-pozachergovu-sesiyu-u-zhmerinci-yaki-pitannya-mali-rozglyanuti",
+      "date": "2026-12-08T11:06:00+00:00",
+      "excerpt": "Депутати не з’явилися на позачергову сесію у Жмеринці: які питання мали розглянути",
+      "image": "https://im2.abo.media/media/64/article/b48cbe0614e5446aac2332d932c8731b.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "Двоє вінничан загинули на Покровському напрямку: сьогодні місто прощається із Сергієм Ткачуком та Анатолієм Костюком - 20 хвилин",
+      "url": "https://vn.20minut.ua/lyudi/dvoe-vinnichan-zaginuli-na-pokrovskomu-napryamku-sogodni-misto-proscha-12015780.html",
+      "date": "2026-12-19T08:06:00+00:00",
+      "excerpt": "Обидва стали на захист України та загинули восени 2024 року на Донеччині. Сергію Ткачуку було 33 роки, він залишив дружину та двох маленьких доньок. Анатолію Костюку — 45, вдома на нього чекали…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205735-dvoe-vinnichan-zaginuli-na-pokrovskomu-napryamku-sogodni-misto-proschaetsya-iz-sergiem-tkachukom-ta-anatoliem-kostyukom.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "США планують депортувати з країни тисячі сомалійських біженців",
+      "url": "https://www.ukrinform.ua/rubric-world/4197086-ssa-planuut-deportuvati-z-kraini-tisaci-somalijskih-bizenciv.html",
+      "date": "2026-12-19T15:08:09+00:00",
+      "excerpt": "Державний секретар США Марко Рубіо видав розпорядження, що дозволить депортувати тисячі сомалійських біженців з країни. У Державному департаменті заявили, що ці люди «створюють серйозні негативні наслідки для зовнішньої політики». — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2025_02/thumb_files/630_360_1739968770-642.jpg",
+      "source": "Укрінформ"
+    },
+    {
+      "area": "local",
+      "title": "Яким буде бюджет-2027 для Жмеринської громади: обговорення і рішення на виконкомі – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/488530/yakim-bude-byudzhet-2027-dlya-zhmerinskoi-gromadi-obgovorennya-i-rishennya-na-vikonkomi",
+      "date": "2026-12-08T10:07:00+00:00",
+      "excerpt": "Яким буде бюджет-2027 для Жмеринської громади",
+      "image": "https://im2.abo.media/media/64/article/4a83fd42aad74fd89cb0fd0aeceb3b3b.webp",
       "source": "Жмеринка.City"
     }
   ]
