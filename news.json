@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:00:51.174225+00:00",
+  "updated_at": "2026-12-19T20:18:04.142774+00:00",
   "distribution_target": {
     "local": 40,
     "region": 30,
@@ -8,11 +8,155 @@
   "items": [
     {
       "area": "local",
+      "title": "У Жмеринці відбувся відкритий турнір з дзюдо пам’яті тренера Леоніда Чубка – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489829/u-zhmerinci-vidbuvsya-vidkritij-turnir-z-dzyudo-pamyati-trenera-leonida-chubka",
+      "date": "2026-12-19T11:24:00+00:00",
+      "excerpt": "Турнір з дзюдо у Жмеринці",
+      "image": "https://im2.abo.media/media/64/article/a3d85ec2e3b048ebb19e718a59c507a8.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "Внаслідок атаки РФ на Вінниччині є пошкодження цивільної інфраструктури",
+      "url": "https://suspilne.media/vinnytsia/1467717-vnaslidok-ataki-rf-na-vinniccini-e-poskodzenna-civilnoi-infrastrukturi",
+      "date": "2026-12-19T19:40:41+00:00",
+      "excerpt": "19 грудня внаслідок атаки РФ на Вінниччині є пошкодження цивільної інфраструктури. Про це на ФБ-сторінці повідомила начальниця ОВА Наталя Заболотна — Суспільне Вінниця",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/b9/b951b3823fb943baa54beaf99c637f676f65e706e7c3579f71c8738ee87c96a2.jpg",
+      "source": "Суспільне Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Офіційні документи",
+      "url": "https://www.ukrinform.ua/block-docs",
+      "date": "2026-12-19T20:16:52+00:00",
+      "excerpt": "",
+      "image": "https://www.ukrinform.ua/img/img_none.jpg",
+      "source": "Укрінформ"
+    },
+    {
+      "area": "local",
+      "title": "Повідомлення про отримання висновку з оцінці впливу на довкілля ФГ “Врожайне”",
+      "url": "https://zhmerynka-rda.gov.ua/2026/12/18/%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%BD%D1%8F-%D0%BF%D1%80%D0%BE-%D0%BE%D1%82%D1%80%D0%B8%D0%BC%D0%B0%D0%BD%D0%BD%D1%8F-%D0%B2%D0%B8%D1%81%D0%BD%D0%BE%D0%B2%D0%BA%D1%83",
+      "date": "2026-12-18T13:24:03+00:00",
+      "excerpt": "ФЕРМЕРСЬКОМУ ГОСПОДАРСТВУ «ВРОЖАЙНЕ» Управлінням розвитку територій та інфраструктури Вінницької ОВА був виданий висновок з оцінки впливу надовкілля планованої діяльності: «Експлуатація підземних резервуарів заадресою: 23542, Вінницька обл., Жмеринський р-н., с. Політанки, вул.Суворова, буд. 8, які призначені для збері",
+      "image": "",
+      "source": "Жмеринська РВА"
+    },
+    {
+      "area": "region",
+      "title": "Російська атака на Тульчинщині: постраждав 44-річний чоловік, пошкоджені житлові будинки - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/rosiyska-ataka-na-tulchinschini-postrazhdav-44-richniy-cholovik-poshko-12015822.html",
+      "date": "2026-12-19T19:36:00+00:00",
+      "excerpt": "У Тульчинському районі внаслідок ворожої атаки постраждав місцевий житель. Його доправили до лікарні. Також пошкоджені житлові будинки, а господарська споруда зруйнована. Після удару там спалахнула…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/07/4206028-rosiyska-ataka-na-tulchinschini-postrazhdav-44-richniy-cholovik-poshkodzheni-zhitlovi-budinki.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Кабмін спрямує додаткові 18 млн грн на придбання житла для переселенців",
+      "url": "https://suspilne.media/1467702-kabmin-spramue-dodatkovi-18-mln-grn-na-pridbanna-zitla-dla-pereselenciv",
+      "date": "2026-12-19T20:11:26+00:00",
+      "excerpt": "Кабінет міністрів спрямує додаткові майже 18 мільйонів гривень на придбання житла для внутрішньо переміщених та евакуйованих людей. — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/2a/2a80ac9d69963735581149c2dd09e7bd150895f3e638abdcba316e8f0f3387f9.jpg",
+      "source": "Суспільне"
+    },
+    {
+      "area": "local",
+      "title": "На сесії Вінницької обласної ради розглянули питання життєдіяльності громад, обласних закладів і стійкості Вінниччини.",
+      "url": "https://zhmerynka-rda.gov.ua/2026/12/18/%D0%BD%D0%B0-%D1%81%D0%B5%D1%81%D1%96%D1%97-%D0%B2%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%BE%D1%97-%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D0%BD%D0%BE%D1%97-%D1%80%D0%B0%D0%B4%D0%B8-%D1%80%D0%BE%D0%B7",
+      "date": "2026-12-18T13:04:10+00:00",
+      "excerpt": "Точкові питання, але вони усі стосуються конкретних закладів, установ і населення вцілому. В пріоритеті на 2027 рік залишається допомога Силам безпеки й оборони України, обʼєднання зусиль заради Перемоги. Крокуємо вперед заради зміцнення Вінниччини й України. Цимбал Інна, начальник Жмеринської районної військової адмін",
+      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2026/09/01-6-300x300.jpg",
+      "source": "Жмеринська РВА"
+    },
+    {
+      "area": "region",
+      "title": "Вінничанки стали призерками Всеукраїнських змагань з фридайвінгу - 20 хвилин",
+      "url": "https://vn.20minut.ua/Sport/vinnichanki-stali-prizerkami-vseukrayinskih-zmagan-z-fridayvingu-12015817.html",
+      "date": "2026-12-19T18:43:00+00:00",
+      "excerpt": "У Києві відбулися змагання з фридайвінгу AIDA Ukrainian Pool Freediving Championship 2026. Це різновид підводного плавання, коли плавець занурюється у воду з головою та затримує дихання.",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/07/4206007-vinnichanki-stali-prizerkami-vseukrayinskih-zmagan-z-fridayvingu.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Історія Анастасії Федченко з Харківщини, яка врятувала немовля від «шахедів»",
+      "url": "https://suspilne.media/1467703-vratuvala-nemovla-vid-sahediv-istoria-anastasii-fedcenko-z-pivdennogo-na-harkivsini-video",
+      "date": "2026-12-19T20:05:55+00:00",
+      "excerpt": "Пережила російську атаку й винесла дочку сусідки з будинку до того, як стався повторний удар — цим врятувала дитині життя. Це історія 16-річної Анастасії Федченко з Південного на Харківщині — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/bc/bc9f94566554790c543e5b9fac2682bfa72c9ec590f808c42b441758adccbcd2.jpg",
+      "source": "Суспільне"
+    },
+    {
+      "area": "local",
       "title": "Жмеринська громада ухвалила бюджет на 2027 рік та спрямувала 400 тисяч гривень на підтримку ЗСУ – Жмеринка.City",
       "url": "https://zhmerynka.city/articles/489652/zhmerinska-gromada-uhvalila-byudzhet-na-2027-rik-ta-spryamuvala-400-tisyach-griven-na-pidtrimku-zsu",
       "date": "2026-12-17T17:05:00+00:00",
       "excerpt": "Жмеринська громада ухвалила бюджет на 2027 рік та спрямувала 400 тисяч гривень на підтримку ЗСУ",
       "image": "https://im2.abo.media/media/64/article/de741916b1ad40beaba62595121f21fc.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "local",
+      "title": "Сучасний цифровий рентген у Жмеринці в клініці MEDSUN: нові можливості якісної діагностики – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489592/suchasnij-cifrovij-rentgen-u-zhmerinci-v-klinici-medsun-novi-mozhlivosti-yakisnoi-diagnostiki",
+      "date": "2026-12-17T15:55:00+00:00",
+      "excerpt": "Сучасний цифровий рентген у Жмеринці в клініці MEDSUN",
+      "image": "https://im2.abo.media/media/64/article/cb4bed4780ed4dd5ac4dcae60f4d85a8.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "Визначили призерів відкритого чемпіонату області з футзалу серед дівчат - 20 хвилин",
+      "url": "https://vn.20minut.ua/Sport/viznachili-prizeriv-vidkritogo-chempionatu-oblasti-z-futzalu-sered-div-12015812.html",
+      "date": "2026-12-19T17:44:00+00:00",
+      "excerpt": "У спортивній залі Козятинського вищого професійно-технічного училища залізничного транспорту відбувся відкритий чемпіонат Вінницької області з футзалу серед дівчат. Він був присвячений визволенню…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205959-viznachili-prizeriv-vidkritogo-chempionatu-oblasti-z-futzalu-sered-divchat.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "На Вінниччині через атаку РФ пошкоджена інфраструктура, є поранений",
+      "url": "https://www.ukrinform.ua/rubric-regions/4197121-na-vinniccini-cerez-ataku-rf-poskodzena-infrastruktura-e-poranenij.html",
+      "date": "2026-12-19T19:46:00+00:00",
+      "excerpt": "У Вінницькій області внаслідок російської атаки ввечері 19 грудня пошкоджена цивільна інфраструктура та зазнав поранень мирний житель. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797709640-957.jpg",
+      "source": "Укрінформ"
+    },
+    {
+      "area": "local",
+      "title": "Жмеринську окружну прокуратуру очолив Володимир Шаргало – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489495/zhmerinsku-okruzhnu-prokuraturu-ocholiv-volodimir-shargalo",
+      "date": "2026-12-16T10:22:00+00:00",
+      "excerpt": "Жмеринську окружну прокуратуру очолив Володимир Шаргало",
+      "image": "https://im2.abo.media/media/64/article/bec0e10c20a14e87ab793bcf3c795d98.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "«Працює як швейцарський годинник»: вінничанка розповіла про досвід у Першому пологовому - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/pratsyue-yak-shveytsarskiy-godinnik-vinnichanka-rozpovila-pro-dosvid-u-12015766.html",
+      "date": "2026-12-19T17:11:00+00:00",
+      "excerpt": "Державні лікарні часто критикують за умови, сервіс і ставлення до пацієнтів. Однак досвід буває різним. Вінничанка Анна Ткачова поділилася історією свого повернення до Першого міського клінічного…",
+      "image": "https://img.20minut.ua/p/none/GPtyWXkzap8/rs:fit:2048:2048/plain/news/0043/06/f7fe42a8a8860dc92ff81039f4208eb0e29d5db0.jpeg@jpg/4205585-pratsyue-yak-shveytsarskiy-godinnik-vinnichanka.jpg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Генсеку ООН Гутеррешу знайшли тимчасову заміну – AP",
+      "url": "https://www.pravda.com.ua/news/2026/12/19/8068539",
+      "date": "2026-12-19T19:40:00+00:00",
+      "excerpt": "Радбез ООН погодив призначення Кетрін Поллард тимчасовою очільницею організації після завершення повноважень Антоніу Гутерреша 31 грудня.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/1/980750/21674484db958f265a7f4ad85f02d083.jpeg?w=1200&q=85&stamp=1797709504",
+      "source": "Українська правда"
+    },
+    {
+      "area": "local",
+      "title": "Людина, яка зберегла душу Поділля: у Жмеринці відзначили 100-річчя Володимира Вовкодава – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489478/lyudina-yaka-zberegla-dushu-podillya-u-zhmerinci-vidznachili-100-richchya-volodimira-vovkodava",
+      "date": "2026-12-15T20:34:00+00:00",
+      "excerpt": "У Жмеринці відзначили 100-річчя Володимира Вовкодава",
+      "image": "https://im2.abo.media/media/64/article/73d2792ee7d94576a39f053beae46e01.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -26,20 +170,29 @@
     },
     {
       "area": "ukraine",
-      "title": "Офіційні документи",
-      "url": "https://www.ukrinform.ua/block-docs",
-      "date": "2026-12-19T16:59:24+00:00",
-      "excerpt": "",
-      "image": "https://www.ukrinform.ua/img/img_none.jpg",
+      "title": "У Франції на протести через зростання вартості життя вийшли 73 000 людей, сотні були затримані",
+      "url": "https://www.ukrinform.ua/rubric-world/4197114-u-francii-na-protesti-cerez-zrostanna-vartosti-zitta-vijsli-73-000-ludej-sotni-buli-zatrimani.html",
+      "date": "2026-12-19T19:23:00+00:00",
+      "excerpt": "У Франції в суботу, 19 грудня, у загальнонаціональних акціях протесту проти зростання вартості життя взяли участь 73 тисячі людей, зокрема 5,5 тисячі осіб - у Парижі. Для забезпечення громадського порядку влада мобілізувала 70 тисяч поліцейських і жандармів. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797707798-280.jpg",
       "source": "Укрінформ"
     },
     {
       "area": "local",
-      "title": "Сучасний цифровий рентген у Жмеринці в клініці MEDSUN: нові можливості якісної діагностики – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489592/suchasnij-cifrovij-rentgen-u-zhmerinci-v-klinici-medsun-novi-mozhlivosti-yakisnoi-diagnostiki",
-      "date": "2026-12-17T15:55:00+00:00",
-      "excerpt": "Сучасний цифровий рентген у Жмеринці в клініці MEDSUN",
-      "image": "https://im2.abo.media/media/64/article/cb4bed4780ed4dd5ac4dcae60f4d85a8.webp",
+      "title": "«Жмеринський меридіан»: у Жмеринці відбувся обласний Кубок із шахів – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489155/zhmerinskij-meridian-u-zhmerinci-vidbuvsya-oblasnij-kubok-iz-shahiv",
+      "date": "2026-12-14T11:22:00+00:00",
+      "excerpt": "Спортивне свято інтелектуалів відбулося у Жмеринці",
+      "image": "https://im2.abo.media/media/64/article/bc3ec725db0746a49fd9813a1258f8cc.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "local",
+      "title": "У Жмеринці вшанували ліквідаторів аварії на Чорнобильській АЕС – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489178/u-zhmerinci-vshanuvali-likvidatoriv-avarii-na-chornobilskij-aes",
+      "date": "2026-12-14T10:39:00+00:00",
+      "excerpt": "Пам’ять про людську мужність та самопожертву",
+      "image": "https://im2.abo.media/media/64/article/4e2f6a3014cf4d7d8749badb3fbb1976.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -53,20 +206,20 @@
     },
     {
       "area": "ukraine",
-      "title": "Генштаб: Сили оборони вразили \"три опори\", на яких тримається наступ росіян",
-      "url": "https://www.pravda.com.ua/news/2026/12/19/8068531",
-      "date": "2026-12-19T16:38:00+00:00",
-      "excerpt": "Сили оборони знищили підрозділ ремонту техніки на Херсонщині, штаб дронів на Донеччині та скупчення військ у Ростовській області РФ.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/5/d/980706/5d6a2762ba1cf4bcaa4108089fd84981.jpeg?w=1200&q=85&stamp=1797698050",
-      "source": "Українська правда"
+      "title": "Лубінець прокоментував заяву про відсутність«азовців» в обміні 15-16 грудня",
+      "url": "https://suspilne.media/1467714-lubinec-sodo-vidsutnosti-azovciv-v-obmini-15-16-grudna-vsi-azovci-e-u-spiskah",
+      "date": "2026-12-19T19:21:23+00:00",
+      "excerpt": "Уповноважений Верховної Ради з прав людини Дмитро Лубінець відповів на заяву командира корпусу «Азов» Дениса Прокопенка про те, що під час обміну 15-16 грудня не вдалося повернути жодного «азовця» — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/fe/feeda28d71d692aa936e64349f7f056e74c4fb46d805b664f59bb3f1c1c7654a.jpg",
+      "source": "Суспільне"
     },
     {
       "area": "local",
-      "title": "Жмеринську окружну прокуратуру очолив Володимир Шаргало – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489495/zhmerinsku-okruzhnu-prokuraturu-ocholiv-volodimir-shargalo",
-      "date": "2026-12-16T10:22:00+00:00",
-      "excerpt": "Жмеринську окружну прокуратуру очолив Володимир Шаргало",
-      "image": "https://im2.abo.media/media/64/article/bec0e10c20a14e87ab793bcf3c795d98.webp",
+      "title": "До Жмеринки «на щиті» повертається Максим Афанасьєв: понад півтора року рідні чекали на повернення – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489054/do-zhmerinki-na-schiti-povertayetsya-maksim-afanasyev-ponad-pivtora-roku-ridni-chekali-na-povernennya",
+      "date": "2026-12-12T13:17:00+00:00",
+      "excerpt": "До Жмеринки «на щиті» повертається Максим Афанасьєв",
+      "image": "https://im2.abo.media/media/64/article/0994a4e205074cb39fd7f70b4bc4e352.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -80,29 +233,20 @@
     },
     {
       "area": "ukraine",
-      "title": "Загарбники атакували дроном евакуаційну команду «Янголів Спасіння» на Донеччині",
-      "url": "https://www.ukrinform.ua/rubric-regions/4197096-zagarbniki-atakuvali-dronom-evakuacijnu-komandu-angoliv-spasinna-na-doneccini.html",
-      "date": "2026-12-19T16:37:42+00:00",
-      "excerpt": "Російські загарбники атакували безпілотником автомобіль евакуаційної команди благодійного фонду «Янголи Спасіння» в Донецькій області. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797698186-777.png",
+      "title": "У Запоріжжі через ворожі атаки двоє людей загинули, ще восьмеро - поранені",
+      "url": "https://www.ukrinform.ua/rubric-regions/4197113-u-zaporizzi-cerez-vorozu-ataku-rf-odna-ludina-zaginula-se-cetvero-poraneni.html",
+      "date": "2026-12-19T19:06:00+00:00",
+      "excerpt": "У Вознесенівському районі Запоріжжя внаслідок російської атаки загинула жінка, четверо людей зазнали поранень. У Дніпровському районі ще четверо поранених, одна людина загинула. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797710021-196.png",
       "source": "Укрінформ"
     },
     {
       "area": "local",
-      "title": "Людина, яка зберегла душу Поділля: у Жмеринці відзначили 100-річчя Володимира Вовкодава – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489478/lyudina-yaka-zberegla-dushu-podillya-u-zhmerinci-vidznachili-100-richchya-volodimira-vovkodava",
-      "date": "2026-12-15T20:34:00+00:00",
-      "excerpt": "У Жмеринці відзначили 100-річчя Володимира Вовкодава",
-      "image": "https://im2.abo.media/media/64/article/73d2792ee7d94576a39f053beae46e01.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "local",
-      "title": "«Жмеринський меридіан»: у Жмеринці відбувся обласний Кубок із шахів – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489155/zhmerinskij-meridian-u-zhmerinci-vidbuvsya-oblasnij-kubok-iz-shahiv",
-      "date": "2026-12-14T11:22:00+00:00",
-      "excerpt": "Спортивне свято інтелектуалів відбулося у Жмеринці",
-      "image": "https://im2.abo.media/media/64/article/bc3ec725db0746a49fd9813a1258f8cc.webp",
+      "title": "До Жмеринки «на щиті» повертається сержант Віталій Кравчук: захищав Україну з 2014 року – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489005/do-zhmerinki-na-schiti-povertayetsya-serzhant-vitalij-kravchuk-zahischav-ukrainu-z-2014-roku",
+      "date": "2026-12-11T15:57:00+00:00",
+      "excerpt": "До Жмеринки «на щиті» повертається сержант Віталій Кравчук",
+      "image": "https://im2.abo.media/media/64/article/d10a1b95d3534058a74183301c380005.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -116,20 +260,29 @@
     },
     {
       "area": "ukraine",
-      "title": "У Запоріжжі після атаки РФ горить багатоповерхівка, є поранені",
-      "url": "https://www.ukrinform.ua/rubric-regions/4197095-u-zaporizzi-pisla-ataki-rf-gorit-bagatopoverhivka-e-poraneni.html",
-      "date": "2026-12-19T16:21:00+00:00",
-      "excerpt": "Російські війська вдарили по багатоповерхівці у Вознесенівському районі Запоріжжя, внаслідок чого горять квартири з 5-го по 7-й поверхи та припарковані поруч автівки. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797697380-673.jpg",
-      "source": "Укрінформ"
+      "title": "РФ підтримує тих, хто не підтримує Україну: Атталь про вибори у Франції",
+      "url": "https://suspilne.media/1467699-rf-namagaetsa-pidtrimati-tih-hto-ne-pidtrimue-ukrainu-attal-pro-vibori-u-francii",
+      "date": "2026-12-19T19:02:24+00:00",
+      "excerpt": "РФ намагається на виборах у країнах Європи підтримати тих політиків, які не підтримують Україну, у Франції це Марін Ле Пен, обрання якої президенткою може призвести до припинення Парижем підтримки України — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/ee/ee89cea9b2c9bd975520686fc0143f5bdfc78646a1190322f98183e5186eeb0e.jpg",
+      "source": "Суспільне"
     },
     {
       "area": "local",
-      "title": "У Жмеринці вшанували ліквідаторів аварії на Чорнобильській АЕС – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489178/u-zhmerinci-vshanuvali-likvidatoriv-avarii-na-chornobilskij-aes",
-      "date": "2026-12-14T10:39:00+00:00",
-      "excerpt": "Пам’ять про людську мужність та самопожертву",
-      "image": "https://im2.abo.media/media/64/article/4e2f6a3014cf4d7d8749badb3fbb1976.webp",
+      "title": "Як підтримати друга у важкий момент і не нашкодити: у Жмеринці для молоді провели тренінг – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489246/yak-pidtrimati-druga-u-vazhkij-moment-i-ne-nashkoditi-u-zhmerinci-dlya-molodi-proveli-trening",
+      "date": "2026-12-10T18:37:00+00:00",
+      "excerpt": "У Жмеринці для молоді провели тренінг",
+      "image": "https://im2.abo.media/media/64/article/57007d568252484cbb7ab77ec16be3bf.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "local",
+      "title": "Жмеринські легкоатлети здобули 3 золоті нагороди на турнірі «Подільська зима» – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489212/zhmerinski-legkoatleti-zdobuli-3-zoloti-nagorodi-na-turniri-podilska-zima",
+      "date": "2026-12-10T15:10:00+00:00",
+      "excerpt": "За кожною нагородою - наполеглива праця, тренування та віра у власні сили",
+      "image": "https://im2.abo.media/media/64/article/c42abf4302204e8b955e0f3fe07cd089.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -143,20 +296,20 @@
     },
     {
       "area": "ukraine",
-      "title": "Росіяни атакували багатоповерхівку в Запоріжжі: палають три поверхи, є поранені",
-      "url": "https://www.pravda.com.ua/news/2026/12/19/8068530",
-      "date": "2026-12-19T16:09:00+00:00",
-      "excerpt": "У Запоріжжі після атаки РФ загорілися квартири на трьох поверхах багатоповерхівки та автомобілі. Інформація про постраждалих уточнюється.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/1/980703/b18e053478891059a97eed0a2d3adee4.jpeg?w=1200&q=85&stamp=1797696380",
-      "source": "Українська правда"
+      "title": "ЦРУ попередило європейських партнерів по НАТО про можливе вторгнення Росії до кінця літа",
+      "url": "https://www.ukrinform.ua/rubric-world/4197103-cru-poperedilo-evropejskih-partneriv-po-nato-pro-mozlive-vtorgnenna-rosii-do-kinca-lita.html",
+      "date": "2026-12-19T18:43:00+00:00",
+      "excerpt": "Центральне розвідувальне управління США попередило своїх європейських колег про нові плани РФ - Кремль налаштований розпочати вторгнення в одну з країн Європи, щоб перевірити єдність блоку НАТО. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2025_08/thumb_files/630_360_1754114179-171.jpg",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
-      "title": "До Жмеринки «на щиті» повертається Максим Афанасьєв: понад півтора року рідні чекали на повернення – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489054/do-zhmerinki-na-schiti-povertayetsya-maksim-afanasyev-ponad-pivtora-roku-ridni-chekali-na-povernennya",
-      "date": "2026-12-12T13:17:00+00:00",
-      "excerpt": "До Жмеринки «на щиті» повертається Максим Афанасьєв",
-      "image": "https://im2.abo.media/media/64/article/0994a4e205074cb39fd7f70b4bc4e352.webp",
+      "title": "Доброчесність як основа довіри: у Жмеринській міській раді провели антикорупційний семінар – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/488957/dobrochesnist-yak-osnova-doviri-u-zhmerinskij-miskij-radi-proveli-antikorupcijnij-seminar",
+      "date": "2026-12-10T12:02:00+00:00",
+      "excerpt": "У Жмеринській міській раді провели антикорупційний семінар",
+      "image": "https://im2.abo.media/media/64/article/1e18aaa1e084457c9310d762af40a2aa.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -170,29 +323,20 @@
     },
     {
       "area": "ukraine",
-      "title": "Румунські винищувачі збили дрон над Чорним морем",
-      "url": "https://www.ukrinform.ua/rubric-world/4197094-rumunski-vinisuvaci-zbili-dron-nad-cornim-morem.html",
-      "date": "2026-12-19T16:02:00+00:00",
-      "excerpt": "Сьогодні, 19 грудня, румунські винищувачі F-16 збили безпілотник над Чорним морем. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797696038-399.jpg",
-      "source": "Укрінформ"
+      "title": "Залужний звільняється з посади посла Британії, ЗСУ уразили аеродром в Росії",
+      "url": "https://suspilne.media/1467457-zaluznij-zvilnaetsa-z-posadi-posla-britanii-zsu-urazili-aerodrom-v-rosii-1760-den-vijni",
+      "date": "2026-12-19T18:24:52+00:00",
+      "excerpt": "Залужний звільняється з посади посла у Великій Британії. Через російський обстріл загорілася церква на Хортиці. Сили оборони уразили аероднром в Брянській області — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/ca/cad8e65580e1ec54fdfa6622fa1ea2eb7376dab6ad7b16cf603baf1a8ea68a84.jpg",
+      "source": "Суспільне"
     },
     {
       "area": "local",
-      "title": "До Жмеринки «на щиті» повертається сержант Віталій Кравчук: захищав Україну з 2014 року – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489005/do-zhmerinki-na-schiti-povertayetsya-serzhant-vitalij-kravchuk-zahischav-ukrainu-z-2014-roku",
-      "date": "2026-12-11T15:57:00+00:00",
-      "excerpt": "До Жмеринки «на щиті» повертається сержант Віталій Кравчук",
-      "image": "https://im2.abo.media/media/64/article/d10a1b95d3534058a74183301c380005.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "local",
-      "title": "Як підтримати друга у важкий момент і не нашкодити: у Жмеринці для молоді провели тренінг – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489246/yak-pidtrimati-druga-u-vazhkij-moment-i-ne-nashkoditi-u-zhmerinci-dlya-molodi-proveli-trening",
-      "date": "2026-12-10T18:37:00+00:00",
-      "excerpt": "У Жмеринці для молоді провели тренінг",
-      "image": "https://im2.abo.media/media/64/article/57007d568252484cbb7ab77ec16be3bf.webp",
+      "title": "З другої спроби: депутати у Жмеринці підтримали всі питання позачергової сесії – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/488694/z-drugoi-sprobi-deputati-u-zhmerinci-pidtrimali-vsi-pitannya-pozachergovoi-sesii",
+      "date": "2026-12-09T09:48:00+00:00",
+      "excerpt": "Депутати у Жмеринці підтримали всі питання позачергової сесії",
+      "image": "https://im2.abo.media/media/64/article/d94c4ea7b4d342c6a2ad28a174dde0d2.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -206,75 +350,12 @@
     },
     {
       "area": "ukraine",
-      "title": "У Колумбії хочуть з допомогою України створити антидроновий щит - ЗМІ",
-      "url": "https://www.ukrinform.ua/rubric-world/4197093-u-kolumbii-hocut-z-dopomogou-ukraini-stvoriti-antidronovij-sit-zmi.html",
-      "date": "2026-12-19T15:56:24+00:00",
-      "excerpt": "Колумбія зацікавлена у співпраці з Україною для створення системи захисту від дронів. Зокрема, країна розглядає можливість налагодження виробництва українських антидронових систем на власній території. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_10/thumb_files/630_360_1760974054-876.jpg",
+      "title": "На кордоні з Румунією тимчасово призупинятимуть рух транспорту в одному з пунктів пропуску",
+      "url": "https://www.ukrinform.ua/rubric-society/4196976-na-kordoni-z-rumunieu-timcasovo-prizupinatimut-ruh-transportu-v-odnomu-z-punktiv-propusku.html",
+      "date": "2026-12-19T18:24:00+00:00",
+      "excerpt": "У пункті пропуску «Солотвино - Сігету-Мармацієй» на українсько-румунському кордоні з 21 до 24 грудня, з 08:30 до 16:30, тимчасово призупинятимуть рух транспортних засобів через проведення ремонтних робіт на мосту через річку Тиса. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2025_11/thumb_files/630_360_1762602825-418.jpeg",
       "source": "Укрінформ"
-    },
-    {
-      "area": "local",
-      "title": "Жмеринські легкоатлети здобули 3 золоті нагороди на турнірі «Подільська зима» – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489212/zhmerinski-legkoatleti-zdobuli-3-zoloti-nagorodi-na-turniri-podilska-zima",
-      "date": "2026-12-10T15:10:00+00:00",
-      "excerpt": "За кожною нагородою - наполеглива праця, тренування та віра у власні сили",
-      "image": "https://im2.abo.media/media/64/article/c42abf4302204e8b955e0f3fe07cd089.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "Повернутися до себе і знову писати: історія ветеранки та письменниці",
-      "url": "https://suspilne.media/vinnytsia/1465068-povernutisa-do-sebe-i-znovu-pisati-istoria-veteranki-ta-pismennici-z-vinniccini",
-      "date": "2026-12-19T11:28:00+00:00",
-      "excerpt": "Ветеранка, психологиня та письменниця з Вінниччини Ніна Бажура, яка пише під літературним псевдонімом Ніна Ягоджинська, у грудні 2026 року звільнилася зі служби у Збройних силах України — Суспільне Вінниця",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/62/6218e7050bb23edad1df6ce1db2689a51b32cd4577490ce546e322f329fe6494.jpg",
-      "source": "Суспільне Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Україна та Польща домовилися продовжити пошукові й ексгумаційні роботи",
-      "url": "https://suspilne.media/1467657-ukraina-ta-polsa-domovilisa-prodovziti-posukovi-j-eksgumacijni-roboti-u-2027-2028-rokah",
-      "date": "2026-12-19T15:38:20+00:00",
-      "excerpt": "Україна та Польща узгодили подальші пошукові й ексгумаційні роботи на 2027–2028 роки та обмінялися переліками місць для їх проведення — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/52/52be3b7ded63bb93cabaa0ed7a44ad6bbce4708bfc9ee54db610353b6b05c355.jpg",
-      "source": "Суспільне"
-    },
-    {
-      "area": "local",
-      "title": "Доброчесність як основа довіри: у Жмеринській міській раді провели антикорупційний семінар – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/488957/dobrochesnist-yak-osnova-doviri-u-zhmerinskij-miskij-radi-proveli-antikorupcijnij-seminar",
-      "date": "2026-12-10T12:02:00+00:00",
-      "excerpt": "У Жмеринській міській раді провели антикорупційний семінар",
-      "image": "https://im2.abo.media/media/64/article/1e18aaa1e084457c9310d762af40a2aa.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "На Вінниччині затримали чоловіка, якого підозрюють у зберіганні боєприпасів",
-      "url": "https://suspilne.media/vinnytsia/1467551-na-vinniccini-zatrimali-colovika-akogo-pidozruut-u-zberiganni-boepripasiv-ta-narkotikiv",
-      "date": "2026-12-19T09:31:16+00:00",
-      "excerpt": "На Вінниччині затримали 38-річного жителя Немирівської громади, якого підозрюють у зберіганні боєприпасів та наркотиків. Йому оголосили про підозру — Суспільне Вінниця",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/98/98e233dfe1d42cdfda9ee134525600e871feaa68b9d974cdd0620f3c3219892e.jpg",
-      "source": "Суспільне Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "У Міносвіти розповіли, у яких регіонах найбільше бракує вчителів",
-      "url": "https://www.ukrinform.ua/rubric-society/4197091-u-minosviti-rozpovili-u-akih-regionah-najbilse-brakue-vciteliv.html",
-      "date": "2026-12-19T15:32:00+00:00",
-      "excerpt": "У закладах загальної середньої освіти, які продовжують працювати, станом на 1 листопада 2026 року налічувалося 4973 вакантні ставки педагогічних працівників. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797605936-977.jpg",
-      "source": "Укрінформ"
-    },
-    {
-      "area": "local",
-      "title": "З другої спроби: депутати у Жмеринці підтримали всі питання позачергової сесії – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/488694/z-drugoi-sprobi-deputati-u-zhmerinci-pidtrimali-vsi-pitannya-pozachergovoi-sesii",
-      "date": "2026-12-09T09:48:00+00:00",
-      "excerpt": "Депутати у Жмеринці підтримали всі питання позачергової сесії",
-      "image": "https://im2.abo.media/media/64/article/d94c4ea7b4d342c6a2ad28a174dde0d2.webp",
-      "source": "Жмеринка.City"
     },
     {
       "area": "local",
@@ -283,87 +364,6 @@
       "date": "2026-12-08T13:14:00+00:00",
       "excerpt": "Жмеринчанин Вадим Демчуков – майстер спорту України з кікбоксингу",
       "image": "https://im2.abo.media/media/64/article/3aa23df9cfb44d2dacd6f159c1716b15.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "На Келецькій у Вінниці зіткнулися Audi та мікроавтобус Volkswagen. Водії оформили європротокол - 20 хвилин",
-      "url": "https://vn.20minut.ua/DTP/na-keletskiy-u-vinnitsi-zitknulisya-audi-ta-mikroavtobus-volkswagen-vo-12015715.html",
-      "date": "2026-12-19T09:17:00+00:00",
-      "excerpt": "Ранкова аварія на одній із жвавих вулиць Вінниці потрапила на міські камери спостереження. Внаслідок зіткнення легковик Audi та мікроавтобус Volkswagen отримали механічні пошкодження. Водії вирішили…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205285-na-keletskiy-u-vinnitsi-zitknulisya-audi-ta-mikroavtobus-volkswagen-vodiyi-oformili-evroprotokol.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "У Сенаті США хочуть розслідувати рішення Трампа почати війну з Іраном",
-      "url": "https://suspilne.media/1467643-u-senati-ssa-hocut-rozsliduvati-risenna-trampa-pocati-vijnu-z-iranom",
-      "date": "2026-12-19T15:28:46+00:00",
-      "excerpt": "Майбутній голова комітету з міжнародних відносин Сенату США Кріс Кунс планує провести розслідування того, як президент Дональд Трамп втягнув країну у війну з Іраном — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/97/97ea1306c603573a6c1cf703c2936c6532b7ad19eb344f042d55b3622650f798.jpg",
-      "source": "Суспільне"
-    },
-    {
-      "area": "local",
-      "title": "17 грудня відбудеться 84 сесія міської ради: путати розглянуть проєкт бюджету на 2027 рік – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/488971/17-grudnya-vidbudetsya-84-sesiya-miskoi-radi-putati-rozglyanut-proyekt-byudzhetu-na-2027-rik",
-      "date": "2026-12-08T12:51:00+00:00",
-      "excerpt": "17 грудня відбудеться 84 сесія міської ради",
-      "image": "https://im2.abo.media/media/64/article/d21c84e2a2b24100b672d0b5f81f47ef.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "У Крижополі ліквідовують наслідки російської атаки",
-      "url": "https://suspilne.media/vinnytsia/1467518-u-krizopoli-likvidovuut-naslidki-rosijskoi-ataki",
-      "date": "2026-12-19T09:04:30+00:00",
-      "excerpt": "У Крижополі, що на Вінниччині, ліквідовують наслідки російської атаки, яка сталася учора, 18 грудня. Суспільне поспілкувалось із очевидцями та місцевими жителями, будівлі яких постраждали від вибухової хвилі — Суспільне Вінниця",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/80/80fdbc71a3dd125a1e62cb41a3a909eeb764dcf17ed8642c2c30bc342c2f2ecc.jpg",
-      "source": "Суспільне Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "У Сенаті США анонсували розслідування щодо рішення Трампа почати війну з Іраном",
-      "url": "https://www.pravda.com.ua/news/2026/12/19/8068527",
-      "date": "2026-12-19T15:25:00+00:00",
-      "excerpt": "Крис Кунс анонсував розслідування рішень Дональда Трампа про втягнення США у війну з Іраном. Демократи готуються до нових слухань.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/8/b/980672/8b3804432ab69452c709620e3666928f.jpeg?w=1200&q=85&stamp=1797693868",
-      "source": "Українська правда"
-    },
-    {
-      "area": "local",
-      "title": "Депутати не з’явилися на позачергову сесію у Жмеринці: які питання мали розглянути – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/488540/deputati-ne-zyavilisya-na-pozachergovu-sesiyu-u-zhmerinci-yaki-pitannya-mali-rozglyanuti",
-      "date": "2026-12-08T11:06:00+00:00",
-      "excerpt": "Депутати не з’явилися на позачергову сесію у Жмеринці: які питання мали розглянути",
-      "image": "https://im2.abo.media/media/64/article/b48cbe0614e5446aac2332d932c8731b.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "Двоє вінничан загинули на Покровському напрямку: сьогодні місто прощається із Сергієм Ткачуком та Анатолієм Костюком - 20 хвилин",
-      "url": "https://vn.20minut.ua/lyudi/dvoe-vinnichan-zaginuli-na-pokrovskomu-napryamku-sogodni-misto-proscha-12015780.html",
-      "date": "2026-12-19T08:06:00+00:00",
-      "excerpt": "Обидва стали на захист України та загинули восени 2024 року на Донеччині. Сергію Ткачуку було 33 роки, він залишив дружину та двох маленьких доньок. Анатолію Костюку — 45, вдома на нього чекали…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/06/4205735-dvoe-vinnichan-zaginuli-na-pokrovskomu-napryamku-sogodni-misto-proschaetsya-iz-sergiem-tkachukom-ta-anatoliem-kostyukom.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "США планують депортувати з країни тисячі сомалійських біженців",
-      "url": "https://www.ukrinform.ua/rubric-world/4197086-ssa-planuut-deportuvati-z-kraini-tisaci-somalijskih-bizenciv.html",
-      "date": "2026-12-19T15:08:09+00:00",
-      "excerpt": "Державний секретар США Марко Рубіо видав розпорядження, що дозволить депортувати тисячі сомалійських біженців з країни. У Державному департаменті заявили, що ці люди «створюють серйозні негативні наслідки для зовнішньої політики». — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_02/thumb_files/630_360_1739968770-642.jpg",
-      "source": "Укрінформ"
-    },
-    {
-      "area": "local",
-      "title": "Яким буде бюджет-2027 для Жмеринської громади: обговорення і рішення на виконкомі – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/488530/yakim-bude-byudzhet-2027-dlya-zhmerinskoi-gromadi-obgovorennya-i-rishennya-na-vikonkomi",
-      "date": "2026-12-08T10:07:00+00:00",
-      "excerpt": "Яким буде бюджет-2027 для Жмеринської громади",
-      "image": "https://im2.abo.media/media/64/article/4a83fd42aad74fd89cb0fd0aeceb3b3b.webp",
       "source": "Жмеринка.City"
     }
   ]
