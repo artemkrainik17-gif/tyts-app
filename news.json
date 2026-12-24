@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:20:27.696461+00:00",
+  "updated_at": "2026-12-24T02:33:27.631166+00:00",
   "distribution_target": {
     "local": 40,
     "region": 30,
@@ -28,7 +28,7 @@
       "area": "ukraine",
       "title": "Офіційні документи",
       "url": "https://www.ukrinform.ua/block-docs",
-      "date": "2026-12-23T21:19:20+00:00",
+      "date": "2026-12-24T02:32:10+00:00",
       "excerpt": "",
       "image": "https://www.ukrinform.ua/img/img_none.jpg",
       "source": "Укрінформ"
@@ -53,12 +53,12 @@
     },
     {
       "area": "ukraine",
-      "title": "Зі Словенії до Лапландії відправили Санті незвичайного листа",
-      "url": "https://suspilne.media/1469398-ponad-300-metriv-rizdvanih-pobazan-zi-slovenii-do-laplandii-vidpravili-nezvicajnogo-lista",
-      "date": "2026-12-23T21:14:50+00:00",
-      "excerpt": "Діти та дорослі у Словенії протягом місяця записували різдвяні побажання. Лист завдовжки 314 метрів відправили до фінської Лапландії — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/03/038c998429f48a58c59a3dd6d6bff1296663fd54c7bbe478d5ee4ab51fe26d5d.jpg",
-      "source": "Суспільне"
+      "title": "Литва зобов'язала громадян РФ та Білорусі письмово засудити війну в Україні",
+      "url": "https://www.ukrinform.ua/rubric-world/4198331-litva-zobovazala-gromadan-rf-ta-bilorusi-pismovo-zasuditi-vijnu-v-ukraini.html",
+      "date": "2026-12-24T02:10:00+00:00",
+      "excerpt": "Громадянам Росії та Білорусі, які мають намір проводити в Литві заходи в галузі науки, освіти, культури чи спорту, доведеться підписувати декларацію про те, що вони засуджують війну Росії в Україні. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2025_07/thumb_files/630_360_1752745153-353.jpg",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -80,12 +80,12 @@
     },
     {
       "area": "ukraine",
-      "title": "На фронті - 123 зіткнення, ЗСУ відбили 16 ворожих атак на Покровському напрямку",
-      "url": "https://www.ukrinform.ua/rubric-ato/4198398-na-fronti-123-zitknenna-zsu-vidbili-16-vorozih-atak-na-pokrovskomu-napramku.html",
-      "date": "2026-12-23T20:54:00+00:00",
-      "excerpt": "На фронті впродовж 23 грудня сталося 123 боєзіткнення Сил оборони України з російськими загарбниками, найгарячішим залишається Покровський напрямок. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_02/thumb_files/630_360_1740749175-235.png",
-      "source": "Укрінформ"
+      "title": "Трамп назвав різдвяне перемир’я між Україною та РФ кроком до миру",
+      "url": "https://www.pravda.com.ua/news/2026/12/24/8069216",
+      "date": "2026-12-24T01:49:00+00:00",
+      "excerpt": "Президент США Дональд Трамп відзначив значення різдвяного перемир'я й найбільший обмін полоненими за час війни між Україною і Росією.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/3/983456/238acd4aae9170a9d2afc2d3bae87d88.jpeg?w=1200&q=85&stamp=1798076951",
+      "source": "Українська правда"
     },
     {
       "area": "local",
@@ -116,12 +116,12 @@
     },
     {
       "area": "ukraine",
-      "title": "Генштаб: Сили оборони України забезпечать дотримання тиші на різдвяно-новорічні свята",
-      "url": "https://www.pravda.com.ua/news/2026/12/23/8069207",
-      "date": "2026-12-23T20:48:00+00:00",
-      "excerpt": "Генеральний штаб ЗСУ повідомив, що Сили оборони забезпечать дотримання тиші на різдвяно-новорічні свята.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/e/983425/feea946dfc4902b9b7a098c85a77c29b.jpeg?w=1200&q=85&stamp=1798058953",
-      "source": "Українська правда"
+      "title": "Депутат з Миколаївщини «забув» задекларувати майно на ₴13 мільйонів - прокуратура",
+      "url": "https://www.ukrinform.ua/rubric-regions/4198416-deputat-z-mikolaivsini-zabuv-zadeklaruvati-majno-na-13-miljoniv-prokuratura.html",
+      "date": "2026-12-24T01:44:00+00:00",
+      "excerpt": "У Миколаївській області повідомили про підозру депутату районної ради, який, за даними правоохоронців, не задекларував майно більш як на 13 млн грн. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2018_07/thumb_files/630_360_1530690820-2333-vebstorinka-edinogo-derzavnogo-reestru-deklaracij-osib-upovnovazenih-na-vikonanna-funkcij-derzavi-abo-miscevogo-samovraduvanna-n.jpg",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -143,11 +143,11 @@
     },
     {
       "area": "ukraine",
-      "title": "На Харківщині підрядники зірвали будівництво підземної школи - керівник ОВА",
-      "url": "https://www.ukrinform.ua/rubric-regions/4198395-na-harkivsini-pidradniki-zirvali-budivnictvo-pidzemnoi-skoli-kerivnik-ova.html",
-      "date": "2026-12-23T20:33:00+00:00",
-      "excerpt": "На Харківщині розривають контракти з підрядником, який за повного фінансування не зміг збудувати підземну школу в Берестині, та ще з одним, котрий не звів захисних споруд на об’єктах енергетики, включених до “Плану стійкості”. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1794326932-825.jpg",
+      "title": "Польща передасть Україні МіГи на початку наступного року - посол",
+      "url": "https://www.ukrinform.ua/rubric-ato/4198415-polsa-peredast-ukraini-migi-na-pocatku-nastupnogo-roku-posol.html",
+      "date": "2026-12-24T01:18:00+00:00",
+      "excerpt": "Процес передачі Україні двох польських МіГ-29 перебуває у стані реалізації, ймовірно, наша країна отримає їх на початку наступного року. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_01/thumb_files/630_360_1768829104-488.jpg",
       "source": "Укрінформ"
     },
     {
@@ -170,11 +170,11 @@
     },
     {
       "area": "ukraine",
-      "title": "Зеленський просив Трампа запобігти російській атаці напередодні Різдва",
-      "url": "https://suspilne.media/1469395-zelenskij-prosiv-trampa-zapobigti-rosijskij-ataci-naperedodni-rizdva",
-      "date": "2026-12-23T20:32:12+00:00",
-      "excerpt": "Зеленський просив Трампа запобігти російській атаці напередодні різдвяного перемир'я. Президент США підтвердив, що звертався до російської сторони — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/0d/0d41eba6a58eeced96ba19502ae211a2d272647f1a1bbaeb88c73387fd40c44c.jpg",
+      "title": "ООН призначила Кетрін Поллард тимчасовою керівницею організації",
+      "url": "https://suspilne.media/1469405-oon-priznacila-ketrin-pollard-timcasovou-kerivniceu-organizacii",
+      "date": "2026-12-24T01:10:57+00:00",
+      "excerpt": "Генеральна Асамблея ООН підтримала рекомендацію Ради Безпеки і призначила Кетрін Поллард т.в.о генерального секретаря організації до кінця лютого — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/27/2744908d72ca06ebe2d4d9f12e651204f50e28dfa2c293733918e04e390396cb.jpg",
       "source": "Суспільне"
     },
     {
@@ -206,12 +206,12 @@
     },
     {
       "area": "ukraine",
-      "title": "У Молдові знайшли уламки безпілотника",
-      "url": "https://www.pravda.com.ua/news/2026/12/23/8069206",
-      "date": "2026-12-23T20:20:00+00:00",
-      "excerpt": "У Молдові 23 грудня на полі в Сорокському районі виявили уламки безпілотника.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/e/3/983424/e3c096807eb7b1e6043e68d46156fae7.jpeg?w=1200&q=85&stamp=1798057281",
-      "source": "Українська правда"
+      "title": "Україна та Угорщина обговорили можливість спільно реставрувати Королевське Євангеліє 1401 року",
+      "url": "https://www.ukrinform.ua/rubric-culture/4198288-ukraina-ta-ugorsina-obgovorili-mozlivist-spilno-restavruvati-korolevske-evangelie-1401-roku.html",
+      "date": "2026-12-24T00:56:00+00:00",
+      "excerpt": "На Закарпатті обговорили перспективи об’єднання зусиль України та Угорщини для реставрації Королевського Євангелія 1401 року — найдавнішої збереженої датованої кириличної рукописної книги Закарпаття. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798036825-895.jpg",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -233,11 +233,11 @@
     },
     {
       "area": "ukraine",
-      "title": "У Києві через атаки РФ протягом доби загинули шестеро людей, 30 постраждали - Кличко",
-      "url": "https://www.ukrinform.ua/rubric-regions/4198394-u-kievi-cerez-ataki-rf-vid-pocatku-dobi-zaginuli-sestero-ludej-30-postrazdali-klicko.html",
-      "date": "2026-12-23T20:12:00+00:00",
-      "excerpt": "Упродовж середи, 23 грудня, внаслідок російських атак у столиці загинули шестеро осіб, ще 30 постраждали, зокрема - двоє дітей. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798056679-335.jpeg",
+      "title": "З полону повернувся воїн, якого росіяни понад чотири роки тримали в СІЗО в повній ізоляції",
+      "url": "https://www.ukrinform.ua/rubric-society/4198414-z-polonu-povernuvsa-voin-akogo-rosiani-ponad-cotiri-roki-trimali-v-sizo-v-povnij-izolacii.html",
+      "date": "2026-12-24T00:36:00+00:00",
+      "excerpt": "З російського полону повернувся «холодноярівець» Сергій Осетров, якого понад чотири роки незаконно утримували в СІЗО Сімферополя у повній ізоляції, без жодного зв’язку із зовнішнім світом. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798072632-870.jpg",
       "source": "Укрінформ"
     },
     {
@@ -260,11 +260,11 @@
     },
     {
       "area": "ukraine",
-      "title": "Останній цьогоріч супермісяць зійде перед Різдвом",
-      "url": "https://www.ukrinform.ua/rubric-world/4197306-ostannij-cogoric-supermisac-zijde-pered-rizdvom.html",
-      "date": "2026-12-23T20:00:00+00:00",
-      "excerpt": "У ніч проти четверга, 24 грудня, зійде останній у цьому році супермісяць. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2019_02/thumb_files/630_360_1550650438-314.jpg",
+      "title": "Волонтери з Нідерландів передали генератори ветеранам Тернопільщини",
+      "url": "https://www.ukrinform.ua/rubric-regions/4198413-volonteri-z-niderlandiv-peredali-generatori-veteranam-ternopilsini.html",
+      "date": "2026-12-24T00:14:00+00:00",
+      "excerpt": "Ветерани, які живуть у різних громадах Тернопільської області, отримали від волонтерів з Нідерландів партію генераторів. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798071598-125.jpg",
       "source": "Укрінформ"
     },
     {
@@ -296,12 +296,12 @@
     },
     {
       "area": "ukraine",
-      "title": "Польські винищувачі перехопили російський літак-розвідник у міжнародних водах",
-      "url": "https://suspilne.media/1469388-vinisuvaci-polsi-perehopili-rosijskij-litak-rozvidnik-su-24mr-u-miznarodnih-vodah",
-      "date": "2026-12-23T19:55:39+00:00",
-      "excerpt": "Косіняк-Камиш наголосив, що порушення повітряного простору країни не відбулося. Він додав, що цей тип літаків призначений для виконання спеціальних завдань тактичної розвідки — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/9a/9af62d9b3b21e0819e37b81e77dee3f0b78251740308fbc37a7ffe78dc956738.jpg",
-      "source": "Суспільне"
+      "title": "Росіяни майже добу атакували Київ: 10 загиблих, понад 40 постраждалих",
+      "url": "https://www.pravda.com.ua/news/2026/12/24/8069214",
+      "date": "2026-12-23T23:59:00+00:00",
+      "excerpt": "Унаслідок добової комбінованої атаки Росії на Київ загинули 10 осіб, ще понад 40 отримали поранення. Пошкоджено інфраструктуру, тривають рятувальні роботи.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/4/983454/b45d1fa407ba7a292cc6a1a59f9d49a0.jpeg?w=1200&q=85&stamp=1798070500",
+      "source": "Українська правда"
     },
     {
       "area": "local",
@@ -323,11 +323,11 @@
     },
     {
       "area": "ukraine",
-      "title": "У SpaceX пояснили обмеження роботи Starlink в Україні",
-      "url": "https://www.ukrinform.ua/rubric-world/4198390-u-spacex-poasnili-obmezenna-roboti-starlink-v-ukraini.html",
-      "date": "2026-12-23T19:55:00+00:00",
-      "excerpt": "Компанія SpaceX заявила, що швидкість Starlink в Україні змінили після того, як було виявлено використання терміналів для керування безпілотниками. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_02/thumb_files/630_360_1770287212-500.jpg",
+      "title": "Віцеспікер Сенату Чехії: Членство України в ЄС є гарантією її безпеки",
+      "url": "https://www.ukrinform.ua/rubric-polytics/4198412-vicespiker-senatu-cehii-clenstvo-ukraini-v-es-e-garantieu-ii-bezpeki.html",
+      "date": "2026-12-23T23:53:00+00:00",
+      "excerpt": "Членство України в Євросоюзі є гарантією її демократичного майбутнього, а також безпековою гарантією, яку Європа вже починає надавати. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798023928-596.jpeg",
       "source": "Укрінформ"
     },
     {
@@ -350,11 +350,11 @@
     },
     {
       "area": "ukraine",
-      "title": "Арахамія користується літаком Абрамовича та літав на ньому разом із Умєровим – розслідування УП",
-      "url": "https://www.pravda.com.ua/news/2026/12/23/8069204",
-      "date": "2026-12-23T19:50:00+00:00",
-      "excerpt": "\"Українська правда\" знайшла в аеропорту Ніцци літак Т7-888, який може належати бізнесмену Ігорю Абрамовичу та на якому літав глава фракції \"Слуга народу\" у Верховній Раді Давид Арахамія та Рустем Умєров, коли той обіймав посаду секретаря РНБО.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/6/983426/d6e9f475f16b767eb9b35a93ad0ae407.jpeg?w=1200&q=85&stamp=1798060451",
+      "title": "Ракети РФ під час масованої атаки пролітали над Білоруссю: Сибіга закликав посилити тиск на Мінськ",
+      "url": "https://www.pravda.com.ua/news/2026/12/24/8069213",
+      "date": "2026-12-23T23:31:00+00:00",
+      "excerpt": "Під час масованої атаки 23 грудня частина російських ракет пролетіла над Білоруссю, повідомив міністр закордонних справ України Сибіга.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/5/c/983441/5ce52ff5633a4cf6c8ec8b7e265fb55d.jpeg?w=1200&q=85&stamp=1798068712",
       "source": "Українська правда"
     },
     {
