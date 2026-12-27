@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:43:49.700792+00:00",
+  "updated_at": "2026-12-27T23:48:31.021557+00:00",
   "distribution_target": {
     "local": 40,
     "region": 30,
@@ -28,7 +28,7 @@
       "area": "ukraine",
       "title": "Офіційні документи",
       "url": "https://www.ukrinform.ua/block-docs",
-      "date": "2026-12-27T19:42:35+00:00",
+      "date": "2026-12-27T23:47:15+00:00",
       "excerpt": "",
       "image": "https://www.ukrinform.ua/img/img_none.jpg",
       "source": "Укрінформ"
@@ -39,7 +39,7 @@
       "url": "https://zhmerynka-rda.gov.ua/2026/12/25/%D1%83-%D0%B4%D0%B5%D0%BD%D1%8C-%D0%BF%D1%80%D0%B0%D1%86%D1%96%D0%B2%D0%BD%D0%B8%D0%BA%D1%96%D0%B2-%D0%B0%D1%80%D1%85%D1%96%D0%B2%D0%BD%D0%B8%D1%85-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2-%D0%B4",
       "date": "2026-12-25T11:23:54+00:00",
       "excerpt": "Архівний відділ Жмеринської районної військової адміністрації загалом забезпечує збереження 93 546 архівних справ у трьох відділеннях – у Жмеринському, Барському та Шаргородському. Щодня до архівного відділу звертаються громадяни, яким необхідно підтвердити факти своєї трудової діяльності, роботи у колгоспах чи підприє",
-      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2026/07/01-9-273x300.jpg",
+      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2026/08/01-3-169x300.jpg",
       "source": "Жмеринська РВА"
     },
     {
@@ -53,12 +53,12 @@
     },
     {
       "area": "ukraine",
-      "title": "У Києві кількість постраждалих через атаку дронів зросла до восьми, одна людина загинула",
-      "url": "https://www.ukrinform.ua/rubric-regions/4199427-u-kievi-kilkist-postrazdalih-cerez-ataku-droniv-zrosla-do-vosmi-odna-ludina-zaginula.html",
-      "date": "2026-12-27T19:32:08+00:00",
-      "excerpt": "У Києві кількість постраждалих унаслідок російської атаки в неділю, 27 грудня, зросла до восьми. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798388228-998.jpg",
-      "source": "Укрінформ"
+      "title": "Трамп заявив, що не підпише законопроєкт про експорт чипів",
+      "url": "https://suspilne.media/1470614-fermeri-j-usi-insi-budut-zmuseni-zaplatiti-visoku-cinu-tramp-zaaviv-so-ne-pidpise-zakonoproekt-pro-eksport-cipiv",
+      "date": "2026-12-27T23:43:57+00:00",
+      "excerpt": "За даними AP, документ усе одно стане законом 1 січня. Трамп стверджує, що фермери США втратять рекордне китайське замовлення. Пекін уже пообіцяв контрзаходи — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/b4/b4a87f1b3336f601273a8d5f12820dc471cd8196d3d42cdadcdb8f7558f66f70.jpg",
+      "source": "Суспільне"
     },
     {
       "area": "local",
@@ -80,12 +80,12 @@
     },
     {
       "area": "ukraine",
-      "title": "Клименко ще не вирішив, чи братиме участь у конкурсі на посаду керівника САП",
-      "url": "https://suspilne.media/1470587-vse-potribno-zvaziti-klimenko-se-ne-virisiv-ci-bratime-ucast-u-konkursi-na-posadu-kerivnika-sap",
-      "date": "2026-12-27T19:23:37+00:00",
-      "excerpt": "Клименко поки не вирішив, чи братиме участь у повторному конкурсі на посаду керівника САП. Його повноваження на посаді завершуються у липня 2027 року. Він також наголосив на важливості вчасного завершення конкурсу — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/ed/ed9037fc15637b71433497437a1fdf1af05dd932ec1d752e5f64d509f6ab0075.jpg",
-      "source": "Суспільне"
+      "title": "Естонія реформуватиме систему призову з урахуванням досвіду України",
+      "url": "https://www.ukrinform.ua/rubric-world/4199380-estonia-reformuvatime-sistemu-prizovu-z-urahuvannam-dosvidu-ukraini.html",
+      "date": "2026-12-27T23:11:00+00:00",
+      "excerpt": "У Збройних силах Естонії запровадять 12-місячну модель призову, в рамках якої буде реалізовано оновлену програму підготовки, що враховує досвід України та особливості сучасної війни. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_09/thumb_files/630_360_1790350470-641.jpg",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -116,11 +116,11 @@
     },
     {
       "area": "ukraine",
-      "title": "У Ковелі на Волині внаслідок атаки російського БпЛА загинула людина",
-      "url": "https://suspilne.media/lutsk/1470593-u-koveli-na-volini-vnaslidok-ataki-rosijskogo-bpla-zaginula-ludina",
-      "date": "2026-12-27T19:14:10+00:00",
-      "excerpt": "Увечері 27 грудня у Ковельській громаді на Волині внаслідок падіння російського безпілотника загинула людина, ще одна отримала травми — Суспільне Луцьк",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/cb/cb67e1ac04b7a8fc96281ca37d1c332db33abe2640503f6717b84ded877e0fd3.jpg",
+      "title": "Україна веде таємні операції проти Росії в Африці та на Близькому Сході — NYT",
+      "url": "https://suspilne.media/1470609-ukraina-provodit-taemni-operacii-proti-rosii-v-africi-ta-na-blizkomu-shodi-nyt",
+      "date": "2026-12-27T22:59:41+00:00",
+      "excerpt": "За даними газети, українські підрозділи діяли разом із повстанцями, які повалили Асада, а в Африці завдавали ударів по Вагнеру. Першими місіями нібито керував Буданов — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/d9/d97edc9e96adf50e59e14c1420aeeb2e7368e5b5792eefd6022ffa8556673a6f.jpg",
       "source": "Суспільне"
     },
     {
@@ -143,11 +143,11 @@
     },
     {
       "area": "ukraine",
-      "title": "У Києві загасили пожежу у Деснянському районі після влучання БПЛА, троє постраждалих",
-      "url": "https://www.ukrinform.ua/rubric-regions/4199420-u-kievi-zagasili-pozezu-u-desnanskomu-rajoni-pisla-vlucanna-bpla-troe-postrazdalih.html",
-      "date": "2026-12-27T19:12:00+00:00",
-      "excerpt": "У Деснянському районі Києва рятувальники загасили пожежу в багатоповерхівці, яка сталася внаслідок атаки російського безпілотника ввечері 27 грудня. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798397330-487.jpg",
+      "title": "Таємна доповідь Пентагону виявила неготовність ВПС США до війни з Іраном – NYT",
+      "url": "https://www.ukrinform.ua/rubric-world/4199438-taemna-dopovid-pentagonu-viavila-negotovnist-vps-ssa-do-vijni-z-iranom-nyt.html",
+      "date": "2026-12-27T22:38:00+00:00",
+      "excerpt": "Секретне дослідження, проведене на замовлення Військово-повітряних сил США, виявило серйозні прорахунки в плануванні, визначенні цілей і забезпеченні зв’язку на початковому етапі війни з Іраном. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2025_02/thumb_files/630_360_1740052666-812.jpg",
       "source": "Укрінформ"
     },
     {
@@ -170,12 +170,12 @@
     },
     {
       "area": "ukraine",
-      "title": "У Ковелі на Волині через атаку БпЛА загинула людина, ще одна постраждала",
-      "url": "https://www.pravda.com.ua/news/2026/12/27/8069650",
-      "date": "2026-12-27T19:07:00+00:00",
-      "excerpt": "У Ковельській громаді Волині внаслідок атаки російського безпілотника одна людина загинула, ще одна отримала поранення. Інформацію підтвердив голова ОВА.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/8/7/985491/877dbe9fb78c58655d89dc049b7b38d3.jpeg?w=1200&q=85&stamp=1798399113",
-      "source": "Українська правда"
+      "title": "У Польщі впала Герань-5, РФ атакувала Кременчук та Київ — 1769 день війни",
+      "url": "https://suspilne.media/1470610-ukraina-vperse-vrazila-cil-u-rf-lise-vlasnimi-balisticnimi-raketami-u-polsi-vpav-dron-geran-5-1769-den-vijni",
+      "date": "2026-12-27T22:36:13+00:00",
+      "excerpt": "Україна вперше вразила завод у РФ лише власними балістичними ракетами, у Польщі з'ясували, що на території країни 26 грудня впав дрон Герань-5. Зеленський попереджає про підготовку Росії до нового масованого обстрілу — Суспільне Новини",
+      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/4f/4f5e518d6d2c4d61088b9d803bb130ac0b5d8cb2853d280bc2c352edbc14fa78.jpg",
+      "source": "Суспільне"
     },
     {
       "area": "local",
@@ -206,11 +206,11 @@
     },
     {
       "area": "ukraine",
-      "title": "У Нігерії 20 людей загинули внаслідок тисняви на різдвяному заході",
-      "url": "https://www.ukrinform.ua/rubric-world/4199386-u-nigerii-20-ludej-zaginuli-vnaslidok-tisnavi-na-rizdvanomu-zahodi.html",
-      "date": "2026-12-27T19:00:00+00:00",
-      "excerpt": "На півночі Нігерії під час різдвяного заходу виникла тиснява, внаслідок чого загинули щонайменше 20 людей, ще кілька осіб постраждали. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_11/thumb_files/630_360_1762108652-838.jpg",
+      "title": "У понеділок в Україні невеликий дощ і мокрий сніг, вдень до 6° тепла",
+      "url": "https://www.ukrinform.ua/rubric-regions/4199348-u-ponedilok-v-ukraini-nevelikij-dos-i-mokrij-snig-vden-do-6-tepla.html",
+      "date": "2026-12-27T22:21:00+00:00",
+      "excerpt": "У понеділок, 28 грудня, в Україні прогнозується невеликий дощ і мокрий сніг, лише вночі на південному сході буде без опадів. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2024_12/thumb_files/630_360_1733768579-157.jpg",
       "source": "Укрінформ"
     },
     {
@@ -233,12 +233,12 @@
     },
     {
       "area": "ukraine",
-      "title": "Сили ППО знешкодили 127 безпілотників, якими росіяни протягом дня атакували Україну",
-      "url": "https://www.ukrinform.ua/rubric-ato/4199419-sili-ppo-zneskodili-127-bezpilotnikiv-akimi-rosiani-protagom-dna-atakuvali-ukrainu.html",
-      "date": "2026-12-27T18:50:00+00:00",
-      "excerpt": "Сили протиповітряної оборони знешкодили 127 безпілотників, якими російські загарбники атакували Україну з ранку 27 грудня. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_07/thumb_files/630_360_1783077450-826.jpg",
-      "source": "Укрінформ"
+      "title": "Після ракетного удару в російському Смоленську горить авіазавод – пабліки",
+      "url": "https://www.pravda.com.ua/news/2026/12/28/8069660",
+      "date": "2026-12-27T22:18:00+00:00",
+      "excerpt": "За даними пабліків, у російському Смоленську під ракетним ударом опинився авіазавод.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/b/985538/db3263f6d887e1563723e5b5f9d69136.jpeg?w=1200&q=85&stamp=1798412036",
+      "source": "Українська правда"
     },
     {
       "area": "local",
@@ -260,12 +260,12 @@
     },
     {
       "area": "ukraine",
-      "title": "Херсон повністю знеструмлено через атаку на об'єкт інфраструктури",
-      "url": "https://www.pravda.com.ua/news/2026/12/27/8069649",
-      "date": "2026-12-27T18:45:00+00:00",
-      "excerpt": "Внаслідок обстрілу росіян об'єкта критичної інфраструктури без світла залишились Херсон і частина району. Відновлення можливе завтра вдень.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/0/985452/d00fac793c0fa70e06f4c4ebb553237c.jpeg?w=1200&q=85&stamp=1798397209",
-      "source": "Українська правда"
+      "title": "На виборах президента Сербії перемагає кандидат від «Студентського списку» - екзитпол",
+      "url": "https://www.ukrinform.ua/rubric-world/4199437-na-viborah-prezidenta-serbii-peremagae-kandidat-vid-studentskogo-spisku-ekzitpol.html",
+      "date": "2026-12-27T22:02:00+00:00",
+      "excerpt": "На президентських виборах у Сербії кандидат від руху «Студентський список» Радомир Саїчич набирає 83,7% голосів, свідчать дані екзитполу. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798408790-830.png",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -296,12 +296,12 @@
     },
     {
       "area": "ukraine",
-      "title": "У Херсонській громаді пошкоджений об’єкт критичної інфраструктури",
-      "url": "https://www.ukrinform.ua/rubric-regions/4199418-u-hersonskij-gromadi-poskodzenij-obekt-kriticnoi-infrastrukturi.html",
-      "date": "2026-12-27T18:39:30+00:00",
-      "excerpt": "У Херсонській громаді зафіксовано влучання в об’єкт критичної інфраструктури, тривають відновлювальні роботи. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_10/thumb_files/630_360_1761480128-769.jpg",
-      "source": "Укрінформ"
+      "title": "Трамп заявив, що США мають шанс \"звільнити Кубу\"",
+      "url": "https://www.pravda.com.ua/news/2026/12/27/8069659",
+      "date": "2026-12-27T21:55:00+00:00",
+      "excerpt": "Дональд Трамп заявив, що США мають шанс «звільнити Кубу». Він згадав про виробництво ракет і дронів на острові, але деталей про плани не навів.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/8/985524/280f479d8492aaeb7e58cede2254ccd9.jpeg?w=1200&q=85&stamp=1798408518",
+      "source": "Українська правда"
     },
     {
       "area": "local",
@@ -323,12 +323,12 @@
     },
     {
       "area": "ukraine",
-      "title": "Керівник САП заявив, що після втечі Кравченка комунікація з ОГП значно покращилася",
-      "url": "https://www.pravda.com.ua/news/2026/12/27/8069648",
-      "date": "2026-12-27T18:39:00+00:00",
-      "excerpt": "Олександр Клименко повідомив про ефективнішу взаємодію САП з Офісом генпрокурора та зменшення кількості кол-центрів в Україні.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/7/985451/f76a3e307f6a4bb35f9e81ee02b3fe65.jpeg?w=1200&q=85&stamp=1798396828",
-      "source": "Українська правда"
+      "title": "Хакери з Росії за рік підмінили GPS-дані більш як на 2,3 тисячі британських авіарейсах - The Telegraph",
+      "url": "https://www.ukrinform.ua/rubric-world/4199252-hakeri-z-rosii-za-rikpidminili-gpsdani-bils-ak-na-23-tisaci-britanskih-aviarejsah-the-telegraph.html",
+      "date": "2026-12-27T21:43:00+00:00",
+      "excerpt": "На британських комерційних авіарейсах за рік зафіксували понад 2,3 тис. випадків підміни GPS-сигналів (спуфінгу) – у цих втручаннях підозрюють російських хакерів. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2025_07/thumb_files/630_360_1752765201-153.jpg",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -350,12 +350,12 @@
     },
     {
       "area": "ukraine",
-      "title": "Фіцо планує зустрітися з Путіним у Москві в понеділок - ЗМІ",
-      "url": "https://www.ukrinform.ua/rubric-world/4199414-fico-planue-zustritisa-z-putinim-u-moskvi-v-ponedilok-zmi.html",
-      "date": "2026-12-27T18:30:00+00:00",
-      "excerpt": "Прем’єр-міністр Словаччини Роберт Фіцо їде до Москви на зустріч із російським правителем Володимиром Путіним. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_09/thumb_files/630_360_1757087913-657.jpeg",
-      "source": "Укрінформ"
+      "title": "Кількість загиблих у Миколаєві зросла до двох, 4 людей постраждали",
+      "url": "https://www.pravda.com.ua/news/2026/12/27/8069658",
+      "date": "2026-12-27T21:28:00+00:00",
+      "excerpt": "Унаслідок удару російських БпЛА по Миколаєву в неділю загинули вагітна та літня жінки, ще четверо жителів отримали поранення.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/2/985523/9281905f23a1a61db5557033a71c9a45.jpeg?w=1200&q=85&stamp=1798406932",
+      "source": "Українська правда"
     },
     {
       "area": "local",
