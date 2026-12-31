@@ -1,11 +1,38 @@
 {
-  "updated_at": "2026-12-31T10:43:11.089494+00:00",
+  "updated_at": "2026-12-31T18:40:51.636904+00:00",
   "distribution_target": {
     "local": 40,
     "region": 30,
     "ukraine": 30
   },
   "items": [
+    {
+      "area": "local",
+      "title": "Сонячна електростанція для ЦНАПу та допомога постраждалим внаслідок ворожої атаки: акценти виконкому – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/492091/sonyachna-elektrostanciya-dlya-cnapu-ta-dopomoga-postrazhdalim-vnaslidok-vorozhoi-ataki-akcenti-vikonkomu",
+      "date": "2026-12-31T10:47:00+00:00",
+      "excerpt": "Сонячна електростанція для ЦНАПу та допомога постраждалим внаслідок ворожої атаки",
+      "image": "https://im2.abo.media/media/64/article/47cc968fb30246f180afa5420e72aa40.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "Різдвяний дідух, який встановили біля вінницької Вежі, потрапив до Національного реєстру рекордів України - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/rizdvyaniy-diduh-yakiy-vstanovili-bilya-vinnitskoyi-vezhi-potrapiv-do--12016765.html",
+      "date": "2026-12-31T18:09:00+00:00",
+      "excerpt": "Різдвяний дідух, який встановили біля вінницької Вежі, зібрали з 668 снопків. У них нарахували 33 400 колосків. Масштабний український оберіг створювали спільними зусиллями жителів Вінниччини. Його…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/16/4215308-rizdvyaniy-diduh-yakiy-vstanovili-bilya-vinnitskoyi-vezhi-potrapiv-do-natsionalnogo-reestru-rekordiv-ukrayini.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Офіційні документи",
+      "url": "https://www.ukrinform.ua/block-docs",
+      "date": "2026-12-31T18:40:26+00:00",
+      "excerpt": "",
+      "image": "https://www.ukrinform.ua/img/img_none.jpg",
+      "source": "Укрінформ"
+    },
     {
       "area": "local",
       "title": "За Україну загинув Олександр Скрипкар з селища Браїлів: на захист держави стали троє братів і батько – Жмеринка.City",
@@ -17,20 +44,20 @@
     },
     {
       "area": "region",
-      "title": "350 українських військових повернулися з російського полону: серед них 22 захисники з Вінниччини - 20 хвилин",
-      "url": "https://vn.20minut.ua/lyudi/350-ukrayinskih-viyskovih-povernulisya-z-rosiyskogo-polonu-sered-nih-2-12016812.html",
-      "date": "2026-12-31T10:27:00+00:00",
-      "excerpt": "Напередодні Нового року додому повернулися 350 українських військовослужбовців. Серед звільнених – 22 захисники з Вінницької області. Наймолодшому з них 25 років, найстаршому – 55.",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/16/4215657-350-ukrayinskih-viyskovih-povernulisya-z-rosiyskogo-polonu-sered-nih-22-zahisniki-z-vinnichchini.jpeg",
+      "title": "«Всі бігли по мосту у бік Київської, а я навпроти»: як студентка рятувала поранених під час обстрілу Вінниці - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/vsi-bigli-po-mostu-u-bik-kiyivskoyi-a-ya-navproti-yak-studentka-ryatuv-12016849.html",
+      "date": "2026-12-31T17:38:00+00:00",
+      "excerpt": "Ім’я Каріни Олєйнік було на слуху у вінничан у 2026 році. У весняний день вона, студентка медичного коледжу, випадково опинилася недалеко від місця удару шахедів і добровільно взялася надавати…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/16/4215943-vsi-bigli-po-mostu-u-bik-kiyivskoyi-a-ya-navproti-yak-studentka-ryatuvala-poranenih-pid-chas-obstrilu-vinnitsi.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Офіційні документи",
-      "url": "https://www.ukrinform.ua/block-docs",
-      "date": "2026-12-31T10:42:03+00:00",
-      "excerpt": "",
-      "image": "https://www.ukrinform.ua/img/img_none.jpg",
+      "title": "На Одещині зафіксували землетрус",
+      "url": "https://www.ukrinform.ua/rubric-regions/4200798-na-odesini-zafiksuvali-zemletrus.html",
+      "date": "2026-12-31T18:33:00+00:00",
+      "excerpt": "Головний центр спеціального контролю 31 грудня зареєстрував землетрус на території Вилківської територіальної громади Ізмаїльського району Одеської області. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_07/thumb_files/630_360_1784832931-160.png",
       "source": "Укрінформ"
     },
     {
@@ -44,20 +71,20 @@
     },
     {
       "area": "region",
-      "title": "В Україну повернулися 22 оборонці із Вінниччини під час обміну полоненими",
-      "url": "https://suspilne.media/vinnytsia/1472178-v-ukrainu-povernulisa-22-oboronci-iz-vinniccini-pid-cas-obminu-polonenimi-31-grudna",
-      "date": "2026-12-31T10:22:36+00:00",
-      "excerpt": "Під час обміну полоненими 31 грудня 2026 року в Україну повернулися 22 оборонці із Вінниччини. Їх звільнили серед 350 захисників у межах другого етапу обміну — Суспільне Вінниця",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/7d/7daae8b63fcf394096f9ccef56e76f95ef68e178d450c88005f9d2a3e7be4c11.jpg",
-      "source": "Суспільне Вінниця"
+      "title": "«Поспішайте замовляти»: як у Вінниці запрошували зустрічати Новий рік у 1950-му - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/pospishayte-zamovlyati-yak-u-vinnitsi-zaproshuvali-zustrichati-noviy-r-12016665.html",
+      "date": "2026-12-31T16:15:00+00:00",
+      "excerpt": "До Нового року залишилися лічені дні, а вінничани вже поринають у святковий настрій. Тим часом у соцмережах знайшли цікаву новорічну згадку з минулого — рекламне оголошення з вінницької газети, яке…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/15/4214098-pospishayte-zamovlyati-yak-u-vinnitsi-zaproshuvali-zustrichati-noviy-rik-u-1950-mu.jpeg",
+      "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Пекін обурило рішення Трампа про заборону імпорту китайських автомобілів",
-      "url": "https://www.ukrinform.ua/rubric-world/4200628-pekin-oburilo-risenna-trampa-pro-zaboronu-importu-kitajskih-avtomobiliv.html",
-      "date": "2026-12-31T10:30:10+00:00",
-      "excerpt": "Уряд Китаю категорично виступає проти законодавства США, яким забороняється імпорт китайських автомобілів та пов’язаних із ними технологій на американський ринок. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2023_04/thumb_files/630_360_1680615030-399.jpg",
+      "title": "Україна провела найбільший обмін військовополоненими в історії країни і цієї війни - Буданов",
+      "url": "https://www.ukrinform.ua/rubric-society/4200799-ukraina-provela-najbilsij-obmin-vijskovopolonenimi-v-istorii-kraini-i-ciei-vijni-budanov.html",
+      "date": "2026-12-31T18:30:00+00:00",
+      "excerpt": "Україна провела найбільший обмін військовополоненими в історії країни і цієї війни, а можливо, і найбільший у світовій історії. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_05/thumb_files/630_360_1777996016-853.jpeg",
       "source": "Укрінформ"
     },
     {
@@ -66,26 +93,8 @@
       "url": "https://zhmerynka-rda.gov.ua/2026/12/30/%D0%BF%D1%80%D0%B0%D1%86%D1%96%D0%B2%D0%BD%D0%B8%D0%BA%D1%96%D0%B2-%D0%BF%D0%B0%D1%82%D1%80%D1%83%D0%BB%D1%8C%D0%BD%D0%BE%D1%97-%D0%BF%D0%BE%D0%BB%D1%96%D1%86%D1%96%D1%97-%D0%BF%D1%80%D0%B8%D0%B2",
       "date": "2026-12-30T15:17:05+00:00",
       "excerpt": "Служба в патрульній поліції – це висока відповідальність перед державою та українським народом, яка потребує принциповості, витримки, рішучості й готовності щодня виконувати свій обов’язок. «Ми – обличчя поліції, бо за нашою роботою визначається довіра громадян до поліції Жмеринщини. Адже патрулі контактують із людьми ",
-      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2026/04/03-300x225.jpg",
+      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2026/09/826638708_1052828587776444_4451274422480586352_n-212x300.jpg",
       "source": "Жмеринська РВА"
-    },
-    {
-      "area": "region",
-      "title": "19-річного чоловіка із Вінниччини підозрюють у підпалі автомобіля",
-      "url": "https://suspilne.media/vinnytsia/1472140-19-ricnogo-colovika-iz-vinniccini-pidozruut-u-pidpali-avtomobila",
-      "date": "2026-12-31T09:58:13+00:00",
-      "excerpt": "У Вінницькій області затримали 19-річного чоловіка. Його підозрюють у підпалі автомобіля Ford Transit, який був припаркований біля будинку. В поліції вважають, що він намагався його завезти, проте не зміг — Суспільне Вінниця",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/fe/fe2ba2627a8191bcdf7b6021850cf0f9897a3bebcf70865853ee60cabe551298.jpg",
-      "source": "Суспільне Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Що зміниться для українців із 1 січня - у новому випуску «Економічного дайджесту»",
-      "url": "https://www.ukrinform.ua/rubric-economy/4200626-so-zminitsa-dla-ukrainciv-iz-1-sicna-u-novomu-vipusku-ekonomicnogo-dajdzestu.html",
-      "date": "2026-12-31T10:26:43+00:00",
-      "excerpt": "У перший день нового року – 1 січня, об 11:00, вийде новий випуск кросмедійного проєкту Укрінформу «Економічний дайджест». — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798712674-642.jpg",
-      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -93,8 +102,26 @@
       "url": "https://zhmerynka-rda.gov.ua/2026/12/29/%D0%BD%D0%B0%D0%B3%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BC-%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC-%D0%B7%D0%B0-%D0%BC%D1%83%D0%B6%D0%BD%D1%96%D1%81%D1%82%D1%8C-%D0%B2-%D0%BE%D1%85%D0%BE%D1%80%D0%BE",
       "date": "2026-12-29T13:59:56+00:00",
       "excerpt": "Начальник Жмеринської районної військової адміністрації Інна Цимбал разом із підполковником Оленою Воротнюк – начальником відділу соціального супроводу Могилів-Подільського прикордонного загону вручили нагороду дружині Людмилі Володимирівні. Штаб-сержант Олександр КРИМЧУК став на захист держави у 2014 році, у складі оп",
-      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2026/02/03-4-300x169.jpg",
+      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2026/11/09-240x300.jpg",
       "source": "Жмеринська РВА"
+    },
+    {
+      "area": "region",
+      "title": "Сміттєпереробний завод біля Людавки: голова Жмеринської громади звернувся до мешканців - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/smittepererobniy-zavod-bilya-lyudavki-golova-zhmerinskoyi-gromadi-zver-12016635.html",
+      "date": "2026-12-31T14:04:00+00:00",
+      "excerpt": "Будівництво сміттєпереробного комплексу поблизу Людавки викликає запитання у жителів навколишніх населених пунктів. Чи звозитимуть туди сміття ще до завершення робіт, хто фінансуватиме підприємство…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/14/4213788-smittepererobniy-zavod-bilya-lyudavki-golova-zhmerinskoyi-gromadi-zvernuvsya-do-meshkantsiv.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Сікорський відповів Лаврову пропозицією повернути Україні ядерну зброю",
+      "url": "https://www.pravda.com.ua/news/2026/12/31/8070289",
+      "date": "2026-12-31T18:27:00+00:00",
+      "excerpt": "Міністр закордонних справ Польщі Радослав Сікорський заявив, що у відповідь на ідею глави МЗС РФ Сергєя Лаврова повернути НАТО до кордонів 1997 року Росія могла б повернутися до кордонів 1994 року і віддати Україні ядерні боєголовки.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/d/987955/bd454164aef8e5e67f82eb0cf52e520c.jpeg?w=1200&q=85&stamp=1798741731",
+      "source": "Українська правда"
     },
     {
       "area": "local",
@@ -102,8 +129,125 @@
       "url": "https://zhmerynka-rda.gov.ua/2026/12/29/%D1%80%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B0-%D0%BA%D0%BE%D0%BB%D1%8F%D0%B4%D0%B0-%D0%BB%D1%83%D0%BD%D0%B0%D0%BB%D0%B0-%D1%83-%D0%B6%D0%BC%D0%B5%D1%80%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D1%96%D0%B9",
       "date": "2026-12-29T10:47:16+00:00",
       "excerpt": "З різдвяними піснями та щирими віншуваннями завітав Театр сучасної пісні «Зорецвіт» Жмеринського центру позашкільної роботи (художній керівник – Наталя Ткаченко). Такі миті особливо цінні сьогодні, коли всім нам так потрібні світло, віра, любов і надія. Нехай щира українська колядка зігріє кожне серце, а різдвяна зірка",
-      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2025/10/002-6-300x169.jpg",
+      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2025/08/005-18-300x183.jpg",
       "source": "Жмеринська РВА"
+    },
+    {
+      "area": "region",
+      "title": "Від 28-метрової до семиметрової: як змінювалася головна ялинка Вінниці за останні роки - 20 хвилин",
+      "url": "https://vn.20minut.ua/Reviews/vid-28-metrovoyi-do-semimetrovoyi-yak-zminyuvalasya-golovna-yalinka-vi-12014656.html",
+      "date": "2026-12-31T12:47:00+00:00",
+      "excerpt": "За останні 15 років головна новорічна ялинка нашого міста встигла побувати різною: її прикрашали тисячами іграшок, відкривали під феєрверки та виступи українських зірок, а потім на кілька років…",
+      "image": "https://vn.20minut.ua/app.php/koziatyn.info/img/cache/reference/news_fb_og/0042/95/4194390-vid-28-metrovoyi-do-semimetrovoyi-yak-zminyuvalasya-golovna-yalinka-vinnitsi-za-ostanni-roki.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Зеленський нагородив 755 військових, 452 з них - посмертно",
+      "url": "https://www.ukrinform.ua/rubric-ato/4200792-zelenskij-nagorodiv-755-vijskovih-452-z-nih-posmertno.html",
+      "date": "2026-12-31T18:10:30+00:00",
+      "excerpt": "Президент Володимир Зеленський відзначив державними нагородами 755 захисників України, 452 з них - посмертно. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2022_12/thumb_files/630_360_1671115306-366.jpeg",
+      "source": "Укрінформ"
+    },
+    {
+      "area": "local",
+      "title": "Різдво з болем у серці: у Жмеринській громаді день жалоби, молитви та підтримки захисників – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/491488/rizdvo-z-bolem-u-serci-u-zhmerinskij-gromadi-den-zhalobi-molitvi-ta-pidtrimki-zahisnikiv",
+      "date": "2026-12-25T13:14:00+00:00",
+      "excerpt": "У Жмеринській громаді день жалоби, молитви та підтримки захисників",
+      "image": "https://im2.abo.media/media/64/article/b9fd072a8cca41c3b3c4e889cdcc155e.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "Через необережність під час куріння на Вінниччині за рік загинули 19 людей - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/cherez-neoberezhnist-pid-chas-kurinnya-na-vinnichchini-za-rik-zaginuli-12016695.html",
+      "date": "2026-12-31T12:13:00+00:00",
+      "excerpt": "Недопалок у смітнику, незагашена цигарка або куріння в ліжку можуть призвести до пожежі та коштувати життя. Від початку року на Вінниччині через необережність під час куріння сталося 150 пожеж. У…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/15/4214747-cherez-neoberezhnist-pid-chas-kurinnya-na-vinnichchini-za-rik-zaginuli-19-lyudey.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Різдвяні атаки РФ доводять, що Москва не прагне миру – прем'єр Швеції",
+      "url": "https://www.pravda.com.ua/news/2026/12/31/8070287",
+      "date": "2026-12-31T18:10:00+00:00",
+      "excerpt": "Прем'єр-міністр Швеції Ульф Крістерссон заявив, що російські обстріли України під час різдвяного та новорічного періоду свідчать про те, що Росія не прагне миру.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/a/987953/ba5da3ebe3c8ddaccc825d0cad2cb051.jpeg?w=1200&q=85&stamp=1798740761",
+      "source": "Українська правда"
+    },
+    {
+      "area": "local",
+      "title": "У Жмеринській громаді планують збудувати сміттєпереробний завод: проводять обговорення з людьми – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/490285/u-zhmerinskij-gromadi-planuyut-zbuduvati-smittyepererobnij-zavod-provodyat-obgovorennya-z-lyudmi",
+      "date": "2026-12-25T08:32:00+00:00",
+      "excerpt": "У Жмеринській громаді планують збудувати сміттєпереробний завод",
+      "image": "https://im2.abo.media/media/64/article/e085cd2288434d59ac51a7d6c76bf9f7.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "local",
+      "title": "У Жмеринці відбувся відкритий турнір з дзюдо пам’яті тренера Леоніда Чубка – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489829/u-zhmerinci-vidbuvsya-vidkritij-turnir-z-dzyudo-pamyati-trenera-leonida-chubka",
+      "date": "2026-12-19T11:24:00+00:00",
+      "excerpt": "Турнір з дзюдо у Жмеринці",
+      "image": "https://im2.abo.media/media/64/article/a3d85ec2e3b048ebb19e718a59c507a8.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "У 14 громадах Вінниччини відроджували давні різдвяні традиції: до проєкту долучилися десять тисяч людей - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/u-14-gromadah-vinnichchini-vidrodzhuvali-davni-rizdvyani-traditsiyi-do-12016802.html",
+      "date": "2026-12-31T11:26:00+00:00",
+      "excerpt": "Колядки, щедрівки, давні обряди та символи українського Різдва. На Вінниччині четвертий рік поспіль проводять культурно-просвітницький проєкт «Архаїка», покликаний відроджувати та зберігати…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/16/4215602-u-14-gromadah-vinnichchini-vidrodzhuvali-davni-rizdvyani-traditsiyi-do-proektu-doluchilisya-desyat-tisyach-lyudey.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "У Запоріжжі сапери знешкодили 500-кілограмову авіабомбу",
+      "url": "https://www.ukrinform.ua/rubric-regions/4200735-u-zaporizzi-saperi-zneskodili-500kilogramovu-aviabombu.html",
+      "date": "2026-12-31T18:00:00+00:00",
+      "excerpt": "В одному з житлових кварталів Запоріжжя напередодні Нового року сапери ДСНС вилучили 500-кілограмову російську авіабомбу, а потім у спеціально підготовленому місці знешкодили її. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798729443-496.jpg",
+      "source": "Укрінформ"
+    },
+    {
+      "area": "local",
+      "title": "Жмеринська громада ухвалила бюджет на 2027 рік та спрямувала 400 тисяч гривень на підтримку ЗСУ – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489652/zhmerinska-gromada-uhvalila-byudzhet-na-2027-rik-ta-spryamuvala-400-tisyach-griven-na-pidtrimku-zsu",
+      "date": "2026-12-17T17:05:00+00:00",
+      "excerpt": "Жмеринська громада ухвалила бюджет на 2027 рік та спрямувала 400 тисяч гривень на підтримку ЗСУ",
+      "image": "https://im2.abo.media/media/64/article/de741916b1ad40beaba62595121f21fc.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "350 українських військових повернулися з російського полону: серед них 22 захисники з Вінниччини - 20 хвилин",
+      "url": "https://vn.20minut.ua/lyudi/350-ukrayinskih-viyskovih-povernulisya-z-rosiyskogo-polonu-sered-nih-2-12016812.html",
+      "date": "2026-12-31T10:27:00+00:00",
+      "excerpt": "Напередодні Нового року додому повернулися 350 українських військовослужбовців. Серед звільнених – 22 захисники з Вінницької області. Наймолодшому з них 25 років, найстаршому – 55.",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/16/4215657-350-ukrayinskih-viyskovih-povernulisya-z-rosiyskogo-polonu-sered-nih-22-zahisniki-z-vinnichchini.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Кількість загиблих через вибухи на заводі з виробництва вибухівки у Сербії зросла до 21",
+      "url": "https://www.pravda.com.ua/news/2026/12/31/8070286",
+      "date": "2026-12-31T17:58:00+00:00",
+      "excerpt": "Кількість загиблих внаслідок серії потужних вибухів на заводі \"Прва Іскра\" поблизу Белграда зросла до 21 після того, як ще одна людина померла в лікарні.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/1/987952/11e7277b1fd20947201965d5cd96901f.jpeg?w=1200&q=85&stamp=1798739995",
+      "source": "Українська правда"
+    },
+    {
+      "area": "local",
+      "title": "Сучасний цифровий рентген у Жмеринці в клініці MEDSUN: нові можливості якісної діагностики – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489592/suchasnij-cifrovij-rentgen-u-zhmerinci-v-klinici-medsun-novi-mozhlivosti-yakisnoi-diagnostiki",
+      "date": "2026-12-17T15:55:00+00:00",
+      "excerpt": "Сучасний цифровий рентген у Жмеринці в клініці MEDSUN",
+      "image": "https://im2.abo.media/media/64/article/cb4bed4780ed4dd5ac4dcae60f4d85a8.webp",
+      "source": "Жмеринка.City"
     },
     {
       "area": "region",
@@ -116,20 +260,29 @@
     },
     {
       "area": "ukraine",
-      "title": "Четверта частина великого обміну: в Україну повернулися ще 350 захисників",
-      "url": "https://www.pravda.com.ua/news/2026/12/31/8070223",
-      "date": "2026-12-31T10:22:00+00:00",
-      "excerpt": "Внаслідок обміну з Росією 31 грудня в Україну повернулися 350 солдатів і матросів із різних військ. Є визволені з Донецького, Харківського напрямків.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/a/987693/fa0008d3cd7511e5a6e4e85a44dd252f.jpeg?w=1200&q=85&stamp=1798712633",
-      "source": "Українська правда"
+      "title": "Зеленський звільнив директора ДБР Сухачова",
+      "url": "https://www.ukrinform.ua/rubric-polytics/4200786-zelenskij-zvilniv-direktora-dbr-suhacova.html",
+      "date": "2026-12-31T17:51:00+00:00",
+      "excerpt": "Президент Володимир Зеленський звільнив Олексія Сухачова з посади директора Державного бюро розслідувань. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2024_01/thumb_files/630_360_1705917973-322.jpg",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
-      "title": "Різдво з болем у серці: у Жмеринській громаді день жалоби, молитви та підтримки захисників – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/491488/rizdvo-z-bolem-u-serci-u-zhmerinskij-gromadi-den-zhalobi-molitvi-ta-pidtrimki-zahisnikiv",
-      "date": "2026-12-25T13:14:00+00:00",
-      "excerpt": "У Жмеринській громаді день жалоби, молитви та підтримки захисників",
-      "image": "https://im2.abo.media/media/64/article/b9fd072a8cca41c3b3c4e889cdcc155e.webp",
+      "title": "Як встановлюються сонячні панелі на дах – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489493/yak-vstanovlyuyutsya-sonyachni-paneli-na-dah",
+      "date": "2026-12-16T15:11:00+00:00",
+      "excerpt": "Як обрати кріплення для сонячних панелей на дах. Підбір систем під тип покрівлі, покроковий монтаж, захист гідроізоляції та від чого залежить вартість СЕС.",
+      "image": "https://im2.abo.media/media/64/article/65adbc40a96a4e7fa89d95dc867bbc33.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "local",
+      "title": "Жмеринську окружну прокуратуру очолив Володимир Шаргало – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489495/zhmerinsku-okruzhnu-prokuraturu-ocholiv-volodimir-shargalo",
+      "date": "2026-12-16T10:22:00+00:00",
+      "excerpt": "Жмеринську окружну прокуратуру очолив Володимир Шаргало",
+      "image": "https://im2.abo.media/media/64/article/bec0e10c20a14e87ab793bcf3c795d98.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -143,20 +296,20 @@
     },
     {
       "area": "ukraine",
-      "title": "В Україну повернулися з полону ще 350 захисників",
-      "url": "https://www.ukrinform.ua/rubric-society/4200623-se-350-nasih-zahisnikiv-povernulisa-v-ukrainu-zelenskij.html",
-      "date": "2026-12-31T10:19:00+00:00",
-      "excerpt": "Відбулася четверта частина великого обміну, під час якого ще 350 захисників повернулися в Україну і зустрінуть новий рік удома. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798712347-758.jpg",
+      "title": "Керівник підрозділу ШІ Microsoft прогнозує у 2027 році втрату контролю над штучним інтелектом",
+      "url": "https://www.ukrinform.ua/rubric-world/4200785-kerivnik-pidrozdilu-si-microsoft-prognozue-u-2027-roci-vtratu-kontrolu-nad-stucnim-intelektom.html",
+      "date": "2026-12-31T17:50:00+00:00",
+      "excerpt": "Керівник підрозділу штучного інтелекту Microsoft Мустафа Сулейман прогнозує, що вже у 2027 році автономні системи ШІ можуть спричинити серйозний інцидент через втрату контролю над їхньою роботою. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2025_12/thumb_files/630_360_1766325295-239.jpg",
       "source": "Укрінформ"
     },
     {
       "area": "local",
-      "title": "У Жмеринській громаді планують збудувати сміттєпереробний завод: проводять обговорення з людьми – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/490285/u-zhmerinskij-gromadi-planuyut-zbuduvati-smittyepererobnij-zavod-provodyat-obgovorennya-z-lyudmi",
-      "date": "2026-12-25T08:32:00+00:00",
-      "excerpt": "У Жмеринській громаді планують збудувати сміттєпереробний завод",
-      "image": "https://im2.abo.media/media/64/article/e085cd2288434d59ac51a7d6c76bf9f7.webp",
+      "title": "Бюджет Жмеринської громади на 2027 рік: підтримка ЗСУ та новорічні подарунки усім школярам – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489409/byudzhet-zhmerinskoi-gromadi-na-2027-rik-pidtrimka-zsu-ta-novorichni-podarunki-usim-shkolyaram",
+      "date": "2026-12-16T07:52:00+00:00",
+      "excerpt": "Підтримка ЗСУ та новорічні подарунки усім школярам",
+      "image": "https://im2.abo.media/media/64/article/1cb630f6d858402c995265763e85c29f.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -170,137 +323,11 @@
     },
     {
       "area": "ukraine",
-      "title": "Україна та Росія провели четвертий етап великого обміну",
-      "url": "https://suspilne.media/1472074-ukraina-ta-rosia-proveli-cetvertij-etap-velikogo-obminu",
-      "date": "2026-12-31T10:18:58+00:00",
-      "excerpt": "Україна та Росія провели четвертий етап великого обміну в межах домовленостей під час переговорів в Абу-Дабі, що відбулися в листопаді. Додому повернулися 350 українців — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/7d/7d592c812a72d0715ddc55cb8a297f8c81e6d70b40a2e04316975992c9e572ff.jpg",
-      "source": "Суспільне"
-    },
-    {
-      "area": "local",
-      "title": "У Жмеринці відбувся відкритий турнір з дзюдо пам’яті тренера Леоніда Чубка – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489829/u-zhmerinci-vidbuvsya-vidkritij-turnir-z-dzyudo-pamyati-trenera-leonida-chubka",
-      "date": "2026-12-19T11:24:00+00:00",
-      "excerpt": "Турнір з дзюдо у Жмеринці",
-      "image": "https://im2.abo.media/media/64/article/a3d85ec2e3b048ebb19e718a59c507a8.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "local",
-      "title": "Жмеринська громада ухвалила бюджет на 2027 рік та спрямувала 400 тисяч гривень на підтримку ЗСУ – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489652/zhmerinska-gromada-uhvalila-byudzhet-na-2027-rik-ta-spryamuvala-400-tisyach-griven-na-pidtrimku-zsu",
-      "date": "2026-12-17T17:05:00+00:00",
-      "excerpt": "Жмеринська громада ухвалила бюджет на 2027 рік та спрямувала 400 тисяч гривень на підтримку ЗСУ",
-      "image": "https://im2.abo.media/media/64/article/de741916b1ad40beaba62595121f21fc.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "Обмін 30 грудня: що відомо про звільнених з полону захисників з Вінниччини",
-      "url": "https://suspilne.media/vinnytsia/1472093-obmin-30-grudna-so-vidomo-pro-zvilnenih-z-polonu-zahisnikiv-z-vinniccini",
-      "date": "2026-12-31T08:49:51+00:00",
-      "excerpt": "Суспільному вдалося знайти інформацію про чотирьох звільнених з полону захисників з Вінниччини, яких повернули 30 грудня. Серед них — військові, які перебували в російському полоні понад два роки — Суспільне Вінниця",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/0b/0bc5f229c03055e6149e3eea00ce415d883896f9bf39cfb23e8fe6b0d6b00cca.jpg",
-      "source": "Суспільне Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "ЗСУ знешкодили понад 561 тисячу російських БпЛА оперативно-тактичного рівня",
-      "url": "https://suspilne.media/1472149-sili-oboroni-ukraini-za-2026-rik-zneskodili-ponad-561-tisacu-rosijskih-bpla-operativno-takticnogo-rivna",
-      "date": "2026-12-31T10:12:55+00:00",
-      "excerpt": "Росіяни застосовують оперативно-тактичні дрони, щоб вести розвідку, а також для ударів по позиціях українських військ і атак на мирні міста та села України — Суспільне Новини",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/c9/c957d671c7687cc6e558e01211728571a0ad0e821070f608f2541b9e5dc2f4b7.jpg",
-      "source": "Суспільне"
-    },
-    {
-      "area": "local",
-      "title": "Сучасний цифровий рентген у Жмеринці в клініці MEDSUN: нові можливості якісної діагностики – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489592/suchasnij-cifrovij-rentgen-u-zhmerinci-v-klinici-medsun-novi-mozhlivosti-yakisnoi-diagnostiki",
-      "date": "2026-12-17T15:55:00+00:00",
-      "excerpt": "Сучасний цифровий рентген у Жмеринці в клініці MEDSUN",
-      "image": "https://im2.abo.media/media/64/article/cb4bed4780ed4dd5ac4dcae60f4d85a8.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "До 84 гривень на день. У вінницьких дитсадках змінять вартість харчування - 20 хвилин",
-      "url": "https://vn.20minut.ua/Groshi/do-84-griven-na-den-u-vinnitskih-ditsadkah-zminyat-vartist-harchuvanny-12016654.html",
-      "date": "2026-12-31T08:23:00+00:00",
-      "excerpt": "З нового року у комунальних дитсадках Вінницької громади встановлюють нову вартість харчування дітей. Для малюків віком від одного до чотирьох років вона становитиме 62 гривні на день, для старших…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/14/4213948-do-84-griven-na-den-u-vinnitskih-ditsadkah-zminyat-vartist-harchuvannya.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "1 січня ЄС припинить імпорт російського скрапленого природного газу",
-      "url": "https://www.pravda.com.ua/news/2026/12/31/8070222",
-      "date": "2026-12-31T10:12:00+00:00",
-      "excerpt": "",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/o/g/987692/og_8070222_ukr.png?w=1200&q=85&stamp=1798712002",
-      "source": "Українська правда"
-    },
-    {
-      "area": "local",
-      "title": "Як встановлюються сонячні панелі на дах – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489493/yak-vstanovlyuyutsya-sonyachni-paneli-na-dah",
-      "date": "2026-12-16T15:11:00+00:00",
-      "excerpt": "Як обрати кріплення для сонячних панелей на дах. Підбір систем під тип покрівлі, покроковий монтаж, захист гідроізоляції та від чого залежить вартість СЕС.",
-      "image": "https://im2.abo.media/media/64/article/65adbc40a96a4e7fa89d95dc867bbc33.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "31 грудня у Вінниці працює критична інфраструктура: де ремонтуватимуть водогони - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/31-grudnya-u-vinnitsi-pratsyue-kritichna-infrastruktura-de-remontuvati-12016795.html",
-      "date": "2026-12-31T07:53:00+00:00",
-      "excerpt": "У четвер, 31 грудня, у Вінниці комунальні служби працюватимуть на кількох ділянках міста. Через ремонти частина мешканців тимчасово залишиться без води.",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/16/4215566-31-grudnya-u-vinnitsi-pratsyue-kritichna-infrastruktura-de-remontuvatimut-vodogoni.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Двоє жителів Комишан на Херсонщині поранені від удару дрона",
-      "url": "https://suspilne.media/kherson/1472164-zvernulisa-do-likariv-pisla-ataki-drona-u-komisanah-na-hersonsini-poraneni-dvoe-ludej",
-      "date": "2026-12-31T10:08:24+00:00",
-      "excerpt": "59-річна жінка і 65-річний чоловік з Комишан на Херсонщині звернулися до лікарні після атаки російського дрона 29 грудня. В обох вибухові травми і контузії, лікуватимуться амбулаторно — Суспільне Херсон",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/54/5465964a61840ff0e73e04f53ee9a178b1ba754224b703d549fed9abeb41eeea.jpg",
-      "source": "Суспільне"
-    },
-    {
-      "area": "local",
-      "title": "Жмеринську окружну прокуратуру очолив Володимир Шаргало – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489495/zhmerinsku-okruzhnu-prokuraturu-ocholiv-volodimir-shargalo",
-      "date": "2026-12-16T10:22:00+00:00",
-      "excerpt": "Жмеринську окружну прокуратуру очолив Володимир Шаргало",
-      "image": "https://im2.abo.media/media/64/article/bec0e10c20a14e87ab793bcf3c795d98.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "local",
-      "title": "Бюджет Жмеринської громади на 2027 рік: підтримка ЗСУ та новорічні подарунки усім школярам – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489409/byudzhet-zhmerinskoi-gromadi-na-2027-rik-pidtrimka-zsu-ta-novorichni-podarunki-usim-shkolyaram",
-      "date": "2026-12-16T07:52:00+00:00",
-      "excerpt": "Підтримка ЗСУ та новорічні подарунки усім школярам",
-      "image": "https://im2.abo.media/media/64/article/1cb630f6d858402c995265763e85c29f.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "Родина з дитячого будинку сімейного типу з Херсонщини отримала нову оселю у Вінниці - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/rodina-z-dityachogo-budinku-simeynogo-tipu-z-hersonschini-otrimala-nov-12016763.html",
-      "date": "2026-12-31T07:17:00+00:00",
-      "excerpt": "Від двох хлопчиків, яких подружжя колись прийняло у свою сім'ю, до великого дитячого будинку сімейного типу, де нині виховують шістьох дітей. Родина Тетяни Ставицької вже багато років дарує дітям…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/16/4215271-rodina-z-dityachogo-budinku-simeynogo-tipu-z-hersonschini-otrimala-novu-oselyu-u-vinnitsi.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "В Україну повернули викрадену криптовалюту на понад ₴14 мільйонів",
-      "url": "https://www.ukrinform.ua/rubric-economy/4200612-v-ukrainu-povernuli-vikradenu-kriptovalutu-na-ponad-14-miljoniv.html",
-      "date": "2026-12-31T10:08:00+00:00",
-      "excerpt": "Криптовалюту на понад 14 млн грн, якою зловмисники намагалися заволодіти шляхом шахрайства щодо однієї з найбільших світових криптобірж, повернули в Україну та передали Агентству з розшуку та менеджменту активів (АРМА). — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_01/thumb_files/630_360_1737381689-730.jpg",
+      "title": "В Україні 1 січня очікують до +12°, у деяких регіонах пройдуть дощі",
+      "url": "https://www.ukrinform.ua/rubric-regions/4200717-v-ukraini-1-sicna-ocikuut-do-12-u-deakih-regionah-projdut-dosi.html",
+      "date": "2026-12-31T17:47:00+00:00",
+      "excerpt": "В Україні в перший день 2027 року прогнозують дощі у західних, північних, Вінницькій та Черкаській областях, на Закарпатті та в Карпатах місцями значний дощ із мокрим снігом. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2025_07/thumb_files/630_360_1753777746-759.jpg",
       "source": "Укрінформ"
     },
     {
@@ -314,20 +341,20 @@
     },
     {
       "area": "region",
-      "title": "Графік відключення світла: де у Вінниці та області не буде електрики - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/na-vinnichchini-vvodyat-obmezhennya-elektriki-kogo-torknutsya-vidklyuc-11976644.html",
-      "date": "2026-12-31T07:00:00+00:00",
-      "excerpt": "Почали застосовувати обмеження електропостачання через напружену ситуацію в енергосистемі в Україні ще наприкінці вересня. «Вінницяобленерго» має сформований графік і застосовуватиме його у разі…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0042/60/4159312-grafik-vidklyuchennya-svitla-de-u-vinnitsi-ta-oblasti-ne-bude-elektriki.jpeg",
+      "title": "До 84 гривень на день. У вінницьких дитсадках змінять вартість харчування - 20 хвилин",
+      "url": "https://vn.20minut.ua/Groshi/do-84-griven-na-den-u-vinnitskih-ditsadkah-zminyat-vartist-harchuvanny-12016654.html",
+      "date": "2026-12-31T08:23:00+00:00",
+      "excerpt": "З нового року у комунальних дитсадках Вінницької громади встановлюють нову вартість харчування дітей. Для малюків віком від одного до чотирьох років вона становитиме 62 гривні на день, для старших…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/14/4213948-do-84-griven-na-den-u-vinnitskih-ditsadkah-zminyat-vartist-harchuvannya.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Китай заявив, що штучний інтелект не має бути надбанням окремих країн",
-      "url": "https://www.ukrinform.ua/rubric-world/4200617-kitaj-zaaviv-so-stucnij-intelekt-ne-mae-buti-nadbannam-okremih-krain-mzs-knr.html",
-      "date": "2026-12-31T10:05:00+00:00",
-      "excerpt": "Передові технології штучного інтелекту (ШІ) мають приносити користь усім народам і не повинні бути монополізовані окремими країнами та компаніями. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_03/thumb_files/630_360_1741173086-624.jpg",
+      "title": "Зеленський змінив посла України в Ірландії",
+      "url": "https://www.ukrinform.ua/rubric-polytics/4200784-zelenskij-zminiv-posla-ukraini-v-irlandii.html",
+      "date": "2026-12-31T17:44:00+00:00",
+      "excerpt": "Президент України Володимир Зеленський звільнив з посади посла в Ірландії Ларису Герасько та призначив послом в Ірландії Олену Шалопут. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2022_09/thumb_files/630_360_1664388416-236.jpg",
       "source": "Укрінформ"
     },
     {
@@ -337,33 +364,6 @@
       "date": "2026-12-14T14:54:00+00:00",
       "excerpt": "Волейболістки зі Жмеринки у складі збірної Вінниччини вийшли у третій тур чемпіонату України",
       "image": "https://im2.abo.media/media/64/article/3e5c44b49f864aa7815c4fcba31f3810.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "Перед Новим роком на Вінниччину насувається негода. Рятувальники попередили про небезпеку - 20 хвилин",
-      "url": "https://vn.20minut.ua/Pogoda/pered-novim-rokom-na-vinnichchinu-nasuvaetsya-negoda-ryatuvalniki-pope-12016744.html",
-      "date": "2026-12-30T19:00:00+00:00",
-      "excerpt": "У середу, 31 грудня, на Вінниччині прогнозують сильні пориви вітру. Вдень швидкість вітру сягатиме 15–20 метрів за секунду. Синоптики оголосили І рівень небезпечності — жовтий.",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/16/4215154-pered-novim-rokom-na-vinnichchinu-nasuvaetsya-negoda-ryatuvalniki-poperedili-pro-nebezpeku.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Доллі Партон, Майкл Кейн і Гайден Панетьєр: кого світ втратив у 2026 році",
-      "url": "https://suspilne.media/culture/1465302-dolli-parton-majkl-kejn-klint-istvud-i-gajden-panetter-kogo-svit-vtrativ-u-2026-roci",
-      "date": "2026-12-31T10:00:00+00:00",
-      "excerpt": "У 2026 році померли: Гайден Панетьєр, Доллі Партон, Френк Міллер, Клінт Іствуд, Майкл Кейн, Маржан Сатрапі, Едіт Еґер і Девід Гокні — Суспільне Культура",
-      "image": "https://cdn4.suspilne.media/images/generated/automatic-og/v1/10/10a3279e1c618054e6fb5b647f2ec73ab4faeb9e882e26c295c2bec97ac69b7d.jpg",
-      "source": "Суспільне"
-    },
-    {
-      "area": "local",
-      "title": "«Жмеринський меридіан»: у Жмеринці відбувся обласний Кубок із шахів – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489155/zhmerinskij-meridian-u-zhmerinci-vidbuvsya-oblasnij-kubok-iz-shahiv",
-      "date": "2026-12-14T11:22:00+00:00",
-      "excerpt": "Спортивне свято інтелектуалів відбулося у Жмеринці",
-      "image": "https://im2.abo.media/media/64/article/bc3ec725db0746a49fd9813a1258f8cc.webp",
       "source": "Жмеринка.City"
     }
   ]
