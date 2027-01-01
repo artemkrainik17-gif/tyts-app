@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:40:51.636904+00:00",
+  "updated_at": "2027-01-01T00:24:17.071632+00:00",
   "distribution_target": {
     "local": 40,
     "region": 30,
@@ -28,7 +28,7 @@
       "area": "ukraine",
       "title": "Офіційні документи",
       "url": "https://www.ukrinform.ua/block-docs",
-      "date": "2026-12-31T18:40:26+00:00",
+      "date": "2027-01-01T00:24:12+00:00",
       "excerpt": "",
       "image": "https://www.ukrinform.ua/img/img_none.jpg",
       "source": "Укрінформ"
@@ -53,11 +53,11 @@
     },
     {
       "area": "ukraine",
-      "title": "На Одещині зафіксували землетрус",
-      "url": "https://www.ukrinform.ua/rubric-regions/4200798-na-odesini-zafiksuvali-zemletrus.html",
-      "date": "2026-12-31T18:33:00+00:00",
-      "excerpt": "Головний центр спеціального контролю 31 грудня зареєстрував землетрус на території Вилківської територіальної громади Ізмаїльського району Одеської області. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_07/thumb_files/630_360_1784832931-160.png",
+      "title": "Дія.AI у смартфоні, стійкий зв’язок і розвиток defense tech: Мінцифри підбило підсумки роботи за рік",
+      "url": "https://www.ukrinform.ua/rubric-society/4200832-diaai-u-smartfoni-stijkij-zvazok-i-rozvitok-defense-tech-mincifri-pidbilo-pidsumki-roboti-za-rik.html",
+      "date": "2027-01-01T00:05:00+00:00",
+      "excerpt": "У 2026 році цифрова держава стала ще технологічнішою та стійкішою, забезпечивши українцям суверенну ШІ-інфраструктура, спільну роумінгову зону з ЄС, зв’язок під час знеструмлень та нові сервіси для захисників і захисниць. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_04/thumb_files/630_360_1777385886-383.jpg",
       "source": "Укрінформ"
     },
     {
@@ -71,6 +71,42 @@
     },
     {
       "area": "region",
+      "title": "«Врятувати ногу вдалося чудом»: інтерв’ю з травматологом, який бачив війну, а тепер лікує дітей у Вінниці - 20 хвилин",
+      "url": "https://vn.20minut.ua/lyudi/vryatuvati-nogu-vdalosya-chudom-intervyu-z-travmatologom-yakiy-bachiv--11982897.html",
+      "date": "2026-12-31T17:10:00+00:00",
+      "excerpt": "Молодий, професійний, рішучий. Саме таким є Денис Кочерга, дитячий ортопед-травматолог, який щодня зустрічає маленьких пацієнтів у відділенні вінницької лікарні. За плечима лікаря — досвід роботи в…",
+      "image": "https://img.20minut.ua/p/none/TmSf8L_-MmA/rs:fit:2048:2048/plain/news/0040/07/385b9b50fbc87a8ed71e3407935d4eb42c56e179.jpeg@jpg/3906185-vryatuvati-nogu-vdalosya-chudom-intervyu-z.jpg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "У Карпатах камери зафіксували ведмежу родину",
+      "url": "https://www.ukrinform.ua/rubric-regions/4200720-u-karpatah-kameri-zafiksuvali-vedmezu-rodinu.html",
+      "date": "2026-12-31T23:37:00+00:00",
+      "excerpt": "У Буковинських Карпатах ведмеді не поспішають залягати у барлоги. Фотопастки на території Усть-Путильського лісництва зафіксували ведмедицю з двома ведмежатами. Тварини пересувалися лісовим схилом серед білого дня, а згодом потрапили в об'єктив уже в сутінках. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798727842-595.png",
+      "source": "Укрінформ"
+    },
+    {
+      "area": "local",
+      "title": "Працівників патрульної поліції привітали з професійним святом",
+      "url": "https://zhmerynka-rda.gov.ua/2026/12/30/%D0%BF%D1%80%D0%B0%D1%86%D1%96%D0%B2%D0%BD%D0%B8%D0%BA%D1%96%D0%B2-%D0%BF%D0%B0%D1%82%D1%80%D1%83%D0%BB%D1%8C%D0%BD%D0%BE%D1%97-%D0%BF%D0%BE%D0%BB%D1%96%D1%86%D1%96%D1%97-%D0%BF%D1%80%D0%B8%D0%B2",
+      "date": "2026-12-30T15:17:05+00:00",
+      "excerpt": "Служба в патрульній поліції – це висока відповідальність перед державою та українським народом, яка потребує принциповості, витримки, рішучості й готовності щодня виконувати свій обов’язок. «Ми – обличчя поліції, бо за нашою роботою визначається довіра громадян до поліції Жмеринщини. Адже патрулі контактують із людьми ",
+      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2026/12/04-13.jpg",
+      "source": "Жмеринська РВА"
+    },
+    {
+      "area": "local",
+      "title": "Нагрудним знаком «За мужність в охороні державного кордону» (посмертно) удостоєний штаб-сержант, прикордонник КРИМЧУК Олександр Анатолійович.",
+      "url": "https://zhmerynka-rda.gov.ua/2026/12/29/%D0%BD%D0%B0%D0%B3%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BC-%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC-%D0%B7%D0%B0-%D0%BC%D1%83%D0%B6%D0%BD%D1%96%D1%81%D1%82%D1%8C-%D0%B2-%D0%BE%D1%85%D0%BE%D1%80%D0%BE",
+      "date": "2026-12-29T13:59:56+00:00",
+      "excerpt": "Начальник Жмеринської районної військової адміністрації Інна Цимбал разом із підполковником Оленою Воротнюк – начальником відділу соціального супроводу Могилів-Подільського прикордонного загону вручили нагороду дружині Людмилі Володимирівні. Штаб-сержант Олександр КРИМЧУК став на захист держави у 2014 році, у складі оп",
+      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2025/09/001-9-300x163.jpg",
+      "source": "Жмеринська РВА"
+    },
+    {
+      "area": "region",
       "title": "«Поспішайте замовляти»: як у Вінниці запрошували зустрічати Новий рік у 1950-му - 20 хвилин",
       "url": "https://vn.20minut.ua/Podii/pospishayte-zamovlyati-yak-u-vinnitsi-zaproshuvali-zustrichati-noviy-r-12016665.html",
       "date": "2026-12-31T16:15:00+00:00",
@@ -80,29 +116,20 @@
     },
     {
       "area": "ukraine",
-      "title": "Україна провела найбільший обмін військовополоненими в історії країни і цієї війни - Буданов",
-      "url": "https://www.ukrinform.ua/rubric-society/4200799-ukraina-provela-najbilsij-obmin-vijskovopolonenimi-v-istorii-kraini-i-ciei-vijni-budanov.html",
-      "date": "2026-12-31T18:30:00+00:00",
-      "excerpt": "Україна провела найбільший обмін військовополоненими в історії країни і цієї війни, а можливо, і найбільший у світовій історії. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_05/thumb_files/630_360_1777996016-853.jpeg",
+      "title": "Зеленський - про обмеження Starlink: Здається, що дехто у світі перетворює розвіддані на товар",
+      "url": "https://www.ukrinform.ua/rubric-ato/4200829-zelenskij-pro-obmezenna-starlink-zdaetsa-so-dehto-u-sviti-peretvorue-rozviddani-na-tovar.html",
+      "date": "2026-12-31T23:10:00+00:00",
+      "excerpt": "Президент Володимир Зеленський припускає, що «дехто у світі» зраджує Україну - робить «сліпими» Сили оборони під час атак, вимикаючи Starlink. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2025_12/thumb_files/630_360_1765392737-572.jpg",
       "source": "Укрінформ"
     },
     {
       "area": "local",
-      "title": "Працівників патрульної поліції привітали з професійним святом",
-      "url": "https://zhmerynka-rda.gov.ua/2026/12/30/%D0%BF%D1%80%D0%B0%D1%86%D1%96%D0%B2%D0%BD%D0%B8%D0%BA%D1%96%D0%B2-%D0%BF%D0%B0%D1%82%D1%80%D1%83%D0%BB%D1%8C%D0%BD%D0%BE%D1%97-%D0%BF%D0%BE%D0%BB%D1%96%D1%86%D1%96%D1%97-%D0%BF%D1%80%D0%B8%D0%B2",
-      "date": "2026-12-30T15:17:05+00:00",
-      "excerpt": "Служба в патрульній поліції – це висока відповідальність перед державою та українським народом, яка потребує принциповості, витримки, рішучості й готовності щодня виконувати свій обов’язок. «Ми – обличчя поліції, бо за нашою роботою визначається довіра громадян до поліції Жмеринщини. Адже патрулі контактують із людьми ",
-      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2026/09/826638708_1052828587776444_4451274422480586352_n-212x300.jpg",
-      "source": "Жмеринська РВА"
-    },
-    {
-      "area": "local",
-      "title": "Нагрудним знаком «За мужність в охороні державного кордону» (посмертно) удостоєний штаб-сержант, прикордонник КРИМЧУК Олександр Анатолійович.",
-      "url": "https://zhmerynka-rda.gov.ua/2026/12/29/%D0%BD%D0%B0%D0%B3%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BC-%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC-%D0%B7%D0%B0-%D0%BC%D1%83%D0%B6%D0%BD%D1%96%D1%81%D1%82%D1%8C-%D0%B2-%D0%BE%D1%85%D0%BE%D1%80%D0%BE",
-      "date": "2026-12-29T13:59:56+00:00",
-      "excerpt": "Начальник Жмеринської районної військової адміністрації Інна Цимбал разом із підполковником Оленою Воротнюк – начальником відділу соціального супроводу Могилів-Подільського прикордонного загону вручили нагороду дружині Людмилі Володимирівні. Штаб-сержант Олександр КРИМЧУК став на захист держави у 2014 році, у складі оп",
-      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2026/11/09-240x300.jpg",
+      "title": "Різдвяна коляда лунала у Жмеринській районній військовій адміністрації",
+      "url": "https://zhmerynka-rda.gov.ua/2026/12/29/%D1%80%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B0-%D0%BA%D0%BE%D0%BB%D1%8F%D0%B4%D0%B0-%D0%BB%D1%83%D0%BD%D0%B0%D0%BB%D0%B0-%D1%83-%D0%B6%D0%BC%D0%B5%D1%80%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D1%96%D0%B9",
+      "date": "2026-12-29T10:47:16+00:00",
+      "excerpt": "З різдвяними піснями та щирими віншуваннями завітав Театр сучасної пісні «Зорецвіт» Жмеринського центру позашкільної роботи (художній керівник – Наталя Ткаченко). Такі миті особливо цінні сьогодні, коли всім нам так потрібні світло, віра, любов і надія. Нехай щира українська колядка зігріє кожне серце, а різдвяна зірка",
+      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2026/11/05-6-300x185.jpg",
       "source": "Жмеринська РВА"
     },
     {
@@ -116,38 +143,11 @@
     },
     {
       "area": "ukraine",
-      "title": "Сікорський відповів Лаврову пропозицією повернути Україні ядерну зброю",
-      "url": "https://www.pravda.com.ua/news/2026/12/31/8070289",
-      "date": "2026-12-31T18:27:00+00:00",
-      "excerpt": "Міністр закордонних справ Польщі Радослав Сікорський заявив, що у відповідь на ідею глави МЗС РФ Сергєя Лаврова повернути НАТО до кордонів 1997 року Росія могла б повернутися до кордонів 1994 року і віддати Україні ядерні боєголовки.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/d/987955/bd454164aef8e5e67f82eb0cf52e520c.jpeg?w=1200&q=85&stamp=1798741731",
-      "source": "Українська правда"
-    },
-    {
-      "area": "local",
-      "title": "Різдвяна коляда лунала у Жмеринській районній військовій адміністрації",
-      "url": "https://zhmerynka-rda.gov.ua/2026/12/29/%D1%80%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B0-%D0%BA%D0%BE%D0%BB%D1%8F%D0%B4%D0%B0-%D0%BB%D1%83%D0%BD%D0%B0%D0%BB%D0%B0-%D1%83-%D0%B6%D0%BC%D0%B5%D1%80%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D1%96%D0%B9",
-      "date": "2026-12-29T10:47:16+00:00",
-      "excerpt": "З різдвяними піснями та щирими віншуваннями завітав Театр сучасної пісні «Зорецвіт» Жмеринського центру позашкільної роботи (художній керівник – Наталя Ткаченко). Такі миті особливо цінні сьогодні, коли всім нам так потрібні світло, віра, любов і надія. Нехай щира українська колядка зігріє кожне серце, а різдвяна зірка",
-      "image": "https://zhmerynka-rda.gov.ua/wp-content/uploads/2025/08/005-18-300x183.jpg",
-      "source": "Жмеринська РВА"
-    },
-    {
-      "area": "region",
-      "title": "Від 28-метрової до семиметрової: як змінювалася головна ялинка Вінниці за останні роки - 20 хвилин",
-      "url": "https://vn.20minut.ua/Reviews/vid-28-metrovoyi-do-semimetrovoyi-yak-zminyuvalasya-golovna-yalinka-vi-12014656.html",
-      "date": "2026-12-31T12:47:00+00:00",
-      "excerpt": "За останні 15 років головна новорічна ялинка нашого міста встигла побувати різною: її прикрашали тисячами іграшок, відкривали під феєрверки та виступи українських зірок, а потім на кілька років…",
-      "image": "https://vn.20minut.ua/app.php/koziatyn.info/img/cache/reference/news_fb_og/0042/95/4194390-vid-28-metrovoyi-do-semimetrovoyi-yak-zminyuvalasya-golovna-yalinka-vinnitsi-za-ostanni-roki.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Зеленський нагородив 755 військових, 452 з них - посмертно",
-      "url": "https://www.ukrinform.ua/rubric-ato/4200792-zelenskij-nagorodiv-755-vijskovih-452-z-nih-posmertno.html",
-      "date": "2026-12-31T18:10:30+00:00",
-      "excerpt": "Президент Володимир Зеленський відзначив державними нагородами 755 захисників України, 452 з них - посмертно. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2022_12/thumb_files/630_360_1671115306-366.jpeg",
+      "title": "Туркменістан передав Україні гуманітарну допомогу",
+      "url": "https://www.ukrinform.ua/rubric-society/4200816-turkmenistan-peredav-ukraini-gumanitarnu-dopomogu.html",
+      "date": "2026-12-31T22:58:00+00:00",
+      "excerpt": "Туркменістан передав Україні гуманітарну допомогу для дітей та їхніх сімей у регіонах, які найбільше постраждали від російської агресії. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798746681-584.jpg",
       "source": "Укрінформ"
     },
     {
@@ -161,20 +161,20 @@
     },
     {
       "area": "region",
-      "title": "Через необережність під час куріння на Вінниччині за рік загинули 19 людей - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/cherez-neoberezhnist-pid-chas-kurinnya-na-vinnichchini-za-rik-zaginuli-12016695.html",
-      "date": "2026-12-31T12:13:00+00:00",
-      "excerpt": "Недопалок у смітнику, незагашена цигарка або куріння в ліжку можуть призвести до пожежі та коштувати життя. Від початку року на Вінниччині через необережність під час куріння сталося 150 пожеж. У…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/15/4214747-cherez-neoberezhnist-pid-chas-kurinnya-na-vinnichchini-za-rik-zaginuli-19-lyudey.jpeg",
+      "title": "Від 28-метрової до семиметрової: як змінювалася головна ялинка Вінниці за останні роки - 20 хвилин",
+      "url": "https://vn.20minut.ua/Reviews/vid-28-metrovoyi-do-semimetrovoyi-yak-zminyuvalasya-golovna-yalinka-vi-12014656.html",
+      "date": "2026-12-31T12:47:00+00:00",
+      "excerpt": "За останні 15 років головна новорічна ялинка нашого міста встигла побувати різною: її прикрашали тисячами іграшок, відкривали під феєрверки та виступи українських зірок, а потім на кілька років…",
+      "image": "https://vn.20minut.ua/app.php/koziatyn.info/img/cache/reference/news_fb_og/0042/95/4194390-vid-28-metrovoyi-do-semimetrovoyi-yak-zminyuvalasya-golovna-yalinka-vinnitsi-za-ostanni-roki.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Різдвяні атаки РФ доводять, що Москва не прагне миру – прем'єр Швеції",
-      "url": "https://www.pravda.com.ua/news/2026/12/31/8070287",
-      "date": "2026-12-31T18:10:00+00:00",
-      "excerpt": "Прем'єр-міністр Швеції Ульф Крістерссон заявив, що російські обстріли України під час різдвяного та новорічного періоду свідчать про те, що Росія не прагне миру.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/a/987953/ba5da3ebe3c8ddaccc825d0cad2cb051.jpeg?w=1200&q=85&stamp=1798740761",
+      "title": "Кушнер заявив, що з Україною і РФ обговорюються додаткові обміни полоненими",
+      "url": "https://www.pravda.com.ua/news/2027/01/01/8070306",
+      "date": "2026-12-31T22:47:00+00:00",
+      "excerpt": "Джаред Кушнер заявив про обговорення наступних обмінів полоненими. Україна повернула 10 російських цивільних, новий обмін планується на 7 січня 2027 року.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/f/988058/2f4065a692ca38c16f3781abfe783b75.jpeg?w=1200&q=85&stamp=1798758448",
       "source": "Українська правда"
     },
     {
@@ -197,20 +197,20 @@
     },
     {
       "area": "region",
-      "title": "У 14 громадах Вінниччини відроджували давні різдвяні традиції: до проєкту долучилися десять тисяч людей - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/u-14-gromadah-vinnichchini-vidrodzhuvali-davni-rizdvyani-traditsiyi-do-12016802.html",
-      "date": "2026-12-31T11:26:00+00:00",
-      "excerpt": "Колядки, щедрівки, давні обряди та символи українського Різдва. На Вінниччині четвертий рік поспіль проводять культурно-просвітницький проєкт «Архаїка», покликаний відроджувати та зберігати…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/16/4215602-u-14-gromadah-vinnichchini-vidrodzhuvali-davni-rizdvyani-traditsiyi-do-proektu-doluchilisya-desyat-tisyach-lyudey.jpeg",
+      "title": "Через необережність під час куріння на Вінниччині за рік загинули 19 людей - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/cherez-neoberezhnist-pid-chas-kurinnya-na-vinnichchini-za-rik-zaginuli-12016695.html",
+      "date": "2026-12-31T12:13:00+00:00",
+      "excerpt": "Недопалок у смітнику, незагашена цигарка або куріння в ліжку можуть призвести до пожежі та коштувати життя. Від початку року на Вінниччині через необережність під час куріння сталося 150 пожеж. У…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/15/4214747-cherez-neoberezhnist-pid-chas-kurinnya-na-vinnichchini-za-rik-zaginuli-19-lyudey.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "У Запоріжжі сапери знешкодили 500-кілограмову авіабомбу",
-      "url": "https://www.ukrinform.ua/rubric-regions/4200735-u-zaporizzi-saperi-zneskodili-500kilogramovu-aviabombu.html",
-      "date": "2026-12-31T18:00:00+00:00",
-      "excerpt": "В одному з житлових кварталів Запоріжжя напередодні Нового року сапери ДСНС вилучили 500-кілограмову російську авіабомбу, а потім у спеціально підготовленому місці знешкодили її. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798729443-496.jpg",
+      "title": "За рік з полону вдалося повернути 3738 українських воїнів - Президент",
+      "url": "https://www.ukrinform.ua/rubric-society/4200828-za-rik-z-polonu-vdalosa-povernuti-3738-ukrainskih-voiniv-prezident.html",
+      "date": "2026-12-31T22:42:00+00:00",
+      "excerpt": "Володимир Зеленський заявив, що цього року з полону вдалося звільнити 3738 воїнів, а загалом за час повномасштабної війни 11 745 з неволі повернулися українців. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797451738-565.png",
       "source": "Укрінформ"
     },
     {
@@ -224,21 +224,21 @@
     },
     {
       "area": "region",
-      "title": "350 українських військових повернулися з російського полону: серед них 22 захисники з Вінниччини - 20 хвилин",
-      "url": "https://vn.20minut.ua/lyudi/350-ukrayinskih-viyskovih-povernulisya-z-rosiyskogo-polonu-sered-nih-2-12016812.html",
-      "date": "2026-12-31T10:27:00+00:00",
-      "excerpt": "Напередодні Нового року додому повернулися 350 українських військовослужбовців. Серед звільнених – 22 захисники з Вінницької області. Наймолодшому з них 25 років, найстаршому – 55.",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/16/4215657-350-ukrayinskih-viyskovih-povernulisya-z-rosiyskogo-polonu-sered-nih-22-zahisniki-z-vinnichchini.jpeg",
+      "title": "У 14 громадах Вінниччини відроджували давні різдвяні традиції: до проєкту долучилися десять тисяч людей - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/u-14-gromadah-vinnichchini-vidrodzhuvali-davni-rizdvyani-traditsiyi-do-12016802.html",
+      "date": "2026-12-31T11:26:00+00:00",
+      "excerpt": "Колядки, щедрівки, давні обряди та символи українського Різдва. На Вінниччині четвертий рік поспіль проводять культурно-просвітницький проєкт «Архаїка», покликаний відроджувати та зберігати…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/16/4215602-u-14-gromadah-vinnichchini-vidrodzhuvali-davni-rizdvyani-traditsiyi-do-proektu-doluchilisya-desyat-tisyach-lyudey.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Кількість загиблих через вибухи на заводі з виробництва вибухівки у Сербії зросла до 21",
-      "url": "https://www.pravda.com.ua/news/2026/12/31/8070286",
-      "date": "2026-12-31T17:58:00+00:00",
-      "excerpt": "Кількість загиблих внаслідок серії потужних вибухів на заводі \"Прва Іскра\" поблизу Белграда зросла до 21 після того, як ще одна людина померла в лікарні.",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/1/987952/11e7277b1fd20947201965d5cd96901f.jpeg?w=1200&q=85&stamp=1798739995",
-      "source": "Українська правда"
+      "title": "Буданов: Три режими припинення вогню за роки війни - це крок уперед",
+      "url": "https://www.ukrinform.ua/rubric-ato/4200802-budanov-tri-rezimi-pripinenna-vognu-za-roki-vijni-ce-krok-upered.html",
+      "date": "2026-12-31T22:31:00+00:00",
+      "excerpt": "Кирило Буданов переконаний, що три режими припинення вогню за роки війни є кроком уперед. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_03/thumb_files/630_360_1774626091-591.jpg",
+      "source": "Укрінформ"
     },
     {
       "area": "local",
@@ -251,20 +251,20 @@
     },
     {
       "area": "region",
-      "title": "У Могилів-Подільському 19-річний хлопець проник у чужий автомобіль і підпалив речі - 20 хвилин",
-      "url": "https://vn.20minut.ua/Kryminal/u-mogiliv-podilskomu-19-richniy-hlopets-pronik-u-chuzhiy-avtomobil-i-p-12016803.html",
-      "date": "2026-12-31T09:50:00+00:00",
-      "excerpt": "Правоохоронці встановили 19-річного жителя Могилів-Подільського, якого підозрюють у підпалі автомобіля Ford Transit. Машина була припаркована біля житлового будинку. Чоловік уночі проник до…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/16/4215612-u-mogiliv-podilskomu-19-richniy-hlopets-pronik-u-chuzhiy-avtomobil-i-pidpaliv-rechi.jpeg",
+      "title": "350 українських військових повернулися з російського полону: серед них 22 захисники з Вінниччини - 20 хвилин",
+      "url": "https://vn.20minut.ua/lyudi/350-ukrayinskih-viyskovih-povernulisya-z-rosiyskogo-polonu-sered-nih-2-12016812.html",
+      "date": "2026-12-31T10:27:00+00:00",
+      "excerpt": "Напередодні Нового року додому повернулися 350 українських військовослужбовців. Серед звільнених – 22 захисники з Вінницької області. Наймолодшому з них 25 років, найстаршому – 55.",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/16/4215657-350-ukrayinskih-viyskovih-povernulisya-z-rosiyskogo-polonu-sered-nih-22-zahisniki-z-vinnichchini.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Зеленський звільнив директора ДБР Сухачова",
-      "url": "https://www.ukrinform.ua/rubric-polytics/4200786-zelenskij-zvilniv-direktora-dbr-suhacova.html",
-      "date": "2026-12-31T17:51:00+00:00",
-      "excerpt": "Президент Володимир Зеленський звільнив Олексія Сухачова з посади директора Державного бюро розслідувань. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2024_01/thumb_files/630_360_1705917973-322.jpg",
+      "title": "Україна домовляється зі США про 100 нових F-16 - Зеленський",
+      "url": "https://www.ukrinform.ua/rubric-ato/4200827-ukraina-domovlaetsa-zi-ssa-pro-100-novih-f16-zelenskij.html",
+      "date": "2026-12-31T22:19:00+00:00",
+      "excerpt": "Володимир Зеленський заявив, що Україна домовляється зі Сполученими Штатами Америки про постачання 100 нових винищувачів F-16. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2025_11/thumb_files/630_360_1763550677-120.jpg",
       "source": "Укрінформ"
     },
     {
@@ -287,20 +287,20 @@
     },
     {
       "area": "region",
-      "title": "Щенячий патруль, посіпаки та Minecraft. Що покажуть дітям у Вінницькому театрі ляльок у січні - 20 хвилин",
-      "url": "https://vn.20minut.ua/Podii/schenyachiy-patrul-posipaki-ta-minecraft-scho-pokazhut-dityam-u-vinnit-12016661.html",
-      "date": "2026-12-31T09:19:00+00:00",
-      "excerpt": "Не знаєте, чим зайняти дітей під час зимових канікул? Можна вирушити до театру ляльок! У січні на маленьких вінничан чекають пригоди з посіпаками, Щенячим патрулем, героями Minecraft та іншими…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/15/4214066-schenyachiy-patrul-posipaki-ta-minecraft-scho-pokazhut-dityam-u-vinnitskomu-teatri-lyalok-u-sichni.jpeg",
+      "title": "У Могилів-Подільському 19-річний хлопець проник у чужий автомобіль і підпалив речі - 20 хвилин",
+      "url": "https://vn.20minut.ua/Kryminal/u-mogiliv-podilskomu-19-richniy-hlopets-pronik-u-chuzhiy-avtomobil-i-p-12016803.html",
+      "date": "2026-12-31T09:50:00+00:00",
+      "excerpt": "Правоохоронці встановили 19-річного жителя Могилів-Подільського, якого підозрюють у підпалі автомобіля Ford Transit. Машина була припаркована біля житлового будинку. Чоловік уночі проник до…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/16/4215612-u-mogiliv-podilskomu-19-richniy-hlopets-pronik-u-chuzhiy-avtomobil-i-pidpaliv-rechi.jpeg",
       "source": "20 хвилин. Вінниця"
     },
     {
       "area": "ukraine",
-      "title": "Керівник підрозділу ШІ Microsoft прогнозує у 2027 році втрату контролю над штучним інтелектом",
-      "url": "https://www.ukrinform.ua/rubric-world/4200785-kerivnik-pidrozdilu-si-microsoft-prognozue-u-2027-roci-vtratu-kontrolu-nad-stucnim-intelektom.html",
-      "date": "2026-12-31T17:50:00+00:00",
-      "excerpt": "Керівник підрозділу штучного інтелекту Microsoft Мустафа Сулейман прогнозує, що вже у 2027 році автономні системи ШІ можуть спричинити серйозний інцидент через втрату контролю над їхньою роботою. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2025_12/thumb_files/630_360_1766325295-239.jpg",
+      "title": "Сили оборони за рік знешкодили понад 560 тисяч російських дронів",
+      "url": "https://www.ukrinform.ua/rubric-ato/4200618-sili-oboroni-za-rik-zneskodili-ponad-560-tisac-rosijskih-droniv.html",
+      "date": "2026-12-31T22:12:00+00:00",
+      "excerpt": "Сили оборони України упродовж 2026 року знешкодили 561 тисячу 116 російських безпілотників. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_07/thumb_files/630_360_1783077449-583.jpg",
       "source": "Укрінформ"
     },
     {
@@ -310,6 +310,33 @@
       "date": "2026-12-16T07:52:00+00:00",
       "excerpt": "Підтримка ЗСУ та новорічні подарунки усім школярам",
       "image": "https://im2.abo.media/media/64/article/1cb630f6d858402c995265763e85c29f.webp",
+      "source": "Жмеринка.City"
+    },
+    {
+      "area": "region",
+      "title": "Щенячий патруль, посіпаки та Minecraft. Що покажуть дітям у Вінницькому театрі ляльок у січні - 20 хвилин",
+      "url": "https://vn.20minut.ua/Podii/schenyachiy-patrul-posipaki-ta-minecraft-scho-pokazhut-dityam-u-vinnit-12016661.html",
+      "date": "2026-12-31T09:19:00+00:00",
+      "excerpt": "Не знаєте, чим зайняти дітей під час зимових канікул? Можна вирушити до театру ляльок! У січні на маленьких вінничан чекають пригоди з посіпаками, Щенячим патрулем, героями Minecraft та іншими…",
+      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/15/4214066-schenyachiy-patrul-posipaki-ta-minecraft-scho-pokazhut-dityam-u-vinnitskomu-teatri-lyalok-u-sichni.jpeg",
+      "source": "20 хвилин. Вінниця"
+    },
+    {
+      "area": "ukraine",
+      "title": "Зеленський привітав українців з Новим роком: Треба вірити у свої сили і бути сильними",
+      "url": "https://www.ukrinform.ua/rubric-polytics/4200825-zelenskij-privitav-ukrainciv-z-novim-rokom-treba-viriti-u-svoi-sili-i-buti-silnimi.html",
+      "date": "2026-12-31T22:01:00+00:00",
+      "excerpt": "Президент побажав українцям вірити у свої сили та бути сильними, адже це - гарантія безпеки. Звертаючись до українців, він назвав ключові досягнення держави минулого року та визначив основні пріоритети на майбутнє. — Укрінформ.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798754345-665.jpeg",
+      "source": "Укрінформ"
+    },
+    {
+      "area": "local",
+      "title": "Людина, яка зберегла душу Поділля: у Жмеринці відзначили 100-річчя Володимира Вовкодава – Жмеринка.City",
+      "url": "https://zhmerynka.city/articles/489478/lyudina-yaka-zberegla-dushu-podillya-u-zhmerinci-vidznachili-100-richchya-volodimira-vovkodava",
+      "date": "2026-12-15T20:34:00+00:00",
+      "excerpt": "У Жмеринці відзначили 100-річчя Володимира Вовкодава",
+      "image": "https://im2.abo.media/media/64/article/73d2792ee7d94576a39f053beae46e01.webp",
       "source": "Жмеринка.City"
     },
     {
@@ -325,36 +352,9 @@
       "area": "ukraine",
       "title": "В Україні 1 січня очікують до +12°, у деяких регіонах пройдуть дощі",
       "url": "https://www.ukrinform.ua/rubric-regions/4200717-v-ukraini-1-sicna-ocikuut-do-12-u-deakih-regionah-projdut-dosi.html",
-      "date": "2026-12-31T17:47:00+00:00",
+      "date": "2026-12-31T21:56:00+00:00",
       "excerpt": "В Україні в перший день 2027 року прогнозують дощі у західних, північних, Вінницькій та Черкаській областях, на Закарпатті та в Карпатах місцями значний дощ із мокрим снігом. — Укрінформ.",
       "image": "https://static.ukrinform.com/photos/2025_07/thumb_files/630_360_1753777746-759.jpg",
-      "source": "Укрінформ"
-    },
-    {
-      "area": "local",
-      "title": "Людина, яка зберегла душу Поділля: у Жмеринці відзначили 100-річчя Володимира Вовкодава – Жмеринка.City",
-      "url": "https://zhmerynka.city/articles/489478/lyudina-yaka-zberegla-dushu-podillya-u-zhmerinci-vidznachili-100-richchya-volodimira-vovkodava",
-      "date": "2026-12-15T20:34:00+00:00",
-      "excerpt": "У Жмеринці відзначили 100-річчя Володимира Вовкодава",
-      "image": "https://im2.abo.media/media/64/article/73d2792ee7d94576a39f053beae46e01.webp",
-      "source": "Жмеринка.City"
-    },
-    {
-      "area": "region",
-      "title": "До 84 гривень на день. У вінницьких дитсадках змінять вартість харчування - 20 хвилин",
-      "url": "https://vn.20minut.ua/Groshi/do-84-griven-na-den-u-vinnitskih-ditsadkah-zminyat-vartist-harchuvanny-12016654.html",
-      "date": "2026-12-31T08:23:00+00:00",
-      "excerpt": "З нового року у комунальних дитсадках Вінницької громади встановлюють нову вартість харчування дітей. Для малюків віком від одного до чотирьох років вона становитиме 62 гривні на день, для старших…",
-      "image": "https://vn.20minut.ua/img/cache/reference/news_fb_og/0043/14/4213948-do-84-griven-na-den-u-vinnitskih-ditsadkah-zminyat-vartist-harchuvannya.jpeg",
-      "source": "20 хвилин. Вінниця"
-    },
-    {
-      "area": "ukraine",
-      "title": "Зеленський змінив посла України в Ірландії",
-      "url": "https://www.ukrinform.ua/rubric-polytics/4200784-zelenskij-zminiv-posla-ukraini-v-irlandii.html",
-      "date": "2026-12-31T17:44:00+00:00",
-      "excerpt": "Президент України Володимир Зеленський звільнив з посади посла в Ірландії Ларису Герасько та призначив послом в Ірландії Олену Шалопут. — Укрінформ.",
-      "image": "https://static.ukrinform.com/photos/2022_09/thumb_files/630_360_1664388416-236.jpg",
       "source": "Укрінформ"
     },
     {
